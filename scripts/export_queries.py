@@ -29,9 +29,10 @@ HEADER = """\
 #
 # {description}
 #
-# The filters on publication year (2000 to 2026), document type (article,
-# conference paper, review, book chapter) and language (English) are set
-# through the {db} interface and are not part of the string below.
+# The filters on publication year (2000 to 2026) and document type (article,
+# conference paper, review, book chapter) are set through the {db} interface
+# and are not part of the string below. No language filter is set: the review
+# applied its language criterion at screening.
 #
 # Paste the block into the {field} field. Line breaks are for reading only;
 # the interface treats the string as one line.

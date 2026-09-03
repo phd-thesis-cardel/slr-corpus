@@ -40,11 +40,11 @@ SCOPUS_PAGE, WOS_PAGE = 25, 50
 WOS_DAILY_BUDGET = 45
 
 # The filters the review set through each interface, expressed inline so a
-# programmatic run matches a manual one.
+# programmatic run matches a manual one. Language is not among them: the
+# review applied its language criterion at screening.
 SCOPUS_FILTERS = (
     "PUBYEAR > 1999 AND PUBYEAR < 2027 "
-    "AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re) OR DOCTYPE(ch)) "
-    "AND LANGUAGE(english)"
+    "AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re) OR DOCTYPE(ch))"
 )
 WOS_FILTERS = "PY=(2000-2026)"
 

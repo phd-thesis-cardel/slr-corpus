@@ -22,11 +22,17 @@ Paste the block into the `TITLE-ABS-KEY` field in Scopus or the `TS` field in
 Web of Science. Line breaks in the files are for reading; the interface treats
 the string as one line.
 
-Set these filters in the interface, since they are not part of the strings:
+Set these two filters in the interface, since they are not part of the
+strings:
 
 - publication years 2000 to 2026
 - document types article, conference paper, review, book chapter
-- language English
+
+Leave the language unfiltered. The review applied its language criterion at
+screening, on each record's original-language field, and the May 2026 Scopus
+exports carry the six records, five in Chinese and one in Spanish, that this
+step removed. A language filter set at source drops them before they can be
+counted.
 
 ## Running them through the APIs
 
