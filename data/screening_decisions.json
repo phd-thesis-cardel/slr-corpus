@@ -873,9 +873,9 @@
  {
   "title": "Twenty-two Years Since Revealing Cross-Site Scripting Attacks: A Systematic Mapping and a Comprehensive Survey",
   "authors": "Hannousse, Abdelhakim and Yahiouche, Salima and Nait-Hamoud, Mohamed Cherif",
-  "year": "2022",
-  "venue": "arXiv preprint",
-  "doi": "10.48550/arxiv.2205.08425",
+  "year": "2024",
+  "venue": "Computer Science Review",
+  "doi": "10.1016/j.cosrev.2024.100634",
   "doc_type": "Article",
   "rq": [
    "RQ4"

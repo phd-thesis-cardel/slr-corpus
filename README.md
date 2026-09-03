@@ -21,8 +21,10 @@ questions each, which is why the assignments exceed the study count. By
 provenance: 65 assignments from the database queries, 36 from citation chasing,
 15 from a citation index.
 
-Every included study carries a publication venue, and 103 of the 114 carry a
-Digital Object Identifier.
+Every included study carries a publication venue, and 104 of the 114 carry a
+Digital Object Identifier. Four of the 114 are secondary studies (systematic
+reviews, mapping studies, or surveys with a stated search), marked as such in
+the `design` column of the corpus.
 
 ## Research questions
 
@@ -36,7 +38,7 @@ Digital Object Identifier.
 
 | Path | Contents |
 |---|---|
-| `data/corpus.csv` | The 114 included studies: authors, year, title, venue, DOI, question, provenance |
+| `data/corpus.csv` | The 114 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
 | `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S114` |
 | `data/screening_decisions.json` | All 160 retrieved studies with the decision on each, the reason, and a verbatim fragment of the source behind every exclusion |
 | `data/*.csv` | The aggregates behind each figure: per year, per venue, per document type, per question, per keyword, per author |
