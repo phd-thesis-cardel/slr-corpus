@@ -29,7 +29,7 @@ strings:
 - document types article, conference paper, review, book chapter
 
 Leave the language unfiltered. The review applied its language criterion at
-screening, on each record's original-language field, and the May 2026 Scopus
+screening, on each record's original-language field, and the April 2026 Scopus
 exports carry the six records, five in Chinese and one in Spanish, that this
 step removed. A language filter set at source drops them before they can be
 counted.

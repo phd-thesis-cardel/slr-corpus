@@ -69,7 +69,7 @@
    "citations_mean": 13.1,
    "citations_median": 1.5,
    "citations_max": 180,
-   "per_year_mean": 2.03,
+   "per_year_mean": 2.02,
    "per_year_median": 0.45,
    "uncited": 15
   },
@@ -123,7 +123,7 @@
    "citations_mean": 11.4,
    "citations_median": 2.5,
    "citations_max": 180,
-   "per_year_mean": 1.59,
+   "per_year_mean": 1.58,
    "per_year_median": 0.5,
    "uncited": 35
   }
@@ -196,8 +196,8 @@
    "2015": 1,
    "2016": 2,
    "2017": 3,
-   "2018": 2,
-   "2019": 5,
+   "2018": 3,
+   "2019": 4,
    "2020": 3,
    "2021": 7,
    "2022": 9,
