@@ -14,13 +14,13 @@ queries, the aggregate tables, and the code that derives them.
 | Records identified | 254: 153 from the database queries, 36 from the update pass, 65 from a citation index |
 | Entered the re-screening of 3 August 2026 | 160: 109, 36 and 15 by stream |
 | Excluded as outside scope at the re-screening of 3 August 2026 | 46 |
-| Removed at the record audit of 24 December 2026 | 2: one duplicate, one in a journal on a predatory-journal list |
-| Included | **112** |
-| Research-question assignments | 114 |
+| Removed at the record audit of 24 and 25 December 2026 | 3: one duplicate, two in journals on a predatory-journal list |
+| Included | **111** |
+| Research-question assignments | 113 |
 
-Per question: RQ1 21, RQ2 17, RQ3 50, RQ4 11, RQ5 15. Two studies answer two
+Per question: RQ1 21, RQ2 17, RQ3 49, RQ4 11, RQ5 15. Two studies answer two
 questions each, which is why the assignments exceed the study count. By
-provenance: 65 assignments from the database queries, 34 from the update pass,
+provenance: 64 assignments from the database queries, 34 from the update pass,
 15 from a citation index.
 
 ## Search and selection, stream by stream
@@ -56,18 +56,21 @@ queries, written in the native syntax of the index, were not kept.
 **Re-screening and audit.** `data/screening_decisions.json` holds the decision
 of 3 August 2026 on each of the 160 records, and those decisions have not been
 changed. Its bibliographic fields follow `data/corpus.csv`, so a corrected
-title or venue appears in both. The two records removed on 24 December 2026 keep
+title or venue appears in both. The three records removed on 24 and 25 December 2026 keep
 their rows there with the reason. `data/record_audit.csv` logs those removals and
-the corrections made on that date, each with the old value, the new value and
-the evidence. Corrections made before that date are in the version history of
+the corrections made on those dates, each with the old value, the new value and
+the evidence. Corrections made before those dates are in the version history of
 the repository. Version 1.6.0 counted 114 studies. The audit found that one
 record of the update pass duplicated a study already included, under a
 shortened title and another journal, and that another appeared in a journal
 that the scite index lists as predatory, which the peer-review criterion
-excludes. Version 1.7.0 counted 113 because it still held the second.
+excludes. Version 1.7.0 counted 113 because it still held the second. Versions 1.8.0 to
+1.8.2 counted 112: a check of every Digital Object Identifier against the
+scite index on 25 December 2026 found a database record in another journal on
+that list, and it left under the same criterion.
 
-Every included study carries a publication venue, and 106 of the 112 carry a
-Digital Object Identifier. Four of the 112 are secondary studies (systematic
+Every included study carries a publication venue, and 105 of the 111 carry a
+Digital Object Identifier. Four of the 111 are secondary studies (systematic
 reviews, mapping studies, or surveys with a stated search), marked as such in
 the `design` column of the corpus.
 
@@ -83,8 +86,8 @@ the `design` column of the corpus.
 
 | Path | Contents |
 |---|---|
-| `data/corpus.csv` | The 112 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
-| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S112` |
+| `data/corpus.csv` | The 111 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
+| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S111` |
 | `data/screening_decisions.json` | All 160 retrieved studies with the decision on each, the reason, and a verbatim fragment of the source behind every exclusion |
 | `data/record_audit.csv` | The records removed and the fields corrected at the record audit of 24 December 2026: field, old value, new value, reason, evidence |
 | `data/study_keys.csv` | The key `S<n>` of the bibliography against the `id` of each corpus row |

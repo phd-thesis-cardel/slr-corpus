@@ -1592,9 +1592,9 @@
    "RQ3"
   ],
   "provenance": "database",
-  "decision": "included",
-  "exclusion_reason": "",
-  "exclusion_evidence": "",
+  "decision": "removed at record audit",
+  "exclusion_reason": "journal on the predatory-journal list of the scite index (2026-12-25)",
+  "exclusion_evidence": "The scite index marks the journal of this record, International Journal of Engineering Trends and Technology, as predatory (lookup of 10.14445/22315381/CATI1P202 on 25 December 2026). The inclusion criteria admit peer-reviewed publications, and the review does not discuss this record. Same criterion as record 76.",
   "corpus_ids": [
    "47"
   ]

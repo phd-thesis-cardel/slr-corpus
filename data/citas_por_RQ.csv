@@ -1,6 +1,6 @@
 RQ,count,mean,median,max
 RQ1: Mutation operators,21,12.619047619047619,4.0,92
 RQ2: Limitations & challenges,17,12.294117647058824,7.0,52
-RQ3: Vulnerability factors,50,13.12,1.5,180
+RQ3: Vulnerability factors,49,13.204081632653061,1.0,180
 RQ4: Mitigation strategies,11,9.454545454545455,6.0,35
 RQ5: Security misconfigurations,15,4.4,2.0,19
