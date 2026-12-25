@@ -12,7 +12,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "114"
+  ]
  },
  {
   "title": "RESTful API automated test case generation with Evomaster",
@@ -27,14 +30,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "50"
+  ]
  },
  {
   "title": "Fuzzing REST APIs in Industry: Necessary Features and Open Problems",
   "authors": "A., Arcuri, Andrea; A., Poth, Alexander; O., Rrjolli, Olsi",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2604.01759",
+  "doi": "10.48550/arXiv.2604.01759",
   "doc_type": "Preprint",
   "rq": [
    "RQ2"
@@ -42,7 +48,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "107"
+  ]
  },
  {
   "title": "A Novel Anomaly Detection Approach to Secure APIs from Cyberattacks",
@@ -57,14 +66,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "46"
+  ]
  },
  {
   "title": "Static analysis for web service security - Tools & techniques for a secure development life cycle",
   "authors": "A., Masood, Adnan; J., Java, Jim",
   "year": "2015",
   "venue": "IEEE International Symposium on Technologies for Homeland Security, HST 2015",
-  "doi": "10.1109/ths.2015.7225337",
+  "doi": "10.1109/THS.2015.7225337",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -72,7 +84,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "53"
+  ]
  },
  {
   "title": "Fast Blocking of Malicious Traffic by Excluding Benign Flow Monitoring in IDS/SDN Cooperative Firewall Systems",
@@ -102,7 +117,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "27"
+  ]
  },
  {
   "title": "Blockchain-Based Services Implemented in a Microservices Architecture Using a Trusted Platform Module Applied to Electric Vehicle Charging Stations",
@@ -117,7 +135,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "34"
+  ]
  },
  {
   "title": "MQTT Vulnerabilities, Attack Vectors and Solutions in the Internet of Things (IoT)",
@@ -132,7 +153,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "41"
+  ]
  },
  {
   "title": "Machine learning-based intelligent security framework for secure cloud key management",
@@ -147,11 +171,14 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "66"
+  ]
  },
  {
   "title": "SATORI: Static Test Oracle Generation for REST APIs",
-  "authors": "Alonso, Juan C. and Martin-Lopez, Alberto and Segura, Sergio and Bavota, Gabriele and Ruiz-Cort{\\'e",
+  "authors": "Alonso, Juan C. and Martin-Lopez, Alberto and Segura, Sergio and Bavota, Gabriele and Ruiz-Cortés, Antonio",
   "year": "2025",
   "venue": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
   "doi": "10.1109/ASE63991.2025.00116",
@@ -162,7 +189,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "67"
+  ]
  },
  {
   "title": "Prototyping the Monitoring Applications in Public Buildings using Edge Computing Paradigm",
@@ -192,14 +222,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "68"
+  ]
  },
  {
   "title": "RESTler: Stateful REST API Fuzzing",
   "authors": "Atlidakis, Vaggelis; Godefroid, Patrice; Polishchuk, Marina",
   "year": "2019",
   "venue": "2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE)",
-  "doi": "10.1109/icse.2019.00083",
+  "doi": "10.1109/ICSE.2019.00083",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -207,7 +240,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "69"
+  ]
  },
  {
   "title": "A Comprehensive Study on Large Language Models for Mutation Testing",
@@ -222,7 +258,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "103"
+  ]
  },
  {
   "title": "R4R: Template-based REST API Framework for RDF Knowledge Graphs",
@@ -237,14 +276,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "64"
+  ]
  },
  {
   "title": "Permissioned Blockchain Reinforced API Platform for Data Management in IoT-based Sensor Networks",
   "authors": "Baucas, M.J.; Spachos, P.",
   "year": "2021",
   "venue": "Proceedings - IEEE Global Communications Conference, GLOBECOM",
-  "doi": "10.1109/globecom46510.2021.9685387",
+  "doi": "10.1109/GLOBECOM46510.2021.9685387",
   "doc_type": "Conference paper",
   "rq": [
    "RQ5"
@@ -252,7 +294,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "63"
+  ]
  },
  {
   "title": "OM2M: Extensible ETSI-compliant M2M service platform with self-configuration capability",
@@ -297,7 +342,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "70"
+  ]
  },
  {
   "title": "An approach to Metamorphic Testing for WS-BPEL compositions",
@@ -312,7 +360,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "24"
+  ]
  },
  {
   "title": "Resource optimization of container orchestration: a case study in multi-cloud microservices-based applications",
@@ -334,7 +385,7 @@
   "authors": "C., Sun, Chang'ai; G., Wang, Guan; K., Cai, Kaiyuan; T.Y., Chen, Tsong Yueh",
   "year": "2012",
   "venue": "Proceedings - IEEE Computer Society's International Computer Software and Applications Conference",
-  "doi": "10.1109/compsac.2012.26",
+  "doi": "10.1109/COMPSAC.2012.26",
   "doc_type": "Conference paper",
   "rq": [
    "RQ2"
@@ -342,14 +393,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "20"
+  ]
  },
  {
   "title": "Dynamic Random Testing of Web Services: A Methodology and Evaluation",
   "authors": "C., Sun, Chang'ai; H., Dai, Hepeng; G., Wang, Guan; D., Towey, Dave; T.Y., Chen, Tsong Yueh; K., Cai, Kaiyuan",
   "year": "2022",
   "venue": "IEEE Transactions on Services Computing",
-  "doi": "10.1109/tsc.2019.2960496",
+  "doi": "10.1109/TSC.2019.2960496",
   "doc_type": "Article",
   "rq": [
    "RQ2"
@@ -357,7 +411,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "15"
+  ]
  },
  {
   "title": "An empirical study on mutation testing of WS-BPEL programs",
@@ -372,14 +429,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "18"
+  ]
  },
  {
   "title": "Improving security on IoT applications based on the FIWARE platform",
   "authors": "C., Thomas Oliveira, Caio; R., Moreira, Rodrigo; F.D.O., Silva, Flávio De Oliveira; R.S., Miani, Rodrigo S.; P., Frosi-Rosa, Pedro",
   "year": "2018",
   "venue": "Proceedings - International Conference on Advanced Information Networking and Applications, AINA",
-  "doi": "10.1109/aina.2018.00104",
+  "doi": "10.1109/AINA.2018.00104",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -387,7 +447,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "51"
+  ]
  },
  {
   "title": "Incorporating Personality Traits in User Modeling for EUD",
@@ -432,14 +495,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "57"
+  ]
  },
  {
   "title": "SFTSDH: Applying Spring Security Framework With TSD-Based OAuth2 to Protect Microservice Architecture APIs",
   "authors": "Chatterjee, Ayan; Gerdes, Martin W.; Khatiwada, Pankaj; Prinz, Andreas",
   "year": "2022",
   "venue": "IEEE Access",
-  "doi": "10.1109/access.2022.3165548",
+  "doi": "10.1109/ACCESS.2022.3165548",
   "doc_type": "Article",
   "rq": [
    "RQ5"
@@ -447,7 +513,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "71"
+  ]
  },
  {
   "title": "DynER: Optimized Test Case Generation for Representational State Transfer (REST)ful Application Programming Interface (API) Fuzzers Guided by Dynamic Error Responses",
@@ -462,7 +531,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "72"
+  ]
  },
  {
   "title": "The Design of the Spacecraft Test System 4000 Based on Microservices Running in Cloud Environment",
@@ -483,7 +555,7 @@
   "title": "Automated testing for SQL injection vulnerabilities: An input mutation approach",
   "authors": "D., Appelt, Dennis; C.D., Nguyen, Cu Duy; L.C., Briand, Lionel C.; N., Alshahwan, Nadia",
   "year": "2014",
-  "venue": "",
+  "venue": "Proceedings of the 2014 International Symposium on Software Testing and Analysis",
   "doi": "10.1145/2610384.2610403",
   "doc_type": "Conference paper",
   "rq": [
@@ -492,7 +564,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "6"
+  ]
  },
  {
   "title": "A genetic: Algorithm approach to cost-based multi-QoS job scheduling in cloud computing environment",
@@ -522,14 +597,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "45"
+  ]
  },
  {
   "title": "Log-Based, Business-Aware REST API Testing",
   "authors": "D., Yang, Ding; R., Qian, Ruixiang; Z., Wei, Zhao; C., Fang, Chunrong",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2604.08007",
+  "doi": "10.48550/arXiv.2604.08007",
   "doc_type": "Preprint",
   "rq": [
    "RQ3"
@@ -537,14 +615,17 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "113"
+  ]
  },
  {
   "title": "Enhancing Security in SDN Environments Through Multi-Layer Authentication and Machine Learning-Based Threat Mitigation",
   "authors": "D.N., Ilangarathna, D. N.; D.R.G.K.B., Dilshan, D. R.G.K.B.; U., Dharmakeerthi, Uditha; A.N., Senarathne, Amila Nuwan",
   "year": "2023",
   "venue": "5th International Conference on Advancements in Computing, ICAC 2023",
-  "doi": "10.1109/icac60630.2023.10417627",
+  "doi": "10.1109/ICAC60630.2023.10417627",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -552,7 +633,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "35"
+  ]
  },
  {
   "title": "API Blindspots: Why experienced developers write vulnerable code",
@@ -567,7 +651,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "49"
+  ]
  },
  {
   "title": "Adaptive mMIMO Control in OPEN RAN: A Dynamic xApp Approach for Energy-Efficient Antenna Management",
@@ -604,7 +691,7 @@
   "authors": "Di Meglio, S.D.; Starace, L.",
   "year": "2024",
   "venue": "IEEE Access",
-  "doi": "10.1109/access.2024.3489892",
+  "doi": "10.1109/ACCESS.2024.3489892",
   "doc_type": "Article",
   "rq": [
    "RQ5"
@@ -612,14 +699,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "60"
+  ]
  },
  {
   "title": "The MyProxy gateway",
   "authors": "Dooley, R.; Stubbs, J.; Basney, J.",
   "year": "2014",
   "venue": "6th International Workshop on Science Gateways, IWSG 2014",
-  "doi": "10.1109/iwsg.2014.8",
+  "doi": "10.1109/IWSG.2014.8",
   "doc_type": "Conference paper",
   "rq": [
    "RQ5"
@@ -627,14 +717,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "65"
+  ]
  },
  {
   "title": "Property-Based Mutation Testing",
   "authors": "E., Bartocci, Ezio; L., Mariani, Leonardo; D., Ničković, Dejan; D., Yadav, Drishti",
   "year": "2023",
   "venue": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
-  "doi": "10.1109/icst57152.2023.00029",
+  "doi": "10.1109/ICST57152.2023.00029",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -642,14 +735,17 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "106"
+  ]
  },
  {
   "title": "Enhancing RADIUS based multifactor-factor authentication systems with RESTful API for self-service enrolment",
   "authors": "E., Huseynov, Emin; J.M., Seigneur, Jean Marc",
   "year": "2019",
   "venue": "11th IEEE International Conference on Application of Information and Communication Technologies, AICT 2017",
-  "doi": "10.1109/icaict.2017.8686898",
+  "doi": "10.1109/ICAICT.2017.8686898",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -657,7 +753,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "48"
+  ]
  },
  {
   "title": "Framework to secure the OAuth 2.0 and JSON web token for rest API",
@@ -672,7 +771,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "44"
+  ]
  },
  {
   "title": "Enhancing blockchain security through natural language processing and real-time monitoring",
@@ -687,14 +789,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "36"
+  ]
  },
  {
   "title": "On mutating UPPAAL timed automata to assess robustness of web services",
   "authors": "F., Siavashi, Faezeh; D., Truscan, Dragos; J., Vain, Jüri",
   "year": "2016",
-  "venue": "",
-  "doi": "10.5220/000597080",
+  "venue": "Proceedings of the 11th International Joint Conference on Software Technologies",
+  "doi": "10.5220/0005970800150026",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -702,14 +807,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "4"
+  ]
  },
  {
   "title": "Vulnerability assessment of web services with model-based mutation testing",
   "authors": "F., Siavashi, Faezeh; D., Truscan, Dragos; J., Vain, Jüri",
   "year": "2018",
-  "venue": "",
-  "doi": "10.1109/qrs.2018.00043",
+  "venue": "2018 IEEE International Conference on Software Quality, Reliability and Security (QRS)",
+  "doi": "10.1109/QRS.2018.00043",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -717,14 +825,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "2"
+  ]
  },
  {
   "title": "A Comparative Survey of Mutation Testing Across Large Language Models, REST APIs, and Database Engines",
   "authors": "Falah, Bouchaib; Routaib, Hayat",
   "year": "2025",
   "venue": "2025 IEEE 16th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)",
-  "doi": "10.1109/iemcon67450.2025.11381190",
+  "doi": "10.1109/IEMCON67450.2025.11381190",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -732,14 +843,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "73"
+  ]
  },
  {
   "title": "Case Study: Applying Fuzzing to REST APIs in a Large-Scale Industrial Setting",
   "authors": "Fernandes, Leo; Rocha, João Vitor Souza; Wiese, Igor; Correia, João Lucas; Fraga, Ismael Trindade; Pinto, Renato Torres; Barboza, Erick; Fonseca, Baldoino; Ribeiro, Márcio",
   "year": "2025",
   "venue": "2025 IEEE 36th International Symposium on Software Reliability Engineering Workshops (ISSREW)",
-  "doi": "10.1109/issrew67781.2025.00044",
+  "doi": "10.1109/ISSREW67781.2025.00044",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -747,7 +861,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "74"
+  ]
  },
  {
   "title": "Governify for APIs: SLA-driven ecosystem for API governance",
@@ -762,7 +879,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "86"
+  ]
  },
  {
   "title": "Discovering and Understanding the Security Flaws of Authentication and Authorization in IoT Cloud APIs for Smart Home",
@@ -777,7 +897,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "75"
+  ]
  },
  {
   "title": "Beyond the Perimeter: Zero-Trust Architecture as a Framework for Cloud API",
@@ -792,7 +915,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "76"
+  ]
  },
  {
   "title": "Leaving the Business Security Burden to LiSEA: A Low-Intervention Security Embedding Architecture for Business APIs",
@@ -807,7 +933,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "32"
+  ]
  },
  {
   "title": "Injecting software faults in Python applications: The OpenStack case study",
@@ -822,14 +951,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "14"
+  ]
  },
  {
   "title": "MUSIC: Mutation-based SQL injection vulnerability checking",
   "authors": "H., Shahriar, Hossain; M., Zulkernine, Mohammad",
   "year": "2008",
   "venue": "Proceedings - International Conference on Quality Software",
-  "doi": "10.1109/qsic.2008.33",
+  "doi": "10.1109/QSIC.2008.33",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1",
@@ -838,7 +970,11 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "13",
+   "26"
+  ]
  },
  {
   "title": "REST-API based DDoS Detection Using Random Forest Classifier in a Platform as a Service Cloud Environment",
@@ -853,7 +989,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "77"
+  ]
  },
  {
   "title": "Toolchains for Interoperable BIM Workflows in a Web-Based Integration Platform",
@@ -883,7 +1022,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "78"
+  ]
  },
  {
   "title": "Remote dynamic reconfiguration of a multi-FPGA system FiC (flow-in-cloud)",
@@ -928,14 +1070,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "17"
+  ]
  },
  {
   "title": "Worst-input mutation approach to web services vulnerability testing based on SOAP messages",
   "authors": "J., Chen, Jinfu; H., Wang, Huanhuan; D., Towey, Dave; C., Mao, Chengying; R., Huang, Rubing; Y., Zhan, Yongzhao",
   "year": "2014",
   "venue": "Tsinghua Science and Technology",
-  "doi": "10.1109/tst.2014.6919819",
+  "doi": "10.1109/TST.2014.6919819",
   "doc_type": "Article",
   "rq": [
    "RQ1"
@@ -943,7 +1088,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "5"
+  ]
  },
  {
   "title": "A Web services vulnerability testing approach based on combinatorial mutation and SOAP message mutation",
@@ -958,7 +1106,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "7"
+  ]
  },
  {
   "title": "An Environment-Specific Prioritization Model for Information-Security Vulnerabilities Based on Risk Factor Analysis",
@@ -973,14 +1124,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "42"
+  ]
  },
  {
   "title": "Sifu Reloaded: An Open-Source Gamified Web-Based CyberSecurity Awareness Platform",
   "authors": "J.C., Paiva, José Carlos; R.A.P., Queirós, Ricardo Alexandre Peixoto; T., Espinha Gasiba, Tiago",
   "year": "2023",
   "venue": "OpenAccess Series in Informatics",
-  "doi": "10.4230/oasics.icpec.2023.5",
+  "doi": "10.4230/OASIcs.ICPEC.2023.5",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -988,7 +1142,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "33"
+  ]
  },
  {
   "title": "Evolutionary mutation testing",
@@ -1003,7 +1160,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "23"
+  ]
  },
  {
   "title": "Hybrid Scheduling Strategy in Cloud Computing based on Optimization Algorithms",
@@ -1048,7 +1208,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "54"
+  ]
  },
  {
   "title": "A framework for checking and mitigating the security vulnerabilities of cloud service RESTful APIs",
@@ -1063,14 +1226,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "79"
+  ]
  },
  {
   "title": "A Web-Based Monitoring System of Network Security Functions in Blockchain-Based Cloud Security Systems",
   "authors": "Kim, J.J.; Lingga, P.; Jeong, J.P.; Choi, Y.; Park, J.",
   "year": "2022",
   "venue": "International Conference on Information Networking",
-  "doi": "10.1109/icoin53446.2022.9687177",
+  "doi": "10.1109/ICOIN53446.2022.9687177",
   "doc_type": "Conference paper",
   "rq": [
    "RQ5"
@@ -1078,7 +1244,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "62"
+  ]
  },
  {
   "title": "A Multi-Agent Approach for REST API Testing with Semantic Graphs and LLM-Driven Inputs",
@@ -1093,7 +1262,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "80"
+  ]
  },
  {
   "title": "FTS3 / WebFTS - A Powerful File Transfer Service for Scientific Communities",
@@ -1145,7 +1317,7 @@
   "authors": "L., Kogler, Leon; S., Hangler, Stefan; M., Ehrhart, Maximilian",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2604.25862",
+  "doi": "10.48550/arXiv.2604.25862",
   "doc_type": "Preprint",
   "rq": [
    "RQ1"
@@ -1153,7 +1325,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "105"
+  ]
  },
  {
   "title": "A new multi-objective evolutionary algorithm for inter-cloud service composition",
@@ -1190,7 +1365,7 @@
   "authors": "Lat, J.A.S.; Bondoc, R.X.R.; Atienza, K.C.V.",
   "year": "2013",
   "venue": "Information Management and Computer Security",
-  "doi": "10.1108/imcs-08-2012-0042",
+  "doi": "10.1108/IMCS-08-2012-0042",
   "doc_type": "Article",
   "rq": [
    "RQ4"
@@ -1198,7 +1373,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "56"
+  ]
  },
  {
   "title": "Poster: Automated Dependency Mapping for Web API Security Testing Using Large Language Models",
@@ -1213,10 +1391,13 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "81"
+  ]
  },
  {
-  "title": "Morest",
+  "title": "Morest: Model-Based RESTful API Testing with Execution Feedback",
   "authors": "Liu, Yi; Li, Yuekang; Deng, Gelei; Liu, Yang; Wan, Ruiyuan; Wu, Runchao; Ji, Dandan; Xu, Shiheng; Bao, Minli",
   "year": "2022",
   "venue": "Proceedings of the 44th International Conference on Software Engineering",
@@ -1228,7 +1409,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "82"
+  ]
  },
  {
   "title": "Conceptualizing Node.js Projects: A Graph-Oriented Technology-Specific Modeling Method",
@@ -1258,14 +1442,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "83"
+  ]
  },
  {
   "title": "SPaCiTE - Web application testing engine",
   "authors": "M., Büchler, Matthias; J., Oudinet, Johan; A., Pretschner, Alexander",
   "year": "2012",
-  "venue": "",
-  "doi": "10.1109/icst.2012.187",
+  "venue": "5th IEEE International Conference on Software Testing, Verification and Validation, ICST 2012",
+  "doi": "10.1109/ICST.2012.187",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1",
@@ -1274,7 +1461,11 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "10",
+   "22"
+  ]
  },
  {
   "title": "Performance Analysis of the Fuzzing Method in Detecting API Vulnerabilities in Mobile Healthcare Application X Based on OWASP API Security Top 10",
@@ -1289,7 +1480,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "116"
+  ]
  },
  {
   "title": "Unlocking Deeper Understanding: Leveraging Explainable AI for API Anomaly Detection Insights",
@@ -1304,7 +1498,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "29"
+  ]
  },
  {
   "title": "A hybrid genetic-based task scheduling algorithm for cost-efficient workflow execution in heterogeneous cloud computing environment",
@@ -1356,7 +1553,7 @@
   "authors": "M., Zhang, Man; C., Shen, Chongyang; A., Arcuri, Andrea",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2603.28452",
+  "doi": "10.48550/arXiv.2603.28452",
   "doc_type": "Preprint",
   "rq": [
    "RQ2"
@@ -1364,7 +1561,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "108"
+  ]
  },
  {
   "title": "Many-Objective Optimization-Based Task Scheduling in Hybrid Cloud Environments",
@@ -1386,7 +1586,7 @@
   "authors": "M.A., Mohd Ariffin, Muhammad Azizi; M.F., Ibrahim, Mohd Faisal; Z., Kasiran, Zolidah",
   "year": "2020",
   "venue": "International Journal of Engineering Trends and Technology",
-  "doi": "10.14445/22315381/cati1p202",
+  "doi": "10.14445/22315381/CATI1P202",
   "doc_type": "Article",
   "rq": [
    "RQ3"
@@ -1394,7 +1594,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "47"
+  ]
  },
  {
   "title": "Implementation of two-factor user authentication in computer systems; Implementación de la autenticación del usuario a través de dos factores en sistemas informáticos",
@@ -1409,7 +1612,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "31"
+  ]
  },
  {
   "title": "A NEW CAREER PATH PROFILING SYSTEM USING DATA FUSION AND ESCO SERVICES APO",
@@ -1431,7 +1637,7 @@
   "authors": "Masood, A.",
   "year": "2013",
   "venue": "IEEE Int. Conf. Technol. Homeland Secur., HST",
-  "doi": "10.1109/ths.2013.6698966",
+  "doi": "10.1109/THS.2013.6698966",
   "doc_type": "Conference paper",
   "rq": [
    "RQ4"
@@ -1439,7 +1645,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "55"
+  ]
  },
  {
   "title": "Data Mining Model Framework for GTD (Global Terrorism Database)",
@@ -1461,7 +1670,7 @@
   "authors": "N.D., Wirasbawa, Nicholas Dwiarto; Y., Khaeruzzaman, Yaman; A., Waworuntu, Alexander",
   "year": "2023",
   "venue": "2023 International Conference on Smart Computing and Application, ICSCA 2023",
-  "doi": "10.1109/icsca57840.2023.10087735",
+  "doi": "10.1109/ICSCA57840.2023.10087735",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -1469,7 +1678,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "40"
+  ]
  },
  {
   "title": "Automated Network Planner Based on Digital Twin for Wavelength Division Multiplexing Network",
@@ -1499,7 +1711,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "84"
+  ]
  },
  {
   "title": "Towards automatic real time identification of malicious posts on Facebook",
@@ -1551,7 +1766,7 @@
   "authors": "P., Rattanukul, Pattarakrit; C., Makaranond, Chansida; P., Watanakulcharus, Pumipat; C., Ragkhitwetsagul, Chaiyong; T., Nearunchorn, Tanapol; V., Visoottiviseth, Vasaka; M., Choetkiertikul, Morakot; T., Sunetnanta, Thanwadee",
   "year": "2023",
   "venue": "31st IEEE/ACM International Conference on Program Comprehension, ICPC 2023",
-  "doi": "10.1109/icpc58990.2023.00021",
+  "doi": "10.1109/ICPC58990.2023.00021",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -1559,7 +1774,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "39"
+  ]
  },
  {
   "title": "Mutation at the multi-class and system levels",
@@ -1574,14 +1792,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "8"
+  ]
  },
  {
   "title": "Mutation at system and functional levels",
   "authors": "P.R., Mateo, Pedro Reales; M., Polo, Macario; J., Offutt, Jeff",
   "year": "2010",
-  "venue": "",
-  "doi": "10.1109/icstw.2010.18",
+  "venue": "2010 Third International Conference on Software Testing, Verification, and Validation Workshops",
+  "doi": "10.1109/ICSTW.2010.18",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -1589,14 +1810,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "11"
+  ]
  },
  {
   "title": "Testing the adherence of enterprise web applications to transactional patterns",
   "authors": "P.R.F., Nunes, Paulo R.F.; A.C., Melo, Ana C.V.",
   "year": "2012",
   "venue": "2012 8th International Conference on the Quality of Information and Communications Technology, QUATIC 2012",
-  "doi": "10.1109/quatic.2012.58",
+  "doi": "10.1109/QUATIC.2012.58",
   "doc_type": "Conference paper",
   "rq": [
    "RQ2"
@@ -1604,7 +1828,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "21"
+  ]
  },
  {
   "title": "Testing discovered web services automatically",
@@ -1619,7 +1846,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "19"
+  ]
  },
  {
   "title": "Augmenting API Security Testing with Automated LLM-Driven Test Generation",
@@ -1634,7 +1864,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "85"
+  ]
  },
  {
   "title": "Teaching Guide for Beginnings in DevOps and Continuous Delivery in AWS Focused on the Society 5.0 Skillset",
@@ -1664,7 +1897,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "61"
+  ]
  },
  {
   "title": "TECHNICAL GUIDE TO SUPPORT THE DEVELOPMENT OF SECURE RESTFUL APIS",
@@ -1679,7 +1915,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "58"
+  ]
  },
  {
   "title": "EVALUATION OF FUZZING ON WEB API FROM OFFENSIVE AND DEFENSIVE PERSPECTIVES",
@@ -1694,14 +1933,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "87"
+  ]
  },
  {
   "title": "Combinatorial mutation approach to web service vulnerability testing based on SOAP message mutations",
   "authors": "Q., Li, Qing; J., Chen, Jinfu; Y., Zhan, Yongzhao; C., Mao, Chengying; H., Wang, Huanhuan",
   "year": "2012",
-  "venue": "",
-  "doi": "10.1109/icebe.2012.34",
+  "venue": "2012 IEEE Ninth International Conference on e-Business Engineering",
+  "doi": "10.1109/ICEBE.2012.34",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -1709,14 +1951,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "9"
+  ]
  },
  {
   "title": "TDD4Fog: A Test-Driven Software Development Platform for Fog Computing Systems",
   "authors": "R., Li, Rui; X., Liu, Xiao; J.X., Zheng, James Xi; C., Zhang, Chong; H., Liu, Huai",
   "year": "2020",
   "venue": "20th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing, CCGRID 2020",
-  "doi": "10.1109/ccgrid49817.2020.00-25",
+  "doi": "10.1109/CCGrid49817.2020.00-25",
   "doc_type": "Conference paper",
   "rq": [
    "RQ2"
@@ -1724,14 +1969,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "16"
+  ]
  },
  {
   "title": "Automatic Detection of API Access Control Vulnerabilities in Decentralized Web3 Applications",
   "authors": "R., Patan, Rizwan; R.M., Parizi, Reza Meimandi",
   "year": "2023",
   "venue": "5th IEEE International Conference on Decentralized Applications and Infrastructures, DAPPS 2023",
-  "doi": "10.1109/dapps57946.2023.00019",
+  "doi": "10.1109/DAPPS57946.2023.00019",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -1739,14 +1987,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "38"
+  ]
  },
  {
   "title": "Requirement model-based mutation testing for web service",
   "authors": "R., Wang, Rui; N., Huang, Ning",
   "year": "2008",
   "venue": "International Conference on Next Generation Web Services Practices, NWeSP 2008",
-  "doi": "10.1109/nwesp.2008.20",
+  "doi": "10.1109/NWeSP.2008.20",
   "doc_type": "Conference paper",
   "rq": [
    "RQ2"
@@ -1754,7 +2005,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "25"
+  ]
  },
  {
   "title": "Evaluating the Impact of Conventional Code Analysis Against Large Language Models in API Vulnerability Detection",
@@ -1769,7 +2023,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "28"
+  ]
  },
  {
   "title": "Conversation Disentanglement As-a-Service",
@@ -1791,7 +2048,7 @@
   "authors": "S., Alimadadi, Saba; G., Gharachorlu, Golnaz",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2601.19088",
+  "doi": "10.48550/arXiv.2601.19088",
   "doc_type": "Preprint",
   "rq": [
    "RQ1"
@@ -1799,7 +2056,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "104"
+  ]
  },
  {
   "title": "IBM PAIRS: Scalable big geospatial-temporal data and analytics as-a-service",
@@ -1844,7 +2104,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "1"
+  ]
  },
  {
   "title": "Detecting Server-Side Request Forgery (SSRF) Vulnerabilities in REST API Fuzz Testing",
@@ -1859,7 +2122,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "109"
+  ]
  },
  {
   "title": "Mutative BFO-Based Scheduling Algorithm for Cloud Environment",
@@ -1881,7 +2147,7 @@
   "authors": "S., Yulianto, Semi; R.R., Abdullah, Roni Reza; B., Soewito, Benfano",
   "year": "2023",
   "venue": "1st IEEE International Conference on Cryptography, Informatics, and Cybersecurity, ICoCICs 2023",
-  "doi": "10.1109/icocics58778.2023.10276919",
+  "doi": "10.1109/ICoCICs58778.2023.10276919",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -1889,7 +2155,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "37"
+  ]
  },
  {
   "title": "A Novel Multi-Objective Optimization Based Evolutionary Algorithm for Optimize the Services of Internet of Everything",
@@ -1934,7 +2203,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "89"
+  ]
  },
  {
   "title": "Securing Legacy Code with the TRACER Platform",
@@ -1949,7 +2221,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "90"
+  ]
  },
  {
   "title": "Mutation Testing of WS-BPEL",
@@ -1962,9 +2237,9 @@
    "RQ2"
   ],
   "provenance": "citation chasing",
-  "decision": "included",
-  "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "decision": "removed at record audit",
+  "exclusion_reason": "duplicate of record 18 (2026-12-24)",
+  "exclusion_evidence": "No paper with this title, year and venue exists in Crossref or Scite; the only match for author and topic is record 18 (An empirical study on mutation testing of WS-BPEL programs, The Computer Journal, 10.1093/comjnl/bxw076). The record entered through the update pass from a BibTeX entry without DOI."
  },
  {
   "title": "SADM-SDNC: security anomaly detection and mitigation in software-defined networking using C-support vector classification",
@@ -1994,14 +2269,17 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "110"
+  ]
  },
  {
   "title": "An Automated Vulnerability Assessment Approach for WebAPI that Considers Requests and Responses",
   "authors": "T., Taya, Toru; M., Hanada, Masaki; Y., Murakami, Yoichi; A., Waseda, Atsushi; Y., Ishida, Yuki; T., Mimura, Takao; M., Kim, Moowan; E., Nunohiro, Eiji",
   "year": "2022",
   "venue": "International Conference on Advanced Communication Technology, ICACT",
-  "doi": "10.23919/icact53585.2022.9728941",
+  "doi": "10.23919/ICACT53585.2022.9728941",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -2009,14 +2287,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "43"
+  ]
  },
  {
   "title": "Protocol-based testing of firewalls",
   "authors": "T., Tuglular, Tugkan; F., Belli, Fevzi",
   "year": "2009",
-  "venue": "",
-  "doi": "10.1109/seefm.2009.14",
+  "venue": "2009 Fourth South-East European Workshop on Formal Methods",
+  "doi": "10.1109/SEEFM.2009.14",
   "doc_type": "Conference paper",
   "rq": [
    "RQ1"
@@ -2024,14 +2305,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "12"
+  ]
  },
  {
   "title": "Vulnerabilities and Secure Design Strategies in RESTful Web APIs: A Systematic Literature Review",
   "authors": "Tamariz-Moreno, A. Michelle; Carrera-Colorado, Eduardo; Ocharán-Hernández, Jorge Octavio; Pérez-Arriaga, Juan Carlos; Limón, Xavier",
   "year": "2025",
   "venue": "2025 13th International Conference in Software Engineering Research and Innovation (CONISOFT)",
-  "doi": "10.1109/conisoft66928.2025.00038",
+  "doi": "10.1109/CONISOFT66928.2025.00038",
   "doc_type": "Conference paper",
   "rq": [
    "RQ4"
@@ -2039,7 +2323,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "92"
+  ]
  },
  {
   "title": "RESTing-LLAMA: Large Language Model Based REST API Fuzzing",
@@ -2054,7 +2341,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "111"
+  ]
  },
  {
   "title": "Monitoring Software Tool to Prevent Data Leaks in a RESTful API",
@@ -2069,7 +2359,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "59"
+  ]
  },
  {
   "title": "Enhancing Microservices Security with Token-Based Access Control Method",
@@ -2084,7 +2377,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "93"
+  ]
  },
  {
   "title": "Cost-Driven Scheduling for Deadline-Based Workflow Across Multiple Clouds",
@@ -2114,14 +2410,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "96"
+  ]
  },
  {
   "title": "If It’s Not Secure, It Should Not Compile: Preventing DOM-Based XSS in Large-Scale Web Development with API Hardening",
   "authors": "Wang, Pei; Bangert, Julian; Kern, Christoph",
   "year": "2021",
   "venue": "2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)",
-  "doi": "10.1109/icse43902.2021.00123",
+  "doi": "10.1109/ICSE43902.2021.00123",
   "doc_type": "Conference paper",
   "rq": [
    "RQ4"
@@ -2129,7 +2428,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "94"
+  ]
  },
  {
   "title": "Beyond REST: Introducing APIF for Comprehensive API Vulnerability Fuzzing",
@@ -2144,7 +2446,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "95"
+  ]
  },
  {
   "title": "Preserving privacy while revealing thumbnail for content-based encrypted image retrieval in the cloud",
@@ -2189,7 +2494,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "97"
+  ]
  },
  {
   "title": "A mutation approach of detecting SQL injection vulnerabilities",
@@ -2204,14 +2512,17 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "3"
+  ]
  },
  {
   "title": "API Security Based on Automatic OpenAPI Mapping",
   "authors": "Y., Levi, Yarin; R., Dubin, Ran",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2604.19471",
+  "doi": "10.48550/arXiv.2604.19471",
   "doc_type": "Preprint",
   "rq": [
    "RQ5"
@@ -2219,7 +2530,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "115"
+  ]
  },
  {
   "title": "RNA-TVcurve: A Web server for RNA secondary structure comparison based on a multi-scale similarity of its triple vector curve representation",
@@ -2241,7 +2555,7 @@
   "authors": "Y., Tseng, Yuchia; Z., Zhang, Zonghua; F., Naït-Abdesselam, Farid",
   "year": "2016",
   "venue": "17th International Conference on Parallel and Distributed Computing, Applications and Technologies, PDCAT 2016",
-  "doi": "10.1109/pdcat.2016.064",
+  "doi": "10.1109/PDCAT.2016.064",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"
@@ -2249,7 +2563,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "52"
+  ]
  },
  {
   "title": "An improved genetic algorithm of web services composition with QOS",
@@ -2279,7 +2596,10 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "98"
+  ]
  },
  {
   "title": "NSGA-II-AMO: A Faster Genetic Algorithm for QWSCP",
@@ -2309,7 +2629,10 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "112"
+  ]
  },
  {
   "title": "Restlogic: Detecting logic vulnerabilities in cloud rest apis",
@@ -2324,7 +2647,10 @@
   "provenance": "database",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "30"
+  ]
  },
  {
   "title": "Adaptive Hypermutation for Search-Based System Test Generation: A Study on REST APIs with EvoMaster",
@@ -2339,14 +2665,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "99"
+  ]
  },
  {
   "title": "RESTLess: Enhancing State-of-the-Art REST API Fuzzing With LLMs in Cloud Service Computing",
   "authors": "Zheng, Tao; Shao, Jiang; Dai, Jinqiao; Jiang, Shuyu; Chen, Xingshu; Shen, Changxiang",
   "year": "2024",
   "venue": "IEEE Transactions on Services Computing",
-  "doi": "10.1109/tsc.2024.3489441",
+  "doi": "10.1109/TSC.2024.3489441",
   "doc_type": "Article",
   "rq": [
    "RQ3"
@@ -2354,13 +2683,16 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "101"
+  ]
  },
  {
   "title": "KubeFuzzer: Automating RESTful API Vulnerability Detection in Kubernetes",
   "authors": "Zheng, Tao; Tang, Rui; Chen, Xingshu; Shen, Changxiang",
   "year": "2024",
-  "venue": "Computers, Materials &amp; Continua",
+  "venue": "Computers, Materials and Continua",
   "doi": "10.32604/cmc.2024.055180",
   "doc_type": "Article",
   "rq": [
@@ -2369,11 +2701,14 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "100"
+  ]
  },
  {
   "title": "Two Stage Deep Learning Based Stacked Ensemble Model for Web Application Security",
-  "authors": "",
+  "authors": "Sevri, M.; Karacan, H.",
   "year": "2022",
   "venue": "KSII Transactions on Internet and Information Systems",
   "doi": "10.3837/tiis.2022.02.014",
@@ -2384,14 +2719,17 @@
   "provenance": "citation chasing",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "88"
+  ]
  },
  {
   "title": "Enhancing REST API Fuzzing with Access Policy Violation Checks and Injection Attacks",
   "authors": "Ö., Şahin, Ömür; M., Zhang, Man; A., Arcuri, Andrea",
   "year": "2026",
   "venue": "arXiv",
-  "doi": "10.48550/arxiv.2604.00702",
+  "doi": "10.48550/arXiv.2604.00702",
   "doc_type": "Preprint",
   "rq": [
    "RQ1"
@@ -2399,6 +2737,9 @@
   "provenance": "citation index",
   "decision": "included",
   "exclusion_reason": "",
-  "exclusion_evidence": ""
+  "exclusion_evidence": "",
+  "corpus_ids": [
+   "102"
+  ]
  }
 ]

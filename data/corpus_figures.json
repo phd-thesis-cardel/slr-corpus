@@ -1,0 +1,302 @@
+{
+ "_source": "record-level corpus, one row per RQ-assignment, with citation and keyword fields",
+ "ref_year": 2026,
+ "assignments": 115,
+ "studies": 113,
+ "studies_in_two_questions": 2,
+ "assignments_with_doi": 108,
+ "studies_with_doi": 106,
+ "by_question": {
+  "RQ1": 21,
+  "RQ2": 17,
+  "RQ3": 50,
+  "RQ4": 12,
+  "RQ5": 15
+ },
+ "by_stream": {
+  "Database queries": 65,
+  "Citation chasing": 35,
+  "Citation index": 15
+ },
+ "profile": {
+  "RQ1": {
+   "n": 21,
+   "database": 13,
+   "update": 3,
+   "citation_index": 5,
+   "year_median": 2017,
+   "year_q1": 2013.0,
+   "year_q3": 2025.0,
+   "year_min": 2008,
+   "year_max": 2026,
+   "from_2021": 9,
+   "citations_mean": 12.6,
+   "citations_median": 4.0,
+   "citations_max": 92,
+   "per_year_mean": 1.06,
+   "per_year_median": 0.5,
+   "uncited": 6
+  },
+  "RQ2": {
+   "n": 17,
+   "database": 13,
+   "update": 2,
+   "citation_index": 2,
+   "year_median": 2017,
+   "year_q1": 2012.0,
+   "year_q3": 2022.0,
+   "year_min": 2008,
+   "year_max": 2026,
+   "from_2021": 6,
+   "citations_mean": 12.3,
+   "citations_median": 7.0,
+   "citations_max": 52,
+   "per_year_mean": 1.24,
+   "per_year_median": 0.67,
+   "uncited": 4
+  },
+  "RQ3": {
+   "n": 50,
+   "database": 28,
+   "update": 17,
+   "citation_index": 5,
+   "year_median": 2023.0,
+   "year_q1": 2021.25,
+   "year_q3": 2024.0,
+   "year_min": 2014,
+   "year_max": 2026,
+   "from_2021": 40,
+   "citations_mean": 13.1,
+   "citations_median": 1.5,
+   "citations_max": 180,
+   "per_year_mean": 2.03,
+   "per_year_median": 0.45,
+   "uncited": 15
+  },
+  "RQ4": {
+   "n": 12,
+   "database": 2,
+   "update": 9,
+   "citation_index": 1,
+   "year_median": 2024.0,
+   "year_q1": 2020.75,
+   "year_q3": 2024.25,
+   "year_min": 2013,
+   "year_max": 2026,
+   "from_2021": 9,
+   "citations_mean": 8.7,
+   "citations_median": 5.5,
+   "citations_max": 35,
+   "per_year_mean": 1.8,
+   "per_year_median": 0.71,
+   "uncited": 5
+  },
+  "RQ5": {
+   "n": 15,
+   "database": 9,
+   "update": 4,
+   "citation_index": 2,
+   "year_median": 2023,
+   "year_q1": 2021.5,
+   "year_q3": 2025.0,
+   "year_min": 2014,
+   "year_max": 2026,
+   "from_2021": 13,
+   "citations_mean": 4.4,
+   "citations_median": 2.0,
+   "citations_max": 19,
+   "per_year_mean": 0.96,
+   "per_year_median": 0.23,
+   "uncited": 6
+  },
+  "All": {
+   "n": 115,
+   "database": 65,
+   "update": 35,
+   "citation_index": 15,
+   "year_median": 2023,
+   "year_q1": 2018.5,
+   "year_q3": 2024.0,
+   "year_min": 2008,
+   "year_max": 2026,
+   "from_2021": 77,
+   "citations_mean": 11.3,
+   "citations_median": 2.0,
+   "citations_max": 180,
+   "per_year_mean": 1.58,
+   "per_year_median": 0.5,
+   "uncited": 36
+  }
+ },
+ "document_types": {
+  "Conference paper": {
+   "n": 63,
+   "percent": 55
+  },
+  "Article": {
+   "n": 41,
+   "percent": 36
+  },
+  "Preprint": {
+   "n": 7,
+   "percent": 6
+  },
+  "Review": {
+   "n": 2,
+   "percent": 2
+  },
+  "Book chapter": {
+   "n": 2,
+   "percent": 2
+  }
+ },
+ "venues": {
+  "distinct": 91,
+  "top": [
+   [
+    "arXiv",
+    7
+   ],
+   [
+    "ACM Transactions on Software Engineering and Methodology",
+    4
+   ],
+   [
+    "Lecture Notes in Computer Science",
+    3
+   ],
+   [
+    "5th IEEE International Conference on Software Testing, Verification and Validation, ICST 2012",
+    2
+   ],
+   [
+    "CEUR Workshop Proceedings",
+    2
+   ]
+  ],
+  "with_k_records": {
+   "7": 1,
+   "4": 1,
+   "3": 1,
+   "2": 13,
+   "1": 75
+  }
+ },
+ "years": {
+  "min": 2008,
+  "max": 2026,
+  "per_year": {
+   "2008": 3,
+   "2009": 1,
+   "2010": 1,
+   "2011": 2,
+   "2012": 5,
+   "2013": 3,
+   "2014": 7,
+   "2015": 1,
+   "2016": 2,
+   "2017": 2,
+   "2018": 2,
+   "2019": 6,
+   "2020": 3,
+   "2021": 7,
+   "2022": 9,
+   "2023": 14,
+   "2024": 20,
+   "2025": 13,
+   "2026": 14
+  }
+ },
+ "uncited_assignments": 36,
+ "citation_index_stream": {
+  "n": 15,
+  "of_ref_year": 14,
+  "uncited": 14
+ },
+ "keywords": {
+  "assignments_with_keywords": 65,
+  "distinct": 626,
+  "top20": [
+   [
+    "web services",
+    31
+   ],
+   [
+    "software testing",
+    19
+   ],
+   [
+    "websites",
+    16
+   ],
+   [
+    "testing",
+    14
+   ],
+   [
+    "application programming interfaces (api)",
+    13
+   ],
+   [
+    "mutation testing",
+    13
+   ],
+   [
+    "network security",
+    13
+   ],
+   [
+    "mutation operators",
+    12
+   ],
+   [
+    "authentication",
+    10
+   ],
+   [
+    "application programs",
+    9
+   ],
+   [
+    "mutation analysis",
+    9
+   ],
+   [
+    "security",
+    9
+   ],
+   [
+    "cryptography",
+    7
+   ],
+   [
+    "software design",
+    7
+   ],
+   [
+    "access control",
+    6
+   ],
+   [
+    "api security",
+    6
+   ],
+   [
+    "applications programming interfaces",
+    6
+   ],
+   [
+    "open source software",
+    6
+   ],
+   [
+    "web application",
+    6
+   ],
+   [
+    "web service",
+    6
+   ]
+  ]
+ }
+}

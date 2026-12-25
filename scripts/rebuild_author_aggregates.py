@@ -5,7 +5,8 @@ Derives authors_long.csv, autores_mas_productivos.csv and coautoria_edge_list.cs
 from the corpus, so that every author-level figure covers the same records as
 the rest of the bibliometric analysis.
 
-Author strings are taken from the "Authors" field and split on ";". Records
+Author strings are taken from the "Authors" field and split on ";", or on
+" and " in the records that came from a BibTeX entry. Records
 without an author field are skipped and reported. Co-authorship edges are
 undirected and counted once per shared article, with the pair ordered so that
 the same collaboration always produces the same row.
@@ -33,7 +34,9 @@ def backup(path: Path) -> None:
 def split_authors(value) -> list[str]:
     if not isinstance(value, str) or not value.strip():
         return []
-    return [a.strip() for a in value.split(";") if a.strip()]
+    # BibTeX-derived records join their authors with " and " and carry no ";".
+    sep = ";" if ";" in value or " and " not in value else " and "
+    return [a.strip() for a in value.split(sep) if a.strip()]
 
 
 def author_key(name: str) -> tuple[str, str] | None:

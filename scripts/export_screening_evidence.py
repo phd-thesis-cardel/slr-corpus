@@ -34,6 +34,8 @@ def main() -> int:
         records = json.load(fh)
     excluded = [r for r in records if r["decision"] == "excluded"]
     included = [r for r in records if r["decision"] == "included"]
+    audited = [r for r in records
+               if r["decision"] not in ("included", "excluded")]
 
     by_rq: dict[str, list] = defaultdict(list)
     for rec in excluded:
@@ -55,6 +57,7 @@ def main() -> int:
         f"- Studies judged: **{len(records)}**",
         f"- Included: **{len(included)}**",
         f"- Excluded: **{len(excluded)}**",
+        f"- Removed at the record audit: **{len(audited)}**",
         "",
         "Each exclusion carries its reason and a verbatim fragment of the source "
         "record behind it, so a decision can be checked study by study rather "
@@ -76,6 +79,19 @@ def main() -> int:
                 lines += [f"*Reason.* {rec['exclusion_reason']}", ""]
             if rec.get("exclusion_evidence"):
                 lines += [f"> {rec['exclusion_evidence'].strip().strip(chr(34))}", ""]
+
+    if audited:
+        lines += ["## Removed at the record audit", "",
+                  "These records passed the screening and were removed later, "
+                  "when the audit of the included records found the defect "
+                  "stated below. `../data/record_audit.csv` logs each one.", ""]
+        for rec in audited:
+            venue = rec.get("venue") or "(no venue field)"
+            doi = rec.get("doi") or "(no DOI)"
+            lines += [f"**{rec['title']}**  ",
+                      f"{rec.get('year', '')} · {venue} · {doi}", "",
+                      f"*Reason.* {rec['exclusion_reason']}", "",
+                      f"> {rec['exclusion_evidence'].strip()}", ""]
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:

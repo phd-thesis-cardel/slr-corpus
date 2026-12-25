@@ -11,8 +11,9 @@ tags: [slr, prisma, screening, corpus]
 Studies were judged against the inclusion and exclusion criteria of the review, in particular the two exclusion clauses that read *Publications not directly related to RESTful API security or mutation testing* and *Articles focusing on non-RESTful API security or unrelated mutation testing domains*. The scope of the review admits adjacent work on web services, fault injection and stateful fuzzing, so a study is excluded only when it belongs to a different field altogether.
 
 - Studies judged: **160**
-- Included: **114**
+- Included: **113**
 - Excluded: **46**
+- Removed at the record audit: **1**
 
 Each exclusion carries its reason and a verbatim fragment of the source record behind it, so a decision can be checked study by study rather than accepted wholesale. The included studies are listed with their characteristics in `../data/corpus.csv`.
 
@@ -349,4 +350,15 @@ Each exclusion carries its reason and a verbatim fragment of the source record b
 *Reason.* Program-comprehension and NLP tooling packaged as a RESTful micro-service, with no API security or testing contribution.
 
 > Associating messages to conversations is called conversation disentanglement, a useful and necessary pre-processing step to analyze datasets of instant messages"; keywords "conversation disentanglement; instant messaging
+
+## Removed at the record audit
+
+These records passed the screening and were removed later, when the audit of the included records found the defect stated below. `../data/record_audit.csv` logs each one.
+
+**Mutation Testing of WS-BPEL**  
+2017 · Software & Systems Modeling · (no DOI)
+
+*Reason.* duplicate of record 18 (2026-12-24)
+
+> No paper with this title, year and venue exists in Crossref or Scite; the only match for author and topic is record 18 (An empirical study on mutation testing of WS-BPEL programs, The Computer Journal, 10.1093/comjnl/bxw076). The record entered through the update pass from a BibTeX entry without DOI.
 

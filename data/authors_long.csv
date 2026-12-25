@@ -242,7 +242,11 @@ Article_ID,Author,RQ
 66,"Mehfuz, Shabana",RQ4: Mitigation strategies
 66,"Urooj, Shabana",RQ4: Mitigation strategies
 66,"Alsubaie, Najah",RQ4: Mitigation strategies
-67,"Alonso, Juan C. and Martin-Lopez, Alberto and Segura, Sergio and Bavota, Gabriele and Ruiz-Cort{\'e",RQ3: Vulnerability factors
+67,"Alonso, Juan C.",RQ3: Vulnerability factors
+67,"Martin-Lopez, Alberto",RQ3: Vulnerability factors
+67,"Segura, Sergio",RQ3: Vulnerability factors
+67,"Bavota, Gabriele",RQ3: Vulnerability factors
+67,"Ruiz-Cortés, Antonio",RQ3: Vulnerability factors
 68,"Arcuri, Andrea",RQ2: Limitations & challenges
 68,"Zhang, Man",RQ2: Limitations & challenges
 68,"Galeotti, Juan",RQ2: Limitations & challenges
@@ -282,11 +286,15 @@ Article_ID,Author,RQ
 76,"Gupta, R. K.",RQ4: Mitigation strategies
 77,"Habib, Beenish",RQ3: Vulnerability factors
 77,"Khursheed, Farida",RQ3: Vulnerability factors
-78,"Hannousse, Abdelhakim and Yahiouche, Salima and Nait-Hamoud, Mohamed Cherif",RQ4: Mitigation strategies
+78,"Hannousse, Abdelhakim",RQ4: Mitigation strategies
+78,"Yahiouche, Salima",RQ4: Mitigation strategies
+78,"Nait-Hamoud, Mohamed Cherif",RQ4: Mitigation strategies
 79,"Khan, Md Shohel",RQ4: Mitigation strategies
 79,"Siam, Rubaiyat Sha Fardin",RQ4: Mitigation strategies
 79,"Adnan, Muhammad Abdullah",RQ4: Mitigation strategies
-80,"Kim, Myeongsoo and Sinha, Saurabh and Orso, Alessandro",RQ3: Vulnerability factors
+80,"Kim, Myeongsoo",RQ3: Vulnerability factors
+80,"Sinha, Saurabh",RQ3: Vulnerability factors
+80,"Orso, Alessandro",RQ3: Vulnerability factors
 81,"Li, Wanpeng",RQ3: Vulnerability factors
 81,"Guo, Yuejun",RQ3: Vulnerability factors
 82,"Liu, Yi",RQ3: Vulnerability factors
@@ -315,13 +323,21 @@ Article_ID,Author,RQ
 86,"Ruiz-Cortés, Antonio",RQ5: Security misconfigurations
 87,"Putera, Danar Gumilang",RQ3: Vulnerability factors
 87,"Harwahyu, Ruki",RQ3: Vulnerability factors
+88,"Sevri, M.",RQ3: Vulnerability factors
+88,"Karacan, H.",RQ3: Vulnerability factors
 89,"Sivaselvan, N.",RQ4: Mitigation strategies
 89,"Bhat, K. Vivekananda",RQ4: Mitigation strategies
 89,"Rajarajan, Muttukrishnan",RQ4: Mitigation strategies
 89,"Das, Ashok Kumar",RQ4: Mitigation strategies
 89,"Rodrigues, Joel J. P. C.",RQ4: Mitigation strategies
-90,"Stroggylos, Kostas and others",RQ3: Vulnerability factors
-91,"Sun, Chang-ai and others",RQ2: Limitations & challenges
+90,"K., Stroggylos, Konstantinos",RQ3: Vulnerability factors
+90,"D., Mitropoulos, Dimitris",RQ3: Vulnerability factors
+90,"Z., Tzermias, Zacharias",RQ3: Vulnerability factors
+90,"P., Papadopoulos, Panagiotis",RQ3: Vulnerability factors
+90,"F., Rafailidis, Fotios",RQ3: Vulnerability factors
+90,"D., Spinellis, Diomidis",RQ3: Vulnerability factors
+90,"S., Ioannidis, Sotiris",RQ3: Vulnerability factors
+90,"P., Katsaros, Panagiotis",RQ3: Vulnerability factors
 92,"Tamariz-Moreno, A. Michelle",RQ4: Mitigation strategies
 92,"Carrera-Colorado, Eduardo",RQ4: Mitigation strategies
 92,"Ocharán-Hernández, Jorge Octavio",RQ4: Mitigation strategies

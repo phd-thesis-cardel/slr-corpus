@@ -15,11 +15,29 @@ Author1,Author2,Weight
 "C., Sun, Chang'ai","T.Y., Chen, Tsong Yueh",2
 "Chen, Xingshu","Shen, Changxiang",2
 "Chen, Xingshu","Zheng, Tao",2
+"D., Mitropoulos, Dimitris","D., Spinellis, Diomidis",2
+"D., Mitropoulos, Dimitris","F., Rafailidis, Fotios",2
+"D., Mitropoulos, Dimitris","K., Stroggylos, Konstantinos",2
+"D., Mitropoulos, Dimitris","P., Katsaros, Panagiotis",2
+"D., Mitropoulos, Dimitris","P., Papadopoulos, Panagiotis",2
+"D., Mitropoulos, Dimitris","S., Ioannidis, Sotiris",2
+"D., Mitropoulos, Dimitris","Z., Tzermias, Zacharias",2
+"D., Spinellis, Diomidis","F., Rafailidis, Fotios",2
+"D., Spinellis, Diomidis","K., Stroggylos, Konstantinos",2
+"D., Spinellis, Diomidis","P., Katsaros, Panagiotis",2
+"D., Spinellis, Diomidis","P., Papadopoulos, Panagiotis",2
+"D., Spinellis, Diomidis","S., Ioannidis, Sotiris",2
+"D., Spinellis, Diomidis","Z., Tzermias, Zacharias",2
 "D., Towey, Dave","H., Wang, Huanhuan",2
 "D., Towey, Dave","J., Chen, Jinfu",2
 "D., Towey, Dave","Y., Zhan, Yongzhao",2
 "D., Truscan, Dragos","F., Siavashi, Faezeh",2
 "D., Truscan, Dragos","J., Vain, Jüri",2
+"F., Rafailidis, Fotios","K., Stroggylos, Konstantinos",2
+"F., Rafailidis, Fotios","P., Katsaros, Panagiotis",2
+"F., Rafailidis, Fotios","P., Papadopoulos, Panagiotis",2
+"F., Rafailidis, Fotios","S., Ioannidis, Sotiris",2
+"F., Rafailidis, Fotios","Z., Tzermias, Zacharias",2
 "F., Siavashi, Faezeh","J., Vain, Jüri",2
 "G., Wang, Guan","K., Cai, Kaiyuan",2
 "G., Wang, Guan","T.Y., Chen, Tsong Yueh",2
@@ -29,7 +47,17 @@ Author1,Author2,Weight
 "J., Offutt, Jeff","M., Polo, Macario",2
 "J., Oudinet, Johan","M., Büchler, Matthias",2
 "K., Cai, Kaiyuan","T.Y., Chen, Tsong Yueh",2
+"K., Stroggylos, Konstantinos","P., Katsaros, Panagiotis",2
+"K., Stroggylos, Konstantinos","P., Papadopoulos, Panagiotis",2
+"K., Stroggylos, Konstantinos","S., Ioannidis, Sotiris",2
+"K., Stroggylos, Konstantinos","Z., Tzermias, Zacharias",2
+"P., Katsaros, Panagiotis","P., Papadopoulos, Panagiotis",2
+"P., Katsaros, Panagiotis","S., Ioannidis, Sotiris",2
+"P., Katsaros, Panagiotis","Z., Tzermias, Zacharias",2
+"P., Papadopoulos, Panagiotis","S., Ioannidis, Sotiris",2
+"P., Papadopoulos, Panagiotis","Z., Tzermias, Zacharias",2
 "Q., Li, Qing","Y., Zhan, Yongzhao",2
+"S., Ioannidis, Sotiris","Z., Tzermias, Zacharias",2
 "Shen, Changxiang","Zheng, Tao",2
 "A., Almjnoony, Ayman","F., Sheldon, Frederick T.",1
 "A., Almjnoony, Ayman","J., Alves-Foss, Jim",1
@@ -106,6 +134,10 @@ Author1,Author2,Weight
 "Ahmad, Shahnawaz","Alsubaie, Najah",1
 "Ahmad, Shahnawaz","Mehfuz, Shabana",1
 "Ahmad, Shahnawaz","Urooj, Shabana",1
+"Alonso, Juan C.","Bavota, Gabriele",1
+"Alonso, Juan C.","Martin-Lopez, Alberto",1
+"Alonso, Juan C.","Ruiz-Cortés, Antonio",1
+"Alonso, Juan C.","Segura, Sergio",1
 "Alsubaie, Najah","Mehfuz, Shabana",1
 "Alsubaie, Najah","Urooj, Shabana",1
 "Arumugam, Ashwin Senthil","Hussain, Syed Rafiul",1
@@ -149,6 +181,9 @@ Author1,Author2,Weight
 "Basney, J.","Dooley, R.",1
 "Basney, J.","Stubbs, J.",1
 "Baucas, M.J.","Spachos, P.",1
+"Bavota, Gabriele","Martin-Lopez, Alberto",1
+"Bavota, Gabriele","Ruiz-Cortés, Antonio",1
+"Bavota, Gabriele","Segura, Sergio",1
 "Bhat, K. Vivekananda","Das, Ashok Kumar",1
 "Bhat, K. Vivekananda","Rajarajan, Muttukrishnan",1
 "Bhat, K. Vivekananda","Rodrigues, Joel J. P. C.",1
@@ -260,22 +295,9 @@ Author1,Author2,Weight
 "Correia, João Lucas","Wiese, Igor",1
 "D., Appelt, Dennis","L.C., Briand, Lionel C.",1
 "D., Appelt, Dennis","N., Alshahwan, Nadia",1
-"D., Mitropoulos, Dimitris","D., Spinellis, Diomidis",1
-"D., Mitropoulos, Dimitris","F., Rafailidis, Fotios",1
-"D., Mitropoulos, Dimitris","K., Stroggylos, Konstantinos",1
-"D., Mitropoulos, Dimitris","P., Katsaros, Panagiotis",1
-"D., Mitropoulos, Dimitris","P., Papadopoulos, Panagiotis",1
-"D., Mitropoulos, Dimitris","S., Ioannidis, Sotiris",1
-"D., Mitropoulos, Dimitris","Z., Tzermias, Zacharias",1
 "D., Ničković, Dejan","D., Yadav, Drishti",1
 "D., Ničković, Dejan","E., Bartocci, Ezio",1
 "D., Ničković, Dejan","L., Mariani, Leonardo",1
-"D., Spinellis, Diomidis","F., Rafailidis, Fotios",1
-"D., Spinellis, Diomidis","K., Stroggylos, Konstantinos",1
-"D., Spinellis, Diomidis","P., Katsaros, Panagiotis",1
-"D., Spinellis, Diomidis","P., Papadopoulos, Panagiotis",1
-"D., Spinellis, Diomidis","S., Ioannidis, Sotiris",1
-"D., Spinellis, Diomidis","Z., Tzermias, Zacharias",1
 "D., Towey, Dave","R., Huang, Rubing",1
 "D., Towey, Dave","Q., Li, Qing",1
 "D., Towey, Dave","G., Wang, Guan",1
@@ -357,11 +379,6 @@ Author1,Author2,Weight
 "F., Belli, Fevzi","T., Tuglular, Tugkan",1
 "F., Naït-Abdesselam, Farid","Y., Tseng, Yuchia",1
 "F., Naït-Abdesselam, Farid","Z., Zhang, Zonghua",1
-"F., Rafailidis, Fotios","K., Stroggylos, Konstantinos",1
-"F., Rafailidis, Fotios","P., Katsaros, Panagiotis",1
-"F., Rafailidis, Fotios","P., Papadopoulos, Panagiotis",1
-"F., Rafailidis, Fotios","S., Ioannidis, Sotiris",1
-"F., Rafailidis, Fotios","Z., Tzermias, Zacharias",1
 "F., Salzano, Francesco","R., Pareschi, Remo",1
 "F., Sheldon, Frederick T.","J., Alves-Foss, Jim",1
 "F., Sheldon, Frederick T.","R., Alshamrani, Rayan",1
@@ -428,6 +445,8 @@ Author1,Author2,Weight
 "H., Moraliyage, Harsha","T.D., Jayawickrama, Thamindu D.",1
 "H., Wang, Huanhuan","R., Huang, Rubing",1
 "Habib, Beenish","Khursheed, Farida",1
+"Hannousse, Abdelhakim","Nait-Hamoud, Mohamed Cherif",1
+"Hannousse, Abdelhakim","Yahiouche, Salima",1
 "Harwahyu, Ruki","Putera, Danar Gumilang",1
 "Hussain, Syed Rafiul","K S, Sathiyajith",1
 "Hussain, Syed Rafiul","Yang, Tianchang",1
@@ -475,16 +494,15 @@ Author1,Author2,Weight
 "K S, Sathiyajith","Yang, Tianchang",1
 "K., Aydln, Kerem","O., Çetin, Orçun",1
 "K., Aydln, Kerem","R., Ylldlrlm, Recep",1
-"K., Stroggylos, Konstantinos","P., Katsaros, Panagiotis",1
-"K., Stroggylos, Konstantinos","P., Papadopoulos, Panagiotis",1
-"K., Stroggylos, Konstantinos","S., Ioannidis, Sotiris",1
-"K., Stroggylos, Konstantinos","Z., Tzermias, Zacharias",1
 "K., Zimmermann, Keven","V., Gadey, Varun",1
+"Karacan, H.","Sevri, M.",1
 "Kern, Christoph","Wang, Pei",1
 "Khan, Md Shohel","Siam, Rubaiyat Sha Fardin",1
 "Khatiwada, Pankaj","Prinz, Andreas",1
 "Kim, J.J.","Lingga, P.",1
 "Kim, J.J.","Park, J.",1
+"Kim, Myeongsoo","Orso, Alessandro",1
+"Kim, Myeongsoo","Sinha, Saurabh",1
 "Klym, H.","Konuhova, M.",1
 "Klym, H.","Popov, A.I.",1
 "Konuhova, M.","Popov, A.I.",1
@@ -589,6 +607,8 @@ Author1,Author2,Weight
 "Ma, Shuoyoucheng","Xie, Wei",1
 "Ma, Shuoyoucheng","Yang, Wantong",1
 "Ma, Shuoyoucheng","Zhou, Yuan",1
+"Martin-Lopez, Alberto","Ruiz-Cortés, Antonio",1
+"Martin-Lopez, Alberto","Segura, Sergio",1
 "Matei, Oliviu","Pasca, Emil Marian",1
 "Mehfuz, Shabana","Urooj, Shabana",1
 "Meng, Wei","Zhang, Chao",1
@@ -603,6 +623,7 @@ Author1,Author2,Weight
 "N., Thennakoon, Nipun","T., Madusanka, Tiroshan",1
 "N., Thennakoon, Nipun","T.D., Jayawickrama, Thamindu D.",1
 "N.D., Wirasbawa, Nicholas Dwiarto","Y., Khaeruzzaman, Yaman",1
+"Nait-Hamoud, Mohamed Cherif","Yahiouche, Salima",1
 "Nie, Changhai","Niu, Xintao",1
 "Nie, Changhai","Pan, Zhenyu",1
 "Nie, Changhai","Wang, Shaohua",1
@@ -619,14 +640,10 @@ Author1,Author2,Weight
 "Ocharán-Hernández, Jorge Octavio","Tamariz-Moreno, A. Michelle",1
 "Oliveira, Rui André","Raga, Miquel Martínez",1
 "Oliveira, Rui André","Vieira, Marco",1
+"Orso, Alessandro","Sinha, Saurabh",1
 "P., Arévalo, Paco","W., Fuertes, Walter",1
 "P., Frosi-Rosa, Pedro","R., Moreira, Rodrigo",1
 "P., Frosi-Rosa, Pedro","R.S., Miani, Rodrigo S.",1
-"P., Katsaros, Panagiotis","P., Papadopoulos, Panagiotis",1
-"P., Katsaros, Panagiotis","S., Ioannidis, Sotiris",1
-"P., Katsaros, Panagiotis","Z., Tzermias, Zacharias",1
-"P., Papadopoulos, Panagiotis","S., Ioannidis, Sotiris",1
-"P., Papadopoulos, Panagiotis","Z., Tzermias, Zacharias",1
 "P., Rattanukul, Pattarakrit","P., Watanakulcharus, Pumipat",1
 "P., Rattanukul, Pattarakrit","T., Nearunchorn, Tanapol",1
 "P., Rattanukul, Pattarakrit","T., Sunetnanta, Thanwadee",1
@@ -668,10 +685,10 @@ Author1,Author2,Weight
 "Ribeiro, Márcio","Wiese, Igor",1
 "Rocha, João Vitor Souza","Wiese, Igor",1
 "Rodrigues, Joel J. P. C.","Sivaselvan, N.",1
+"Ruiz-Cortés, Antonio","Segura, Sergio",1
 "S., Hettiarachchi, Saman","S., Malalgoda, Sanjeewa",1
 "S., Hettiarachchi, Saman","T., Madusanka, Tiroshan",1
 "S., Hettiarachchi, Saman","T.D., Jayawickrama, Thamindu D.",1
-"S., Ioannidis, Sotiris","Z., Tzermias, Zacharias",1
 "S., Karuppayah, Shankar","S., Manickam, Selvakumar",1
 "S., Malalgoda, Sanjeewa","T., Madusanka, Tiroshan",1
 "S., Malalgoda, Sanjeewa","T.D., Jayawickrama, Thamindu D.",1
