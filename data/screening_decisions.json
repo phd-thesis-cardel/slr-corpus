@@ -150,12 +150,12 @@
   "exclusion_evidence": ""
  },
  {
-  "title": "SATORI",
+  "title": "SATORI: Static Test Oracle Generation for REST APIs",
   "authors": "Alonso, Juan C. and Martin-Lopez, Alberto and Segura, Sergio and Bavota, Gabriele and Ruiz-Cort{\\'e",
   "year": "2025",
-  "venue": "IEEE/ACM 47th International Conference on Software Engineering",
-  "doi": "",
-  "doc_type": "Article",
+  "venue": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "doi": "10.1109/ASE63991.2025.00116",
+  "doc_type": "Conference paper",
   "rq": [
    "RQ3"
   ],
@@ -1081,12 +1081,12 @@
   "exclusion_evidence": ""
  },
  {
-  "title": "A Multi-Agent Approach for REST",
+  "title": "A Multi-Agent Approach for REST API Testing with Semantic Graphs and LLM-Driven Inputs",
   "authors": "Kim, Myeongsoo and Sinha, Saurabh and Orso, Alessandro",
   "year": "2025",
   "venue": "IEEE/ACM 47th International Conference on Software Engineering (ICSE 2025)",
-  "doi": "",
-  "doc_type": "Article",
+  "doi": "10.1109/ICSE55347.2025.00179",
+  "doc_type": "Conference paper",
   "rq": [
    "RQ3"
   ],
@@ -1612,7 +1612,7 @@
   "year": "2014",
   "venue": "10th International Conference on Web Information Systems and Technologies, WEBIST 2014",
   "doi": "10.5220/0004833601600167",
-  "doc_type": "Article",
+  "doc_type": "Conference paper",
   "rq": [
    "RQ2"
   ],
@@ -1937,11 +1937,11 @@
   "exclusion_evidence": ""
  },
  {
-  "title": "Automated Testing of Access Control in RESTful",
-  "authors": "Stroggylos, Kostas and others",
+  "title": "Securing Legacy Code with the TRACER Platform",
+  "authors": "K., Stroggylos, Konstantinos; D., Mitropoulos, Dimitris; Z., Tzermias, Zacharias; P., Papadopoulos, Panagiotis; F., Rafailidis, Fotios; D., Spinellis, Diomidis; S., Ioannidis, Sotiris; P., Katsaros, Panagiotis",
   "year": "2014",
-  "venue": "2014 Panhellenic Conference on Informatics",
-  "doi": "",
+  "venue": "Proceedings of the 18th Panhellenic Conference on Informatics",
+  "doi": "10.1145/2645791.2645796",
   "doc_type": "Conference paper",
   "rq": [
    "RQ3"

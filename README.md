@@ -21,7 +21,7 @@ questions each, which is why the assignments exceed the study count. By
 provenance: 65 assignments from the database queries, 36 from citation chasing,
 15 from a citation index.
 
-Every included study carries a publication venue, and 104 of the 114 carry a
+Every included study carries a publication venue, and 106 of the 114 carry a
 Digital Object Identifier. Four of the 114 are secondary studies (systematic
 reviews, mapping studies, or surveys with a stated search), marked as such in
 the `design` column of the corpus.
