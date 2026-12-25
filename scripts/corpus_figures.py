@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Every figure the review reports, derived from the master corpus.
 
-Reads biblio_output/corpus_unificado.csv and never writes to it. Writes the
-aggregates the figure scripts consume and biblio_output/cifras_corpus.json,
-which holds each number quoted in the thesis and in the review article.
+Reads the record-level corpus and never writes to it. Writes the aggregates
+the figure scripts consume and a JSON file that holds each number quoted in
+the thesis and in the review article.
 
-    python3 cifras_corpus.py            # regenerate aggregates and cifras_corpus.json
-    python3 cifras_corpus.py --check    # fail if the files on disk differ from the corpus
+    python3 <this script>            # regenerate the aggregates and the JSON file
+    python3 <this script> --check    # fail if the files on disk differ from the corpus
 
 Definitions:
   assignment  one row of the corpus (a study counted once per research question)

@@ -39,9 +39,11 @@ WOS_URL = "https://api.clarivate.com/apis/wos-starter/v1/documents"
 SCOPUS_PAGE, WOS_PAGE = 25, 50
 WOS_DAILY_BUDGET = 45
 
-# The filters the review set through each interface, expressed inline so a
-# programmatic run matches a manual one. Language is not among them: the
-# review applied its language criterion at screening.
+# The filters the review set through each interface. The Scopus request
+# carries both; the Web of Science request carries the year filter only, so
+# it can return more records than a search with the document-type filter
+# set. Language is not among them: the review applied its language
+# criterion at screening.
 SCOPUS_FILTERS = (
     "PUBYEAR > 1999 AND PUBYEAR < 2027 "
     "AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re) OR DOCTYPE(ch))"

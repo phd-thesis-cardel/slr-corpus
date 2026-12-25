@@ -18,9 +18,9 @@ queries, the aggregate tables, and the code that derives them.
 | Included | **112** |
 | Research-question assignments | 114 |
 
-Per question: RQ1 21, RQ2 17, RQ3 50, RQ4 12, RQ5 15. Two studies answer two
+Per question: RQ1 21, RQ2 17, RQ3 50, RQ4 11, RQ5 15. Two studies answer two
 questions each, which is why the assignments exceed the study count. By
-provenance: 65 assignments from the database queries, 35 from the update pass,
+provenance: 65 assignments from the database queries, 34 from the update pass,
 15 from a citation index.
 
 ## Search and selection, stream by stream
@@ -32,13 +32,16 @@ questions, and two are repeated rows of one grant record. Five studies, six
 records before duplicate removal, were removed on language. Eight more were
 removed at screening and the reason for each was not logged. Two records
 returned only by Web of Science entered through the update pass and are counted
-there. That leaves 109.
+there. That leaves 109. The database exports are not redistributed, so a new
+run of the queries can be compared with these counts, but the removals cannot
+be replayed record by record from this artifact.
 
 **Update pass.** An automated pass submitted the term blocks to the OpenAlex,
 Scopus and Web of Science interfaces and screened the new candidates with a
 language model. It contributed 36 records. The stored model verdicts cover
 1,099 candidates and 14 of the 36 are among them; how the other 22 entered was
-not logged. The `provenance` column labels this stream `citation chasing`.
+not logged. The runner of that pass and its screening prompt are not part of
+this artifact. The `provenance` column labels this stream `citation chasing`.
 
 **Citation index.** A pass over the scite index, closed on 2 August 2026,
 surfaced 64 records through its queries and one more through citation chasing.
@@ -84,10 +87,25 @@ the `design` column of the corpus.
 | `data/*.csv` | The aggregates behind each figure: per year, per venue, per document type, per question, per keyword, per author |
 |  `queries/` | The search string for each question and each database |
 | `figures/` | The bibliometric figures |
-| `scripts/` | The queries as executed, the search runners, and the scripts that derive the author tables, the evidence document and the corpus figures |
+| `scripts/` | The queries as executed, the search runners, the script that recounts the corpus figures from the public files, and the scripts that derive the author tables, the evidence document and the corpus figures |
 |  `docs/screening-evidence.md` | The excluded studies grouped by question, each with its evidence |
 
 ## Reproducing
+
+The counts are checked first. From the root of the deposit, with the Python
+standard library and no network:
+
+```bash
+python3 scripts/check_counts.py
+```
+
+The script recounts from `data/corpus.csv` every figure of
+`data/corpus_figures.json` that needs no licensed field: studies, assignments,
+research questions, streams, document types, venues, years, and the year
+profile of each question. It then checks that the audit log, the screening
+decisions, the study keys and the bibliography agree with the corpus, and it
+exits with status 1 on the first disagreement. It names the figures it cannot
+recount, which are the ones built on citation counts and on keywords.
 
 The author tables and the evidence document derive from the files in `data/`,
 so they rebuild without touching a database:
@@ -114,7 +132,10 @@ The figures in `figures/` are drawn from those tables and are included as
 images; the plotting code is not part of this artifact.
 
 To run the searches themselves, see `queries/README.md`. Both APIs need a key of
-your own, and the Web of Science Starter API allows fifty requests per day.
+your own, and the Web of Science Starter API allows fifty requests per day. The
+counts of this review come from record exports of the two databases; the
+runner repeats the queries through the APIs, and on Web of Science it filters
+by year only.
 
 ## What this artifact does not redistribute
 
@@ -123,7 +144,10 @@ document type, provenance, and this review's own screening decisions.
 
 Abstracts, indexed keyword fields, affiliations and citation counts are the
 indexing work of Scopus and Web of Science and are not redistributed here. The
-scripts retrieve them again from both interfaces under your own credentials.
+search runner retrieves the bibliographic fields again under your own
+credentials, with the citation count for Scopus only. Abstracts and keyword
+fields come with a record export from each interface, which the runner does
+not fetch.
 Aggregates derived from those fields are included; the fields themselves are
 not.
 

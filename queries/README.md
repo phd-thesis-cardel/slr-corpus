@@ -42,7 +42,10 @@ API allows fifty requests per day and one per second, and a blind run can spend
 the day's allowance on one question.
 
 `../scripts/run_search.py` executes every query against both databases and
-writes the retrieved records as JSON.
+writes the retrieved records as JSON. It sets the year and document-type
+filters on Scopus and the year filter only on Web of Science, and
+`../scripts/probe_totals.py` sets the year filter only on both. Their counts
+can therefore exceed those of a search with the two filters above set.
 
 ```bash
 export SCOPUS_API_KEY=...      # https://dev.elsevier.com/
