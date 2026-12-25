@@ -36,12 +36,17 @@ there. That leaves 109. The database exports are not redistributed, so a new
 run of the queries can be compared with these counts, but the removals cannot
 be replayed record by record from this artifact.
 
-**Update pass.** An automated pass submitted the term blocks to the OpenAlex,
-Scopus and Web of Science interfaces and screened the new candidates with a
-language model. It contributed 36 records. The stored model verdicts cover
-1,099 candidates and 14 of the 36 are among them; how the other 22 entered was
-not logged. The runner of that pass and its screening prompt are not part of
-this artifact. The `provenance` column labels this stream `citation chasing`.
+**Update pass.** The update pass contributed 36 records. They entered the
+corpus on 3 May 2026, when an audit of the review draft against the corpus
+found studies that the synthesis cited and the corpus did not hold; all 36 were
+already cited in the draft on that date. An automated search of April 2026 had
+submitted the term blocks to the OpenAlex, Scopus and Web of Science interfaces
+and screened the candidates with a language model. Its stored verdicts cover
+1,099 candidates and 14 of the 36 are among them, eight proposed for inclusion
+and six marked uncertain. The other 22 carry no stored verdict and no record of
+how they were first found, so this stream cannot be reproduced from a query.
+The runner of that search and its screening prompt are not part of this
+artifact. The `provenance` column labels this stream `citation chasing`.
 
 **Citation index.** A pass over the scite index, closed on 2 August 2026,
 surfaced 64 records through its queries and one more through citation chasing.
