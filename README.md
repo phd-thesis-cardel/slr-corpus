@@ -14,9 +14,9 @@ queries, the aggregate tables, and the code that derives them.
 | Records identified | 254: 153 from the database queries, 36 from the update pass, 65 from a citation index |
 | Entered the re-screening of 3 August 2026 | 160: 109, 36 and 15 by stream |
 | Excluded as outside scope at the re-screening of 3 August 2026 | 46 |
-| Removed as a duplicate at the record audit of 24 December 2026 | 1 |
-| Included | **113** |
-| Research-question assignments | 115 |
+| Removed at the record audit of 24 December 2026 | 2: one duplicate, one in a journal on a predatory-journal list |
+| Included | **112** |
+| Research-question assignments | 114 |
 
 Per question: RQ1 21, RQ2 17, RQ3 50, RQ4 12, RQ5 15. Two studies answer two
 questions each, which is why the assignments exceed the study count. By
@@ -48,16 +48,18 @@ queries, written in the native syntax of the index, were not kept.
 **Re-screening and audit.** `data/screening_decisions.json` holds the decision
 of 3 August 2026 on each of the 160 records, and those decisions have not been
 changed. Its bibliographic fields follow `data/corpus.csv`, so a corrected
-title or venue appears in both. The record removed on 24 December 2026 keeps
-its row there with the reason. `data/record_audit.csv` logs that removal and
+title or venue appears in both. The two records removed on 24 December 2026 keep
+their rows there with the reason. `data/record_audit.csv` logs those removals and
 the corrections made on that date, each with the old value, the new value and
 the evidence. Corrections made before that date are in the version history of
-the repository. Version 1.6.0 counted 114 studies; the audit found that one
+the repository. Version 1.6.0 counted 114 studies. The audit found that one
 record of the update pass duplicated a study already included, under a
-shortened title and another journal.
+shortened title and another journal, and that another appeared in a journal
+that the scite index lists as predatory, which the peer-review criterion
+excludes. Version 1.7.0 counted 113 because it still held the second.
 
-Every included study carries a publication venue, and 106 of the 113 carry a
-Digital Object Identifier. Four of the 113 are secondary studies (systematic
+Every included study carries a publication venue, and 106 of the 112 carry a
+Digital Object Identifier. Four of the 112 are secondary studies (systematic
 reviews, mapping studies, or surveys with a stated search), marked as such in
 the `design` column of the corpus.
 
@@ -73,10 +75,10 @@ the `design` column of the corpus.
 
 | Path | Contents |
 |---|---|
-| `data/corpus.csv` | The 113 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
-| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S113` |
+| `data/corpus.csv` | The 112 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
+| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S112` |
 | `data/screening_decisions.json` | All 160 retrieved studies with the decision on each, the reason, and a verbatim fragment of the source behind every exclusion |
-| `data/record_audit.csv` | The record removed and the fields corrected at the record audit of 24 December 2026: field, old value, new value, reason, evidence |
+| `data/record_audit.csv` | The records removed and the fields corrected at the record audit of 24 December 2026: field, old value, new value, reason, evidence |
 | `data/study_keys.csv` | The key `S<n>` of the bibliography against the `id` of each corpus row |
 | `data/corpus_figures.json` | Every number the report quotes about the corpus: counts per question, stream, year, venue and document type, and the citation profile |
 | `data/*.csv` | The aggregates behind each figure: per year, per venue, per document type, per question, per keyword, per author |

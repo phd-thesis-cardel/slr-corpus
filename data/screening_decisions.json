@@ -743,7 +743,7 @@
  {
   "title": "Enhancing RADIUS based multifactor-factor authentication systems with RESTful API for self-service enrolment",
   "authors": "E., Huseynov, Emin; J.M., Seigneur, Jean Marc",
-  "year": "2019",
+  "year": "2017",
   "venue": "11th IEEE International Conference on Application of Information and Communication Technologies, AICT 2017",
   "doi": "10.1109/ICAICT.2017.8686898",
   "doc_type": "Conference paper",
@@ -913,9 +913,9 @@
    "RQ4"
   ],
   "provenance": "citation chasing",
-  "decision": "included",
-  "exclusion_reason": "",
-  "exclusion_evidence": "",
+  "decision": "removed at record audit",
+  "exclusion_reason": "journal on the predatory-journal list of the scite index (2026-12-24)",
+  "exclusion_evidence": "The scite index marks the journal of this record, World Journal of Advanced Research and Reviews, as predatory (lookup of 10.30574/wjarr.2025.26.1.1446 on 24 December 2026). The inclusion criteria admit peer-reviewed publications, and the review does not discuss this record.",
   "corpus_ids": [
    "76"
   ]
@@ -1785,7 +1785,7 @@
   "year": "2013",
   "venue": "Science of Computer Programming",
   "doi": "10.1016/j.scico.2012.02.005",
-  "doc_type": "Conference paper",
+  "doc_type": "Article",
   "rq": [
    "RQ1"
   ],

@@ -1,8 +1,8 @@
 {
  "_source": "record-level corpus, one row per RQ-assignment, with citation and keyword fields",
  "ref_year": 2026,
- "assignments": 115,
- "studies": 113,
+ "assignments": 114,
+ "studies": 112,
  "studies_in_two_questions": 2,
  "assignments_with_doi": 108,
  "studies_with_doi": 106,
@@ -10,12 +10,12 @@
   "RQ1": 21,
   "RQ2": 17,
   "RQ3": 50,
-  "RQ4": 12,
+  "RQ4": 11,
   "RQ5": 15
  },
  "by_stream": {
   "Database queries": 65,
-  "Citation chasing": 35,
+  "Citation chasing": 34,
   "Citation index": 15
  },
  "profile": {
@@ -74,22 +74,22 @@
    "uncited": 15
   },
   "RQ4": {
-   "n": 12,
+   "n": 11,
    "database": 2,
-   "update": 9,
+   "update": 8,
    "citation_index": 1,
-   "year_median": 2024.0,
-   "year_q1": 2020.75,
-   "year_q3": 2024.25,
+   "year_median": 2024,
+   "year_q1": 2020.5,
+   "year_q3": 2024.0,
    "year_min": 2013,
    "year_max": 2026,
-   "from_2021": 9,
-   "citations_mean": 8.7,
-   "citations_median": 5.5,
+   "from_2021": 8,
+   "citations_mean": 9.5,
+   "citations_median": 6.0,
    "citations_max": 35,
-   "per_year_mean": 1.8,
-   "per_year_median": 0.71,
-   "uncited": 5
+   "per_year_mean": 1.97,
+   "per_year_median": 1.0,
+   "uncited": 4
   },
   "RQ5": {
    "n": 15,
@@ -110,28 +110,28 @@
    "uncited": 6
   },
   "All": {
-   "n": 115,
+   "n": 114,
    "database": 65,
-   "update": 35,
+   "update": 34,
    "citation_index": 15,
-   "year_median": 2023,
-   "year_q1": 2018.5,
+   "year_median": 2023.0,
+   "year_q1": 2018.0,
    "year_q3": 2024.0,
    "year_min": 2008,
    "year_max": 2026,
-   "from_2021": 77,
-   "citations_mean": 11.3,
-   "citations_median": 2.0,
+   "from_2021": 76,
+   "citations_mean": 11.4,
+   "citations_median": 2.5,
    "citations_max": 180,
-   "per_year_mean": 1.58,
+   "per_year_mean": 1.59,
    "per_year_median": 0.5,
-   "uncited": 36
+   "uncited": 35
   }
  },
  "document_types": {
   "Conference paper": {
-   "n": 63,
-   "percent": 55
+   "n": 62,
+   "percent": 54
   },
   "Article": {
    "n": 41,
@@ -151,7 +151,7 @@
   }
  },
  "venues": {
-  "distinct": 91,
+  "distinct": 90,
   "top": [
    [
     "arXiv",
@@ -179,7 +179,7 @@
    "4": 1,
    "3": 1,
    "2": 13,
-   "1": 75
+   "1": 74
   }
  },
  "years": {
@@ -195,19 +195,19 @@
    "2014": 7,
    "2015": 1,
    "2016": 2,
-   "2017": 2,
+   "2017": 3,
    "2018": 2,
-   "2019": 6,
+   "2019": 5,
    "2020": 3,
    "2021": 7,
    "2022": 9,
    "2023": 14,
    "2024": 20,
-   "2025": 13,
+   "2025": 12,
    "2026": 14
   }
  },
- "uncited_assignments": 36,
+ "uncited_assignments": 35,
  "citation_index_stream": {
   "n": 15,
   "of_ref_year": 14,

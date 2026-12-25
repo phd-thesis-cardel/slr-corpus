@@ -11,9 +11,9 @@ tags: [slr, prisma, screening, corpus]
 Studies were judged against the inclusion and exclusion criteria of the review, in particular the two exclusion clauses that read *Publications not directly related to RESTful API security or mutation testing* and *Articles focusing on non-RESTful API security or unrelated mutation testing domains*. The scope of the review admits adjacent work on web services, fault injection and stateful fuzzing, so a study is excluded only when it belongs to a different field altogether.
 
 - Studies judged: **160**
-- Included: **113**
+- Included: **112**
 - Excluded: **46**
-- Removed at the record audit: **1**
+- Removed at the record audit: **2**
 
 Each exclusion carries its reason and a verbatim fragment of the source record behind it, so a decision can be checked study by study rather than accepted wholesale. The included studies are listed with their characteristics in `../data/corpus.csv`.
 
@@ -354,6 +354,13 @@ Each exclusion carries its reason and a verbatim fragment of the source record b
 ## Removed at the record audit
 
 These records passed the screening and were removed later, when the audit of the included records found the defect stated below. `../data/record_audit.csv` logs each one.
+
+**Beyond the Perimeter: Zero-Trust Architecture as a Framework for Cloud API**  
+2025 · World Journal of Advanced Research and Reviews · (no DOI)
+
+*Reason.* journal on the predatory-journal list of the scite index (2026-12-24)
+
+> The scite index marks the journal of this record, World Journal of Advanced Research and Reviews, as predatory (lookup of 10.30574/wjarr.2025.26.1.1446 on 24 December 2026). The inclusion criteria admit peer-reviewed publications, and the review does not discuss this record.
 
 **Mutation Testing of WS-BPEL**  
 2017 · Software & Systems Modeling · (no DOI)
