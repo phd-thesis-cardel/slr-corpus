@@ -35,7 +35,8 @@ OUT = _opt("--out", HERE / "biblio_output")
 MASTER = _opt("--corpus", HERE / "biblio_output" / "corpus_unificado.csv")
 AUDIT = _opt("--audit", HERE / "auditoria_registros.csv")
 REF_YEAR = 2026
-STREAM = {"Scopus": "Database queries", "slr-update": "Citation chasing", "Search update 2026-08": "Citation index"}
+STREAM = {"Scopus": "Database queries", "slr-update": "Citation chasing", "Search update 2026-08": "Citation index",
+          "Search update 2026-12": "Closing pass"}
 NOT_KEYWORDS = {"stateofart", "nan"}          # BibTeX tags and empty cells, not keywords
 
 
@@ -105,7 +106,7 @@ def build(rows, fields):
         c = [cites[i] for i in idx]; y = [years[i] for i in idx]; p = [cpy[i] for i in idx]
         src = collections.Counter(STREAM[rows[i]["Source"]] for i in idx)
         prof[key.split(":")[0]] = {
-            "n": len(idx), "database": src["Database queries"], "update": src["Citation chasing"], "citation_index": src["Citation index"],
+            "n": len(idx), "database": src["Database queries"], "update": src["Citation chasing"], "citation_index": src["Citation index"], "closing_pass": src["Closing pass"],
             "year_median": st.median(y), "year_q1": quantile(y, .25), "year_q3": quantile(y, .75), "year_min": min(y), "year_max": max(y),
             "from_2021": sum(1 for v in y if v >= 2021),
             "citations_mean": round(st.mean(c), 1), "citations_median": st.median(c), "citations_max": int(max(c)),
@@ -133,9 +134,9 @@ def build(rows, fields):
     files["keywords_coocurrencia_edge_list.csv"] = as_csv(["Keyword1", "Keyword2", "Weight"], [(a, b, w) for (a, b), w in sorted(edges.items())])
 
     # --- streams per research question (consumed by the provenance figure)
-    cols = ["Database queries", "Citation chasing", "Citation index"]
+    cols = ["Database queries", "Citation chasing", "Citation index", "Closing pass"]
     tab = [[q] + [sum(1 for r in rows if r["RQ"] == q and STREAM[r["Source"]] == c) for c in cols] + [by_rq[q]] for q in rqs]
-    tab.append(["TOTAL"] + [sum(t[i] for t in tab) for i in (1, 2, 3)] + [len(rows)])
+    tab.append(["TOTAL"] + [sum(t[i] for t in tab) for i in (1, 2, 3, 4)] + [len(rows)])
     files["../consolidated/systematic_review_summary_stats.csv"] = as_csv(["Research Question"] + cols + ["Total Articles"], tab)
 
     # --- the numbers quoted in the documents

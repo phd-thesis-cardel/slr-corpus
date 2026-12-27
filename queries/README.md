@@ -25,12 +25,12 @@ the string as one line.
 Set these two filters in the interface, since they are not part of the
 strings:
 
-- publication years 2000 to 2026
+- publication years 2000 to 2026 (the window closes in December 2026)
 - document types article, conference paper, review, book chapter
 
 Leave the language unfiltered. The review applied its language criterion at
-screening, on each record's original-language field, and the April 2026 Scopus
-exports carry the six records, five in Chinese and one in Spanish, that this
+screening, on each record's original-language field, and the Scopus exports of
+the database queries carry the six records, five in Chinese and one in Spanish, that this
 step removed. A language filter set at source drops them before they can be
 counted.
 

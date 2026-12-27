@@ -32,9 +32,9 @@ except ImportError:
 DEP = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE.parent
 DATA = DEP / "data"
 STREAM = {"database": "Database queries", "citation chasing": "Citation chasing",
-          "citation index": "Citation index"}
+          "citation index": "Citation index", "closing pass": "Closing pass"}
 PROFILE_KEY = {"database": "database", "citation chasing": "update",
-               "citation index": "citation_index"}
+               "citation index": "citation_index", "closing pass": "closing_pass"}
 FIELD = {"Title": "title", "Authors": "authors", "Year": "year",
          "Source title": "venue", "Document Type": "doc_type", "DOI": "doi"}
 NOT_CHECKABLE = ["profile.*.citations_mean", "profile.*.citations_median",
@@ -106,7 +106,8 @@ def main():
         ys = [int(r["year"]) for r in sub]
         src = collections.Counter(PROFILE_KEY[r["provenance"]] for r in sub)
         recount = {"n": len(sub), "database": src["database"], "update": src["update"],
-                   "citation_index": src["citation_index"], "year_median": st.median(ys),
+                   "citation_index": src["citation_index"], "closing_pass": src["closing_pass"],
+                   "year_median": st.median(ys),
                    "year_q1": quantile(ys, 0.25), "year_q3": quantile(ys, 0.75),
                    "year_min": min(ys), "year_max": max(ys), "from_2021": sum(1 for y in ys if y >= 2021)}
         same(f"profile.{q}", recount, {k: stated[k] for k in recount})
@@ -140,6 +141,37 @@ def main():
     bib = set(re.findall(r"^@\w+\{([^,]+),", (DATA / "primary-studies.bib").read_text(encoding="utf-8"), re.M))
     same("bibliography: its entries are the study keys", sorted(bib), sorted({k["key"] for k in keys}))
 
+    # --- closing pass, from the screening decisions
+    closing = [d for d in dec if d["provenance"] == "closing pass"]
+    rerun = collections.Counter(d["decision"] for d in closing if d["origin"].startswith("rerun"))
+    sweep = collections.Counter(d["decision"] for d in closing if d["origin"].startswith("automated"))
+    fulltext = sum(1 for d in closing if d["decision"] == "excluded"
+                   and d["exclusion_reason"].startswith("Full text"))
+    same("closing pass: included records are the stream",
+         sorted(str(i) for d in closing if d["decision"] == "included" for i in d["corpus_ids"]),
+         sorted(r["id"] for r in corpus if r["provenance"] == "closing pass"))
+    same("closing pass: every record has a reason",
+         [d["title"] for d in closing
+          if d["decision"] != "already in the corpus"
+          and not (d["exclusion_reason"] or d.get("inclusion_reason"))], [])
+    same("closing pass: no source text", [d["title"] for d in closing if d["exclusion_evidence"]], [])
+
+    # --- classification
+    FIELDS = ["target", "focus", "mutation_level", "technique", "strategy", "validation"]
+    cls = rows_of("classification.csv")
+    key_of = {k["corpus_id"]: k["key"] for k in keys}
+    same("classification: one row per study", sorted(c["key"] for c in cls), sorted({k["key"] for k in keys}))
+    same("classification: the key of each row is the key of its corpus row",
+         [c["key"] for c in cls if key_of.get(c["corpus_id"]) != c["key"]], [])
+    same("classification: every value has a basis",
+         [c["key"] for c in cls for f in FIELDS
+          if not c[f] or c[f + "_basis"] not in ("unanimous", "majority", "full text", "adjudicated")], [])
+    same("classification: four coders on the closing pass, three before it",
+         [c["key"] for c in cls
+          if c["coders"] != ("4" if by_id[c["corpus_id"]]["provenance"] == "closing pass" else "3")], [])
+    basis = collections.Counter(c[f + "_basis"] for c in cls for f in FIELDS)
+    late = collections.Counter(c[f + "_basis"] for c in cls if c["coders"] == "4" for f in FIELDS)
+
     # --- the numbers README.md states
     readme = DEP / "README.md"
     if readme.exists():
@@ -154,12 +186,24 @@ def main():
         stated("assignments", r"\| Research-question assignments \| (\d+) \|", [n])
         stated("records removed at the audit", r"\| Removed at the record audit[^|]*\| (\d+)", [len(removed)])
         stated("per question", r"RQ1 (\d+), RQ2 (\d+), RQ3 (\d+), RQ4 (\d+), RQ5 (\d+)", rq)
-        stated("per stream", r"(\d+) assignments from the database queries, (\d+) from the update pass, (\d+) from a citation index",
-               [by_stream["Database queries"], by_stream["Citation chasing"], by_stream["Citation index"]])
+        stated("per stream", r"(\d+) assignments from the database queries, (\d+) from the update pass, (\d+) from a citation index\D{0,40}?(\d+) from (?:a|the) closing pass",
+               [by_stream["Database queries"], by_stream["Citation chasing"], by_stream["Citation index"], by_stream["Closing pass"]])
         stated("studies with a DOI", r"(\d+) of the (\d+) carry a Digital Object Identifier",
                [sum(1 for v in studies.values() if v[0]["doi"].strip()), len(studies)])
         stated("rows of the corpus file", r"The (\d+) included studies", [len(studies)])
         stated("last bibliography key", r"keyed `S1` to `S(\d+)`", [len(studies)])
+        stated("screening records", r"All (\d+) screened records", [len(dec)])
+        stated("rerun strings", r"Of the new records from the rerun strings, (\d+) in all, (\d+) were excluded on title and abstract, (\d+) was excluded on its full text\D+(\d+) were retained",
+               [sum(rerun.values()), rerun["excluded"] - fulltext, fulltext, rerun["included"]])
+        stated("automated sweep", r"Of the (\d+) candidates of the sweep, (\d+) were already in the corpus, (\d+) were excluded and (\d+) were retained",
+               [sum(sweep.values()), sweep["already in the corpus"], sweep["excluded"], sweep["included"]])
+        stated("classification values", r"Across the (\d+) values", [len(cls) * len(FIELDS)])
+        stated("classification values by basis",
+               r"(\d+) are `unanimous`, (\d+) are `majority`, (\d+) are `full text`, and (\d+) are `adjudicated`",
+               [basis["unanimous"], basis["majority"], basis["full text"], basis["adjudicated"]])
+        stated("closing-pass classification",
+               r"Of the (\d+) values of the closing pass, (\d+) were unanimous, (\d+) were decided by majority, and (\d+)",
+               [sum(late.values()), late["unanimous"], late["majority"], late["adjudicated"]])
 
     for line in bad:
         print("MISMATCH", line)

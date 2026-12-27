@@ -1,6 +1,6 @@
 RQ,N_articulos
-RQ1: Mutation operators,21
+RQ1: Mutation operators,25
 RQ2: Limitations & challenges,17
-RQ3: Vulnerability factors,49
-RQ4: Mitigation strategies,11
-RQ5: Security misconfigurations,15
+RQ3: Vulnerability factors,60
+RQ4: Mitigation strategies,14
+RQ5: Security misconfigurations,16

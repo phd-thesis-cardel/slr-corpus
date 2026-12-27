@@ -34,12 +34,12 @@ def main() -> int:
         records = json.load(fh)
     excluded = [r for r in records if r["decision"] == "excluded"]
     included = [r for r in records if r["decision"] == "included"]
-    audited = [r for r in records
-               if r["decision"] not in ("included", "excluded")]
+    audited = [r for r in records if r["decision"] == "removed at record audit"]
+    held = [r for r in records if r["decision"] == "already in the corpus"]
 
     by_rq: dict[str, list] = defaultdict(list)
     for rec in excluded:
-        by_rq[(rec.get("rq") or ["unassigned"])[0]].append(rec)
+        by_rq[(rec.get("rq") or ["Not assigned to a question"])[0]].append(rec)
 
     lines = [
         "---",
@@ -54,14 +54,16 @@ def main() -> int:
         "",
         CRITERIA,
         "",
-        f"- Studies judged: **{len(records)}**",
+        f"- Records judged: **{len(records)}**",
         f"- Included: **{len(included)}**",
         f"- Excluded: **{len(excluded)}**",
         f"- Removed at the record audit: **{len(audited)}**",
+        f"- Already in the corpus when screened: **{len(held)}**",
         "",
-        "Each exclusion carries its reason and a verbatim fragment of the source "
-        "record behind it, so a decision can be checked study by study rather "
-        "than accepted wholesale. The included studies are listed with their "
+        "Each exclusion carries its reason, so a decision can be checked study by "
+        "study rather than accepted wholesale. The exclusions of the re-screening "
+        "also carry a verbatim fragment of the source record behind them; those "
+        "of the closing pass do not. The included studies are listed with their "
         "characteristics in `../data/corpus.csv`.",
         "",
         "## Excluded studies",

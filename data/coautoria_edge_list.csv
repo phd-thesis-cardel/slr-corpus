@@ -6,10 +6,14 @@ Author1,Author2,Weight
 "H., Wang, Huanhuan","J., Chen, Jinfu",3
 "H., Wang, Huanhuan","Y., Zhan, Yongzhao",3
 "J., Chen, Jinfu","Y., Zhan, Yongzhao",3
+"A., Martin-Lopez, Alberto","J., Alonso, Juan C.",2
+"A., Martin-Lopez, Alberto","S., Segura, Sergio",2
 "A., Pretschner, Alexander","J., Oudinet, Johan",2
 "A., Pretschner, Alexander","M., Büchler, Matthias",2
 "C., Mao, Chengying","D., Towey, Dave",2
 "C., Mao, Chengying","Q., Li, Qing",2
+"C., Nie, Changhai","H., Wu, Huayao",2
+"C., Nie, Changhai","L., Xu, Lixin",2
 "C., Sun, Chang'ai","G., Wang, Guan",2
 "C., Sun, Chang'ai","K., Cai, Kaiyuan",2
 "C., Sun, Chang'ai","T.Y., Chen, Tsong Yueh",2
@@ -43,6 +47,8 @@ Author1,Author2,Weight
 "G., Wang, Guan","T.Y., Chen, Tsong Yueh",2
 "H., Shahriar, Hossain","M., Zulkernine, Mohammad",2
 "H., Wang, Huanhuan","Q., Li, Qing",2
+"H., Wu, Huayao","L., Xu, Lixin",2
+"J., Alonso, Juan C.","S., Segura, Sergio",2
 "J., Chen, Jinfu","Q., Li, Qing",2
 "J., Offutt, Jeff","M., Polo, Macario",2
 "J., Oudinet, Johan","M., Büchler, Matthias",2
@@ -59,6 +65,8 @@ Author1,Author2,Weight
 "Q., Li, Qing","Y., Zhan, Yongzhao",2
 "S., Ioannidis, Sotiris","Z., Tzermias, Zacharias",2
 "Shen, Changxiang","Zheng, Tao",2
+"A., Abdurrasyid, Abdurrasyid","G., Saptawati, Gusti Ayu Putri",1
+"A., Abdurrasyid, Abdurrasyid","Y., Asnar, Yudistira",1
 "A., Almjnoony, Ayman","F., Sheldon, Frederick T.",1
 "A., Almjnoony, Ayman","J., Alves-Foss, Jim",1
 "A., Almjnoony, Ayman","R., Alshamrani, Rayan",1
@@ -72,6 +80,8 @@ Author1,Author2,Weight
 "A., Arcuri, Andrea","C., Shen, Chongyang",1
 "A., Arcuri, Andrea","G., Bhandari, Guru",1
 "A., Arcuri, Andrea","S., Seran, Susruthan",1
+"A., Bhagwat, Aditya V.","J., Abinaya, J.",1
+"A., Bhagwat, Aditya V.","P., Santhi Thilagam, P.",1
 "A., Dmitrienko, Alexandra","C., Sendner, Christoph",1
 "A., Dmitrienko, Alexandra","K., Zimmermann, Keven",1
 "A., Dmitrienko, Alexandra","V., Gadey, Varun",1
@@ -83,14 +93,28 @@ Author1,Author2,Weight
 "A., Estero-Botaro, Antonia","A., García-Domínguez, Antonio",1
 "A., Estero-Botaro, Antonia","I., Medina-Bulo, Inmaculada",1
 "A., Estero-Botaro, Antonia","J.J., Domínguez-Jiménez, Juan José",1
+"A., Faqih, Adam Rafif","I., Insan, Isa Mulia",1
+"A., Faqih, Adam Rafif","J., Husen, Jati H.",1
+"A., Faqih, Adam Rafif","N., Rasyiid, Nizar",1
 "A., García-Domínguez, Antonio","I., Medina-Bulo, Inmaculada",1
 "A., García-Domínguez, Antonio","J.J., Domínguez-Jiménez, Juan José",1
+"A., Hamza-Lup, Alexandru","F., Hamza-Lup, Felix G.",1
+"A., Hamza-Lup, Alexandru","I., Goldbach, Ioana Raluca",1
+"A., Hamza-Lup, Alexandru","J., Reddy, Jambula N. K.",1
+"A., Hamza-Lup, Alexandru","M., Cruz, Meenalosini Vimal",1
+"A., Hamza-Lup, Alexandru","S., Sethuraman, Sibi Chakkaravarthy",1
 "A., Ifthikar, Arshardh","H., Moraliyage, Harsha",1
 "A., Ifthikar, Arshardh","N., Thennakoon, Nipun",1
 "A., Ifthikar, Arshardh","S., Hettiarachchi, Saman",1
 "A., Ifthikar, Arshardh","S., Malalgoda, Sanjeewa",1
 "A., Ifthikar, Arshardh","T., Madusanka, Tiroshan",1
 "A., Ifthikar, Arshardh","T.D., Jayawickrama, Thamindu D.",1
+"A., Martin-Lopez, Alberto","Bavota, Gabriele",1
+"A., Martin-Lopez, Alberto","Ruiz-Cortés, Antonio",1
+"A., Martin-Lopez, Alberto","A., Sánchez, Ana B.",1
+"A., Martin-Lopez, Alberto","C., Nie, Changhai",1
+"A., Martin-Lopez, Alberto","H., Wu, Huayao",1
+"A., Martin-Lopez, Alberto","L., Xu, Lixin",1
 "A., Masood, Adnan","J., Java, Jim",1
 "A., Melissen, Arthur","A., Nijsten, Anne",1
 "A., Melissen, Arthur","C., Daniele, Cristian",1
@@ -103,6 +127,11 @@ Author1,Author2,Weight
 "A., Nijsten, Anne","T., Rooijakkers, Thomas",1
 "A., Poth, Alexander","O., Rrjolli, Olsi",1
 "A., Sawicki, Artur","I., Bluemke, Ilona",1
+"A., Sánchez, Ana B.","C., Nie, Changhai",1
+"A., Sánchez, Ana B.","H., Wu, Huayao",1
+"A., Sánchez, Ana B.","J., Alonso, Juan C.",1
+"A., Sánchez, Ana B.","L., Xu, Lixin",1
+"A., Sánchez, Ana B.","S., Segura, Sergio",1
 "A., Waseda, Atsushi","E., Nunohiro, Eiji",1
 "A., Waseda, Atsushi","M., Hanada, Masaki",1
 "A., Waseda, Atsushi","M., Kim, Moowan",1
@@ -112,6 +141,10 @@ Author1,Author2,Weight
 "A., Waseda, Atsushi","Y., Murakami, Yoichi",1
 "A., Waworuntu, Alexander","N.D., Wirasbawa, Nicholas Dwiarto",1
 "A., Waworuntu, Alexander","Y., Khaeruzzaman, Yaman",1
+"A., Wu, Anbin","R., Feng, Ruitao",1
+"A., Wu, Anbin","Y., Liu, Yang",1
+"A., Wu, Anbin","Z., Feng, Zhiyong",1
+"A., Wu, Anbin","Z., Xing, Zhenchang",1
 "A., Zhou, Aojie","S., Shang, Sunpei",1
 "A., Zhou, Aojie","Y., Guo, Yumeng",1
 "A., Zhou, Aojie","Z., He, Zhuofeng",1
@@ -134,10 +167,6 @@ Author1,Author2,Weight
 "Ahmad, Shahnawaz","Alsubaie, Najah",1
 "Ahmad, Shahnawaz","Mehfuz, Shabana",1
 "Ahmad, Shahnawaz","Urooj, Shabana",1
-"Alonso, Juan C.","Bavota, Gabriele",1
-"Alonso, Juan C.","Martin-Lopez, Alberto",1
-"Alonso, Juan C.","Ruiz-Cortés, Antonio",1
-"Alonso, Juan C.","Segura, Sergio",1
 "Alsubaie, Najah","Mehfuz, Shabana",1
 "Alsubaie, Najah","Urooj, Shabana",1
 "Arumugam, Ashwin Senthil","Hussain, Syed Rafiul",1
@@ -165,11 +194,11 @@ Author1,Author2,Weight
 "Bao, Minli","Deng, Gelei",1
 "Bao, Minli","Ji, Dandan",1
 "Bao, Minli","Li, Yuekang",1
-"Bao, Minli","Liu, Yang",1
 "Bao, Minli","Liu, Yi",1
 "Bao, Minli","Wan, Ruiyuan",1
 "Bao, Minli","Wu, Runchao",1
 "Bao, Minli","Xu, Shiheng",1
+"Bao, Minli","Y., Liu, Yang",1
 "Barboza, Erick","Correia, João Lucas",1
 "Barboza, Erick","Fernandes, Leo",1
 "Barboza, Erick","Fonseca, Baldoino",1
@@ -181,9 +210,9 @@ Author1,Author2,Weight
 "Basney, J.","Dooley, R.",1
 "Basney, J.","Stubbs, J.",1
 "Baucas, M.J.","Spachos, P.",1
-"Bavota, Gabriele","Martin-Lopez, Alberto",1
+"Bavota, Gabriele","J., Alonso, Juan C.",1
 "Bavota, Gabriele","Ruiz-Cortés, Antonio",1
-"Bavota, Gabriele","Segura, Sergio",1
+"Bavota, Gabriele","S., Segura, Sergio",1
 "Bhat, K. Vivekananda","Das, Ashok Kumar",1
 "Bhat, K. Vivekananda","Rajarajan, Muttukrishnan",1
 "Bhat, K. Vivekananda","Rodrigues, Joel J. P. C.",1
@@ -208,6 +237,7 @@ Author1,Author2,Weight
 "C., Fu, Chuan","X., He, Xiaoyu",1
 "C., Fu, Chuan","Y., Huang, Yanyu",1
 "C., Fu, Chuan","Z., Liu, Zheli",1
+"C., Lu, Chang-Tien","M., Almutairi, Mariam",1
 "C., Makaranond, Chansida","C., Ragkhitwetsagul, Chaiyong",1
 "C., Makaranond, Chansida","M., Choetkiertikul, Morakot",1
 "C., Makaranond, Chansida","P., Rattanukul, Pattarakrit",1
@@ -216,6 +246,13 @@ Author1,Author2,Weight
 "C., Makaranond, Chansida","T., Sunetnanta, Thanwadee",1
 "C., Makaranond, Chansida","V., Visoottiviseth, Vasaka",1
 "C., Mao, Chengying","R., Huang, Rubing",1
+"C., Nie, Changhai","Niu, Xintao",1
+"C., Nie, Changhai","Pan, Zhenyu",1
+"C., Nie, Changhai","Wang, Shaohua",1
+"C., Nie, Changhai","Xu, Tongtong",1
+"C., Nie, Changhai","J., Alonso, Juan C.",1
+"C., Nie, Changhai","S., Segura, Sergio",1
+"C., Pereira, Caio Jhonatan Alves","E., Alves, Everton L. G.",1
 "C., Ragkhitwetsagul, Chaiyong","M., Choetkiertikul, Morakot",1
 "C., Ragkhitwetsagul, Chaiyong","P., Rattanukul, Pattarakrit",1
 "C., Ragkhitwetsagul, Chaiyong","P., Watanakulcharus, Pumipat",1
@@ -295,6 +332,7 @@ Author1,Author2,Weight
 "Correia, João Lucas","Wiese, Igor",1
 "D., Appelt, Dennis","L.C., Briand, Lionel C.",1
 "D., Appelt, Dennis","N., Alshahwan, Nadia",1
+"D., Campelo, Divanilson Rodrigo de Sousa","G., de Melo, Gabriel F. R.",1
 "D., Ničković, Dejan","D., Yadav, Drishti",1
 "D., Ničković, Dejan","E., Bartocci, Ezio",1
 "D., Ničković, Dejan","L., Mariani, Leonardo",1
@@ -307,6 +345,8 @@ Author1,Author2,Weight
 "D., Ulybyshev, Denis","I., Yilmaz, Ibrahim",1
 "D., Ulybyshev, Denis","M.D., Rogers, Mike D.",1
 "D., Ulybyshev, Denis","V., Kholodilo, Vadim",1
+"D., Umanandhini, D.","K., Fayaz, Kadapa",1
+"D., Umanandhini, D.","V., Chakradhar, Vankadari",1
 "D., Yadav, Drishti","E., Bartocci, Ezio",1
 "D., Yadav, Drishti","L., Mariani, Leonardo",1
 "D., Yang, Ding","R., Qian, Ruixiang",1
@@ -346,11 +386,11 @@ Author1,Author2,Weight
 "Delinschi, Daniela","Pasca, Emil Marian",1
 "Deng, Gelei","Ji, Dandan",1
 "Deng, Gelei","Li, Yuekang",1
-"Deng, Gelei","Liu, Yang",1
 "Deng, Gelei","Liu, Yi",1
 "Deng, Gelei","Wan, Ruiyuan",1
 "Deng, Gelei","Wu, Runchao",1
 "Deng, Gelei","Xu, Shiheng",1
+"Deng, Gelei","Y., Liu, Yang",1
 "Di Meglio, S.D.","Starace, L.",1
 "Dooley, R.","Stubbs, J.",1
 "E., Bartocci, Ezio","L., Mariani, Leonardo",1
@@ -377,11 +417,20 @@ Author1,Author2,Weight
 "Erdei, Rudolf","Matei, Oliviu",1
 "Erdei, Rudolf","Pasca, Emil Marian",1
 "F., Belli, Fevzi","T., Tuglular, Tugkan",1
+"F., Hamza-Lup, Felix G.","I., Goldbach, Ioana Raluca",1
+"F., Hamza-Lup, Felix G.","J., Reddy, Jambula N. K.",1
+"F., Hamza-Lup, Felix G.","M., Cruz, Meenalosini Vimal",1
+"F., Hamza-Lup, Felix G.","S., Sethuraman, Sibi Chakkaravarthy",1
 "F., Naït-Abdesselam, Farid","Y., Tseng, Yuchia",1
 "F., Naït-Abdesselam, Farid","Z., Zhang, Zonghua",1
 "F., Salzano, Francesco","R., Pareschi, Remo",1
 "F., Sheldon, Frederick T.","J., Alves-Foss, Jim",1
 "F., Sheldon, Frederick T.","R., Alshamrani, Rayan",1
+"F., Xue, Fei","L., Wang, Lixing",1
+"F., Xue, Fei","P., Hu, Peifeng",1
+"F., Xue, Fei","T., Ding, Tian",1
+"F., Xue, Fei","T., Ying, Ting",1
+"F., Xue, Fei","Z., Qing, Ziyu",1
 "F.D.O., Silva, Flávio De Oliveira","P., Frosi-Rosa, Pedro",1
 "F.D.O., Silva, Flávio De Oliveira","R., Moreira, Rodrigo",1
 "F.D.O., Silva, Flávio De Oliveira","R.S., Miani, Rodrigo S.",1
@@ -407,6 +456,10 @@ Author1,Author2,Weight
 "Fraga, Ismael Trindade","Wiese, Igor",1
 "G., Bhandari, Guru","S., Seran, Susruthan",1
 "G., Gharachorlu, Golnaz","S., Alimadadi, Saba",1
+"G., Lian, Guangyu","X., Lu, Xiaoya",1
+"G., Lian, Guangyu","X., Lu, Xiaoyun",1
+"G., Lian, Guangyu","Y., Gao, Yuemei",1
+"G., Saptawati, Gusti Ayu Putri","Y., Asnar, Yudistira",1
 "G., Wang, Guan","H., Dai, Hepeng",1
 "Galeotti, Juan","M., Zhang, Man",1
 "Gamez-Diaz, Antonio","Ruiz-Cortés, Antonio",1
@@ -438,21 +491,41 @@ Author1,Author2,Weight
 "H., Liu, Huai","X., Zhang, Xiangyu",1
 "H., Marques, Henrique","J.R., Bernardino, Jorge Rodrigues",1
 "H., Marques, Henrique","N., Laranjeiro, Nuno",1
+"H., Moon, Hyunjong","J., Nam, Jaehyun",1
 "H., Moraliyage, Harsha","N., Thennakoon, Nipun",1
 "H., Moraliyage, Harsha","S., Hettiarachchi, Saman",1
 "H., Moraliyage, Harsha","S., Malalgoda, Sanjeewa",1
 "H., Moraliyage, Harsha","T., Madusanka, Tiroshan",1
 "H., Moraliyage, Harsha","T.D., Jayawickrama, Thamindu D.",1
+"H., Nguyen, Huy","T., Nguyen, Thanh",1
+"H., Nguyen, Huy","T., Nguyen, Tien N.",1
+"H., Nguyen, Huy","T., Nguyen, Tu",1
+"H., Nguyen, Huy","V., Nguyen, Viet",1
+"H., Nguyen, Huy","V., Nguyen, Vu",1
 "H., Wang, Huanhuan","R., Huang, Rubing",1
+"H., Wu, Huayao","Niu, Xintao",1
+"H., Wu, Huayao","Pan, Zhenyu",1
+"H., Wu, Huayao","Wang, Shaohua",1
+"H., Wu, Huayao","Xu, Tongtong",1
+"H., Wu, Huayao","J., Alonso, Juan C.",1
+"H., Wu, Huayao","S., Segura, Sergio",1
 "Habib, Beenish","Khursheed, Farida",1
 "Hannousse, Abdelhakim","Nait-Hamoud, Mohamed Cherif",1
 "Hannousse, Abdelhakim","Yahiouche, Salima",1
 "Harwahyu, Ruki","Putera, Danar Gumilang",1
 "Hussain, Syed Rafiul","K S, Sathiyajith",1
 "Hussain, Syed Rafiul","Yang, Tianchang",1
+"I., Goldbach, Ioana Raluca","J., Reddy, Jambula N. K.",1
+"I., Goldbach, Ioana Raluca","M., Cruz, Meenalosini Vimal",1
+"I., Goldbach, Ioana Raluca","S., Sethuraman, Sibi Chakkaravarthy",1
+"I., Insan, Isa Mulia","J., Husen, Jati H.",1
+"I., Insan, Isa Mulia","N., Rasyiid, Nizar",1
 "I., Medina-Bulo, Inmaculada","J.J., Domínguez-Jiménez, Juan José",1
 "I., Yilmaz, Ibrahim","M.D., Rogers, Mike D.",1
 "I., Yilmaz, Ibrahim","V., Kholodilo, Vadim",1
+"J., Abinaya, J.","P., Santhi Thilagam, P.",1
+"J., Alonso, Juan C.","Ruiz-Cortés, Antonio",1
+"J., Alonso, Juan C.","L., Xu, Lixin",1
 "J., Alves-Foss, Jim","R., Alshamrani, Rayan",1
 "J., Cappos, Justin","L.A., DeLong, Lois Anne",1
 "J., Cappos, Justin","M.S., Rahman, Muhammad Sajidur",1
@@ -462,6 +535,10 @@ Author1,Author2,Weight
 "J., Cappos, Justin","Y., Brun, Yuriy",1
 "J., Chen, Jinfu","R., Huang, Rubing",1
 "J., Cruz-Cozar, Juan","L.M., Parrilla, L. M.",1
+"J., Husen, Jati H.","N., Rasyiid, Nizar",1
+"J., Kim, Jinwoo","S., Lee, Seungsoo",1
+"J., Kim, Jinwoo","S., Shin, Seungwon",1
+"J., Kim, Jinwoo","S., Woo, Seungwon",1
 "J., Li, Jingwei","X., Chen, Xuan",1
 "J., Li, Jingwei","X., He, Xiaoyu",1
 "J., Li, Jingwei","Y., Huang, Yanyu",1
@@ -470,10 +547,15 @@ Author1,Author2,Weight
 "J., Li, Junhao","Y., Wang, Yulong",1
 "J., Offutt, Jeff","P., Reales Mateo, Pedro",1
 "J., Offutt, Jeff","P.R., Mateo, Pedro Reales",1
+"J., Reddy, Jambula N. K.","M., Cruz, Meenalosini Vimal",1
+"J., Reddy, Jambula N. K.","S., Sethuraman, Sibi Chakkaravarthy",1
 "J., Reyes, Jorge","M., MacAs, Mayra",1
 "J., Reyes, Jorge","P., Arévalo, Paco",1
 "J., Reyes, Jorge","W., Fuertes, Walter",1
 "J., Sue, Jarod","S., Salva, Sébastien",1
+"J., Toniutti, John","M., Baldo, Massimiliano",1
+"J., Toniutti, John","M., Miculan, Marino",1
+"J., Toniutti, John","V., Riccio, Vincenzo",1
 "J.C., Paiva, José Carlos","R.A.P., Queirós, Ricardo Alexandre Peixoto",1
 "J.C., Paiva, José Carlos","T., Espinha Gasiba, Tiago",1
 "J.R., Bernardino, Jorge Rodrigues","N., Laranjeiro, Nuno",1
@@ -483,17 +565,18 @@ Author1,Author2,Weight
 "Jeong, J.P.","Lingga, P.",1
 "Jeong, J.P.","Park, J.",1
 "Ji, Dandan","Li, Yuekang",1
-"Ji, Dandan","Liu, Yang",1
 "Ji, Dandan","Liu, Yi",1
 "Ji, Dandan","Wan, Ruiyuan",1
 "Ji, Dandan","Wu, Runchao",1
 "Ji, Dandan","Xu, Shiheng",1
+"Ji, Dandan","Y., Liu, Yang",1
 "Jiang, Shuyu","Shao, Jiang",1
 "Jiang, Shuyu","Shen, Changxiang",1
 "Jiang, Shuyu","Zheng, Tao",1
 "K S, Sathiyajith","Yang, Tianchang",1
 "K., Aydln, Kerem","O., Çetin, Orçun",1
 "K., Aydln, Kerem","R., Ylldlrlm, Recep",1
+"K., Fayaz, Kadapa","V., Chakradhar, Vankadari",1
 "K., Zimmermann, Keven","V., Gadey, Varun",1
 "Karacan, H.","Sevri, M.",1
 "Kern, Christoph","Wang, Pei",1
@@ -508,10 +591,24 @@ Author1,Author2,Weight
 "Konuhova, M.","Popov, A.I.",1
 "Kotstein, Sebastian","Pfaff, Timo",1
 "Kukta, Donatas","Venčkauskas, Algimantas",1
+"L., Chen, Libo","Q., Hou, Qinsheng",1
+"L., Chen, Libo","Z., Jin, Ziben",1
+"L., Chen, Libo","Z., Xue, Zhi",1
+"L., Desoki, Lobna","M., Abu-Elkheir, Mervat",1
+"L., Desoki, Lobna","M., Mashaly, Maggie Ezzat",1
 "L., Kogler, Leon","M., Ehrhart, Maximilian",1
 "L., Kogler, Leon","S., Hangler, Stefan",1
 "L., Pan, Lin","Q., Wang, Qiaoling",1
 "L., Pan, Lin","X., Zhang, Xiangyu",1
+"L., Wang, Lixing","P., Hu, Peifeng",1
+"L., Wang, Lixing","T., Ding, Tian",1
+"L., Wang, Lixing","T., Ying, Ting",1
+"L., Wang, Lixing","Z., Qing, Ziyu",1
+"L., Xu, Lixin","Niu, Xintao",1
+"L., Xu, Lixin","Pan, Zhenyu",1
+"L., Xu, Lixin","Wang, Shaohua",1
+"L., Xu, Lixin","Xu, Tongtong",1
+"L., Xu, Lixin","S., Segura, Sergio",1
 "L.A., DeLong, Lois Anne","M.S., Rahman, Muhammad Sajidur",1
 "L.A., DeLong, Lois Anne","R., Akefirad, Rad",1
 "L.A., DeLong, Lois Anne","R., Bobhate, Rahul",1
@@ -533,11 +630,11 @@ Author1,Author2,Weight
 "Li, Yang","Pan, Zulie",1
 "Li, Yang","Shen, Yi",1
 "Li, Yang","Zhang, Min",1
-"Li, Yuekang","Liu, Yang",1
 "Li, Yuekang","Liu, Yi",1
 "Li, Yuekang","Wan, Ruiyuan",1
 "Li, Yuekang","Wu, Runchao",1
 "Li, Yuekang","Xu, Shiheng",1
+"Li, Yuekang","Y., Liu, Yang",1
 "Li, Yuwei","Pan, Zulie",1
 "Li, Yuwei","Shen, Yi",1
 "Li, Yuwei","Zhang, Min",1
@@ -554,17 +651,17 @@ Author1,Author2,Weight
 "Liu, Runhao","Zhou, Yuan",1
 "Liu, Xin","Xiao, Zhenghang",1
 "Liu, Xin","Zhuge, Jianwei",1
-"Liu, Yang","Liu, Yi",1
-"Liu, Yang","Wan, Ruiyuan",1
-"Liu, Yang","Wu, Runchao",1
-"Liu, Yang","Xu, Shiheng",1
 "Liu, Yi","Wan, Ruiyuan",1
 "Liu, Yi","Wu, Runchao",1
 "Liu, Yi","Xu, Shiheng",1
+"Liu, Yi","Y., Liu, Yang",1
 "Luo, Changhua","Meng, Wei",1
 "Luo, Changhua","Zhang, Chao",1
 "M., Abomaali, Mohammed","S., Karuppayah, Shankar",1
 "M., Abomaali, Mohammed","S., Manickam, Selvakumar",1
+"M., Abu-Elkheir, Mervat","M., Mashaly, Maggie Ezzat",1
+"M., Baldo, Massimiliano","M., Miculan, Marino",1
+"M., Baldo, Massimiliano","V., Riccio, Vincenzo",1
 "M., Bayesh, Masrufa","M., Jones, Mike",1
 "M., Bayesh, Masrufa","S., Jahan, Sharmin",1
 "M., Chen, Mingda","M., Deng, Ming",1
@@ -574,8 +671,10 @@ Author1,Author2,Weight
 "M., Choetkiertikul, Morakot","T., Nearunchorn, Tanapol",1
 "M., Choetkiertikul, Morakot","T., Sunetnanta, Thanwadee",1
 "M., Choetkiertikul, Morakot","V., Visoottiviseth, Vasaka",1
+"M., Cruz, Meenalosini Vimal","S., Sethuraman, Sibi Chakkaravarthy",1
 "M., Deng, Ming","Y., Lin, Youfang",1
 "M., Ehrhart, Maximilian","S., Hangler, Stefan",1
+"M., George, Manju","S., Jonnalagadda, Saiteja",1
 "M., Hanada, Masaki","M., Kim, Moowan",1
 "M., Hanada, Masaki","T., Mimura, Takao",1
 "M., Hanada, Masaki","T., Taya, Toru",1
@@ -588,6 +687,7 @@ Author1,Author2,Weight
 "M., Kim, Moowan","Y., Murakami, Yoichi",1
 "M., MacAs, Mayra","P., Arévalo, Paco",1
 "M., MacAs, Mayra","W., Fuertes, Walter",1
+"M., Miculan, Marino","V., Riccio, Vincenzo",1
 "M., Polo, Macario","P., Reales Mateo, Pedro",1
 "M., Polo, Macario","P.R., Mateo, Pedro Reales",1
 "M., Yin, Mingyong","Y., Wang, Yulong",1
@@ -604,8 +704,6 @@ Author1,Author2,Weight
 "Ma, Shuoyoucheng","Xie, Wei",1
 "Ma, Shuoyoucheng","Yang, Wantong",1
 "Ma, Shuoyoucheng","Zhou, Yuan",1
-"Martin-Lopez, Alberto","Ruiz-Cortés, Antonio",1
-"Martin-Lopez, Alberto","Segura, Sergio",1
 "Matei, Oliviu","Pasca, Emil Marian",1
 "Mehfuz, Shabana","Urooj, Shabana",1
 "Meng, Wei","Zhang, Chao",1
@@ -621,16 +719,8 @@ Author1,Author2,Weight
 "N., Thennakoon, Nipun","T.D., Jayawickrama, Thamindu D.",1
 "N.D., Wirasbawa, Nicholas Dwiarto","Y., Khaeruzzaman, Yaman",1
 "Nait-Hamoud, Mohamed Cherif","Yahiouche, Salima",1
-"Nie, Changhai","Niu, Xintao",1
-"Nie, Changhai","Pan, Zhenyu",1
-"Nie, Changhai","Wang, Shaohua",1
-"Nie, Changhai","Wu, Huayao",1
-"Nie, Changhai","Xu, Lixin",1
-"Nie, Changhai","Xu, Tongtong",1
 "Niu, Xintao","Pan, Zhenyu",1
 "Niu, Xintao","Wang, Shaohua",1
-"Niu, Xintao","Wu, Huayao",1
-"Niu, Xintao","Xu, Lixin",1
 "Niu, Xintao","Xu, Tongtong",1
 "O., Çetin, Orçun","R., Ylldlrlm, Recep",1
 "Ocharán-Hernández, Jorge Octavio","Pérez-Arriaga, Juan Carlos",1
@@ -641,6 +731,9 @@ Author1,Author2,Weight
 "P., Arévalo, Paco","W., Fuertes, Walter",1
 "P., Frosi-Rosa, Pedro","R., Moreira, Rodrigo",1
 "P., Frosi-Rosa, Pedro","R.S., Miani, Rodrigo S.",1
+"P., Hu, Peifeng","T., Ding, Tian",1
+"P., Hu, Peifeng","T., Ying, Ting",1
+"P., Hu, Peifeng","Z., Qing, Ziyu",1
 "P., Rattanukul, Pattarakrit","P., Watanakulcharus, Pumipat",1
 "P., Rattanukul, Pattarakrit","T., Nearunchorn, Tanapol",1
 "P., Rattanukul, Pattarakrit","T., Sunetnanta, Thanwadee",1
@@ -650,8 +743,6 @@ Author1,Author2,Weight
 "P., Watanakulcharus, Pumipat","V., Visoottiviseth, Vasaka",1
 "P.S., Karagoz, P. Senkul","S., Utku, Selma",1
 "Pan, Zhenyu","Wang, Shaohua",1
-"Pan, Zhenyu","Wu, Huayao",1
-"Pan, Zhenyu","Xu, Lixin",1
 "Pan, Zhenyu","Xu, Tongtong",1
 "Pan, Zulie","Shen, Yi",1
 "Pan, Zulie","Zhang, Min",1
@@ -659,6 +750,8 @@ Author1,Author2,Weight
 "Pinto, Renato Torres","Rocha, João Vitor Souza",1
 "Pinto, Renato Torres","Wiese, Igor",1
 "Pérez-Arriaga, Juan Carlos","Tamariz-Moreno, A. Michelle",1
+"Q., Hou, Qinsheng","Z., Jin, Ziben",1
+"Q., Hou, Qinsheng","Z., Xue, Zhi",1
 "Q., Wang, Qiaoling","X., Zhang, Xiangyu",1
 "R., Akefirad, Rad","R., Bobhate, Rahul",1
 "R., Akefirad, Rad","T., Lin, Tian",1
@@ -666,6 +759,9 @@ Author1,Author2,Weight
 "R., Bobhate, Rahul","T., Lin, Tian",1
 "R., Bobhate, Rahul","Y., Brun, Yuriy",1
 "R., Dubin, Ran","Y., Levi, Yarin",1
+"R., Feng, Ruitao","Y., Liu, Yang",1
+"R., Feng, Ruitao","Z., Feng, Zhiyong",1
+"R., Feng, Ruitao","Z., Xing, Zhenchang",1
 "R., Groenewegen, Ringo","T., Rooijakkers, Thomas",1
 "R., Huang, Rubing","Y., Zhan, Yongzhao",1
 "R., Li, Rui","X., Liu, Xiao",1
@@ -682,19 +778,24 @@ Author1,Author2,Weight
 "Ribeiro, Márcio","Wiese, Igor",1
 "Rocha, João Vitor Souza","Wiese, Igor",1
 "Rodrigues, Joel J. P. C.","Sivaselvan, N.",1
-"Ruiz-Cortés, Antonio","Segura, Sergio",1
+"Ruiz-Cortés, Antonio","S., Segura, Sergio",1
 "S., Hettiarachchi, Saman","S., Malalgoda, Sanjeewa",1
 "S., Hettiarachchi, Saman","T., Madusanka, Tiroshan",1
 "S., Hettiarachchi, Saman","T.D., Jayawickrama, Thamindu D.",1
 "S., Karuppayah, Shankar","S., Manickam, Selvakumar",1
+"S., Lee, Seungsoo","S., Shin, Seungwon",1
+"S., Lee, Seungsoo","S., Woo, Seungwon",1
 "S., Malalgoda, Sanjeewa","T., Madusanka, Tiroshan",1
 "S., Malalgoda, Sanjeewa","T.D., Jayawickrama, Thamindu D.",1
 "S., Shang, Sunpei","Y., Guo, Yumeng",1
 "S., Shang, Sunpei","Z., He, Zhuofeng",1
+"S., Shin, Seungwon","S., Woo, Seungwon",1
 "Shao, Jiang","Shen, Changxiang",1
 "Shao, Jiang","Zheng, Tao",1
 "Shen, Changxiang","Tang, Rui",1
 "Shen, Yi","Zhang, Min",1
+"T., Ding, Tian","T., Ying, Ting",1
+"T., Ding, Tian","Z., Qing, Ziyu",1
 "T., Lin, Tian","Y., Brun, Yuriy",1
 "T., Madusanka, Tiroshan","T.D., Jayawickrama, Thamindu D.",1
 "T., Mimura, Takao","T., Taya, Toru",1
@@ -702,14 +803,26 @@ Author1,Author2,Weight
 "T., Mimura, Takao","Y., Murakami, Yoichi",1
 "T., Nearunchorn, Tanapol","T., Sunetnanta, Thanwadee",1
 "T., Nearunchorn, Tanapol","V., Visoottiviseth, Vasaka",1
+"T., Nguyen, Thanh","T., Nguyen, Tien N.",1
+"T., Nguyen, Thanh","T., Nguyen, Tu",1
+"T., Nguyen, Thanh","V., Nguyen, Viet",1
+"T., Nguyen, Thanh","V., Nguyen, Vu",1
+"T., Nguyen, Tien N.","T., Nguyen, Tu",1
+"T., Nguyen, Tien N.","V., Nguyen, Viet",1
+"T., Nguyen, Tien N.","V., Nguyen, Vu",1
+"T., Nguyen, Tu","V., Nguyen, Viet",1
+"T., Nguyen, Tu","V., Nguyen, Vu",1
 "T., Sunetnanta, Thanwadee","V., Visoottiviseth, Vasaka",1
 "T., Taya, Toru","Y., Ishida, Yuki",1
 "T., Taya, Toru","Y., Murakami, Yoichi",1
+"T., Ying, Ting","Z., Qing, Ziyu",1
 "Tang, Rui","Zheng, Tao",1
+"V., Nguyen, Viet","V., Nguyen, Vu",1
 "Valencia, R.E.C.","Villegas, A.C.",1
 "W., Tian, Weihan","Z., Wang, Ziqi",1
 "Wan, Ruiyuan","Wu, Runchao",1
 "Wan, Ruiyuan","Xu, Shiheng",1
+"Wan, Ruiyuan","Y., Liu, Yang",1
 "Wang, Baosheng","Wang, Enze",1
 "Wang, Baosheng","Wang, Zhenhua",1
 "Wang, Baosheng","Xie, Wei",1
@@ -719,27 +832,31 @@ Author1,Author2,Weight
 "Wang, Enze","Xie, Wei",1
 "Wang, Enze","Yang, Wantong",1
 "Wang, Enze","Zhou, Yuan",1
-"Wang, Shaohua","Wu, Huayao",1
-"Wang, Shaohua","Xu, Lixin",1
 "Wang, Shaohua","Xu, Tongtong",1
 "Wang, Yu","Xu, Yue",1
 "Wang, Zhenhua","Xie, Wei",1
 "Wang, Zhenhua","Yang, Wantong",1
 "Wang, Zhenhua","Zhou, Yuan",1
-"Wu, Huayao","Xu, Lixin",1
-"Wu, Huayao","Xu, Tongtong",1
 "Wu, Runchao","Xu, Shiheng",1
+"Wu, Runchao","Y., Liu, Yang",1
 "X., Chen, Xuan","X., He, Xiaoyu",1
 "X., Chen, Xuan","Y., Huang, Yanyu",1
 "X., Chen, Xuan","Z., Liu, Zheli",1
 "X., He, Xiaoyu","Y., Huang, Yanyu",1
 "X., He, Xiaoyu","Z., Liu, Zheli",1
+"X., Lu, Xiaoya","X., Lu, Xiaoyun",1
+"X., Lu, Xiaoya","Y., Gao, Yuemei",1
+"X., Lu, Xiaoyun","Y., Gao, Yuemei",1
 "Xiao, Zhenghang","Zhuge, Jianwei",1
 "Xie, Wei","Yang, Wantong",1
 "Xie, Wei","Zhou, Yuan",1
-"Xu, Lixin","Xu, Tongtong",1
+"Xu, Shiheng","Y., Liu, Yang",1
 "Y., Guo, Yumeng","Z., He, Zhuofeng",1
 "Y., Huang, Yanyu","Z., Liu, Zheli",1
 "Y., Ishida, Yuki","Y., Murakami, Yoichi",1
+"Y., Liu, Yang","Z., Feng, Zhiyong",1
+"Y., Liu, Yang","Z., Xing, Zhenchang",1
 "Y., Tseng, Yuchia","Z., Zhang, Zonghua",1
 "Yang, Wantong","Zhou, Yuan",1
+"Z., Feng, Zhiyong","Z., Xing, Zhenchang",1
+"Z., Jin, Ziben","Z., Xue, Zhi",1
