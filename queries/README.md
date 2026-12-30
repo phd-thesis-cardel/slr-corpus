@@ -1,6 +1,30 @@
 # Search queries
 
-One file per research question per database.
+One file per research question per database, in two sets.
+
+| Folder | What the strings are |
+|---|---|
+| `database-queries/` | The strings behind the record exports of the review, the first search in Scopus and Web of Science |
+| `closing-pass/` | The strings run again when the review was closed. The update pass used the same interface block in these two databases |
+
+The sets differ in one block of three questions, the one that names the
+interface:
+
+| Question | `database-queries` | `closing-pass` |
+|---|---|---|
+| RQ1, RQ2 | `"REST* API*" OR "Cloud* service*" OR "Web service*"` | `"REST* API*" OR "Cloud* API*" OR "Web API*"` |
+| RQ3 | `"RESTful API" OR "REST API" OR "API security"` | `"REST* API*" OR "Cloud* API*" OR "Web API*"` |
+| RQ4, RQ5 | the same in both sets | the same in both sets |
+
+The closing-pass block is narrower for RQ1 and RQ2, because it drops the terms
+for web and cloud services. Of the records that Scopus returned to the database
+queries, it matches 1 of 18 for RQ1, 0 of 27 for RQ2 and 33 of 44 for RQ3. The
+database exports do not store the query that produced them. The
+`database-queries` strings are those kept in the version history of the review,
+and all 121 records of the Scopus exports match them.
+
+The automated sweep of the closing pass ran a broader form of the strings, and
+the citation index was queried in its own syntax. Neither is in this folder.
 
 | Question | Subject |
 |---|---|
@@ -11,9 +35,9 @@ One file per research question per database.
 | RQ5 | Common security misconfigurations in RESTful API development |
 
 ```
-rq<n>-scopus.txt   the string for Scopus
-rq<n>-wos.txt      the string for Web of Science
-queries.json       all ten, machine-readable
+<set>/rq<n>-scopus.txt   the string for Scopus
+<set>/rq<n>-wos.txt      the string for Web of Science
+queries.json             both sets, machine-readable
 ```
 
 ## Running them by hand
@@ -51,9 +75,11 @@ can therefore exceed those of a search with the two filters above set.
 export SCOPUS_API_KEY=...      # https://dev.elsevier.com/
 export WOS_API_KEY=...         # https://developer.clarivate.com/
 
-python3 ../scripts/probe_totals.py
-python3 ../scripts/run_search.py
+python3 ../scripts/probe_totals.py --strings database-queries
+python3 ../scripts/run_search.py --strings database-queries
 ```
+
+`--strings closing-pass` runs the other set.
 
 ## Regenerating these files
 

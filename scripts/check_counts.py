@@ -147,6 +147,9 @@ def main():
     sweep = collections.Counter(d["decision"] for d in closing if d["origin"].startswith("automated"))
     fulltext = sum(1 for d in closing if d["decision"] == "excluded"
                    and d["exclusion_reason"].startswith("Full text"))
+    late_rows = [d for d in closing if "no earlier decision" in d["origin"]]
+    undecided = collections.Counter(d["decision"] for d in late_rows)
+    twice = {str(i) for d in late_rows if d["decision"] == "included" for i in d["corpus_ids"]}
     same("closing pass: included records are the stream",
          sorted(str(i) for d in closing if d["decision"] == "included" for i in d["corpus_ids"]),
          sorted(r["id"] for r in corpus if r["provenance"] == "closing pass"))
@@ -166,11 +169,13 @@ def main():
     same("classification: every value has a basis",
          [c["key"] for c in cls for f in FIELDS
           if not c[f] or c[f + "_basis"] not in ("unanimous", "majority", "full text", "adjudicated")], [])
-    same("classification: four coders on the closing pass, three before it",
+    same("classification: three coders before the closing pass, four or two on it",
          [c["key"] for c in cls
-          if c["coders"] != ("4" if by_id[c["corpus_id"]]["provenance"] == "closing pass" else "3")], [])
+          if c["coders"] != ("2" if c["corpus_id"] in twice
+                             else "4" if by_id[c["corpus_id"]]["provenance"] == "closing pass" else "3")], [])
     basis = collections.Counter(c[f + "_basis"] for c in cls for f in FIELDS)
     late = collections.Counter(c[f + "_basis"] for c in cls if c["coders"] == "4" for f in FIELDS)
+    pair = collections.Counter(c[f + "_basis"] for c in cls if c["coders"] == "2" for f in FIELDS)
 
     # --- the numbers README.md states
     readme = DEP / "README.md"
@@ -193,17 +198,23 @@ def main():
         stated("rows of the corpus file", r"The (\d+) included studies", [len(studies)])
         stated("last bibliography key", r"keyed `S1` to `S(\d+)`", [len(studies)])
         stated("screening records", r"All (\d+) screened records", [len(dec)])
-        stated("rerun strings", r"Of the new records from the rerun strings, (\d+) in all, (\d+) were excluded on title and abstract, (\d+) was excluded on its full text\D+(\d+) were retained",
-               [sum(rerun.values()), rerun["excluded"] - fulltext, fulltext, rerun["included"]])
+        stated("rerun strings", r"(\d+) were screened: (\d+) new records and (\d+) that",
+               [sum(rerun.values()), sum(rerun.values()) - sum(undecided.values()), sum(undecided.values())])
+        stated("decisions on the rerun strings", r"Of the (\d+), (\d+) were excluded on title and abstract, (\d+) was excluded on its full text\D+(\d+) were retained: (\d+) of the new records and (\d+) of",
+               [sum(rerun.values()), rerun["excluded"] - fulltext, fulltext, rerun["included"],
+                rerun["included"] - undecided["included"], undecided["included"]])
         stated("automated sweep", r"Of the (\d+) candidates of the sweep, (\d+) were already in the corpus, (\d+) were excluded and (\d+) were retained",
                [sum(sweep.values()), sweep["already in the corpus"], sweep["excluded"], sweep["included"]])
         stated("classification values", r"Across the (\d+) values", [len(cls) * len(FIELDS)])
         stated("classification values by basis",
                r"(\d+) are `unanimous`, (\d+) are `majority`, (\d+) are `full text`, and (\d+) are `adjudicated`",
                [basis["unanimous"], basis["majority"], basis["full text"], basis["adjudicated"]])
-        stated("closing-pass classification",
-               r"Of the (\d+) values of the closing pass, (\d+) were unanimous, (\d+) were decided by majority, and (\d+)",
+        stated("classification by four coders",
+               r"Of the (\d+) values read by four coders, (\d+) were unanimous, (\d+) were decided by majority, and (\d+)",
                [sum(late.values()), late["unanimous"], late["majority"], late["adjudicated"]])
+        stated("classification by two coders",
+               r"the two readings agree on (\d+) of the (\d+) values\D+(\d+) differences",
+               [pair["unanimous"], sum(pair.values()), pair["adjudicated"]])
 
     for line in bad:
         print("MISMATCH", line)

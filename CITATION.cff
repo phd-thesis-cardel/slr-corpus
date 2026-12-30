@@ -2,7 +2,8 @@ cff-version: 1.2.0
 title: "Systematic review corpus: mutation testing for RESTful API security"
 message: "If you use this corpus, please cite it."
 type: dataset
-version: 1.10.0
+version: 1.11.0
+date-released: 2026-12-30
 authors:
   - family-names: "Delgado S."
     given-names: "Carlos A."

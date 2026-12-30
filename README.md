@@ -16,17 +16,27 @@ queries, the aggregate tables, and the code that derives them.
 | Excluded as outside scope at the re-screening | 46 |
 | Removed at the record audit | 3: one duplicate, two in journals on a predatory-journal list |
 | Retained from the first three streams | 111 |
-| Screened in the closing pass | 112: 51 from the rerun search strings, 61 from an automated sweep |
-| Retained from the closing pass | 19 |
-| Included | **130** |
-| Research-question assignments | 132 |
+| Screened in the closing pass | 159: 98 from the rerun search strings, 61 from an automated sweep |
+| Retained from the closing pass | 31 |
+| Included | **142** |
+| Research-question assignments | 144 |
 
-Per question: RQ1 25, RQ2 17, RQ3 60, RQ4 14, RQ5 16. Two studies answer two
+Per question: RQ1 25, RQ2 17, RQ3 65, RQ4 18, RQ5 19. Two studies answer two
 questions each, which is why the assignments exceed the study count. By
 provenance: 64 assignments from the database queries, 34 from the update pass,
-15 from a citation index, 19 from the closing pass.
+15 from a citation index, 31 from the closing pass.
 
 ## Search and selection, stream by stream
+
+**Search strings.** `queries/` holds two sets of strings. The set
+`database-queries` is the one behind the record exports of the first stream.
+The set `closing-pass` was run again when the review was closed, and its
+interface block is also the one the update pass used in Scopus and Web of
+Science. The two sets differ in RQ1, RQ2 and RQ3, and only in the block that
+names the interface. For RQ1 and RQ2 the closing-pass block is narrower,
+because it drops the terms for web and cloud services. Of the records that
+Scopus returned to the database queries, it matches 1 of 18 for RQ1, 0 of 27
+for RQ2 and 33 of 44 for RQ3.
 
 **Database queries.** Scopus returned 121 records (18, 27, 44, 3 and 29 for RQ1
 to RQ5) and Web of Science 32 (7, 8, 9, 3 and 5), 153 in all. Removing 29
@@ -37,7 +47,12 @@ removed at screening and the reason for each was not logged. Two records
 returned only by Web of Science entered through the update pass and are counted
 there. That leaves 109. The database exports are not redistributed, so a new
 run of the queries can be compared with these counts, but the removals cannot
-be replayed record by record from this artifact.
+be replayed record by record from this artifact. The Scopus export of RQ4
+holds three records, published in 2013 and 2014; the closing pass, which ran
+the same string for that question, covered the rest of the window in Scopus.
+The database exports of RQ1 and RQ2 end in 2024. The Web of Science export of
+RQ1 comes from an all-databases search, and three of its seven rows repeat one
+grant record; those of RQ2 to RQ5 come from the Core Collection.
 
 **Update pass.** The update pass contributed 36 records. They entered the
 corpus when an audit of the review draft against the corpus found studies that
@@ -66,66 +81,91 @@ audit, each with the old value, the new value and the evidence. Earlier
 corrections are in the version history of the repository.
 
 **Closing pass.** The closing pass extends the window to December 2026 and has
-two parts. In the first, the registered search strings of the five questions
-were run again in Scopus and Web of Science through their interfaces and
-returned 242 records (197 and 45), 190 of them distinct. Of these, 139 were
-already held (in the corpus, in the records of the earlier streams, or screened
-in the second part). Of the new records from the rerun strings, 51 in all, 47
-were excluded on title and abstract, 1 was excluded on its full text, which
-reports no evaluation, and 3 were retained. Web of Science returned journal
-articles only. The second part was an automated sweep that ran the same
-strings against Scopus, Web of Science and OpenAlex, and seven queries against
-the scite index, which left 2,795 records once those already in the corpus were
-removed. Only the records whose title names mutation, object-level
-authorization or API security were screened. Of the 61 candidates of the sweep,
-3 were already in the corpus, 42 were excluded and 16 were retained. Two of the
-16 are arXiv preprints admitted under the transparency exception, and two were
+two parts. In the first, the `closing-pass` strings of the five questions were
+run in Scopus and Web of Science through their interfaces and returned 242
+records (197 and 45), 190 of them distinct. Of these, 92 were in the corpus or
+in the records of an earlier stage, and 98 were screened: 51 new records and 47
+that a test rerun of the strings had returned before and that had no decision
+on record. Of the 98, 82 were excluded on title and abstract, 1 was excluded on
+its full text, which reports no evaluation, and 15 were retained: 3 of the new
+records and 12 of the 47. Ten of those 12 were doubtful in the proposal of the
+model and entered by decision of the author; `inclusion_reason` says so in each
+one. Two of the ten report no measurement in the abstract, so screening did not
+confirm their empirical evidence. Web of Science returned journal articles only.
+
+The second part was an automated sweep of recent publications, limited to those
+dated 2026 or later in Scopus and Web of Science and to the last months of the
+window in OpenAlex. In the two databases it ran a broader form of the strings,
+whose interface block also names web services, microservices and OpenAPI;
+OpenAlex received the term blocks of the update pass. That broader form is not
+in `queries/`. The three sources left 2,795 records once those already in the
+corpus were removed, and seven queries against the scite index completed the
+sweep. Only the records whose title names mutation, object-level authorization
+or API security were screened. Of the 61 candidates of the sweep, 3 were
+already in the corpus, 42 were excluded and 16 were retained. Two of the 16 are
+arXiv preprints admitted under the transparency exception, and two were
 screened on the abstract of the publisher page. General mutation-testing studies
 with no API or security aim were excluded under the criterion on unrelated
-mutation domains. The references cited by the 19 retained studies were not
-snowballed. A relevant record of the sweep whose title names none of the three
-topics could be missed; for Scopus and Web of Science the first part covers that
-case.
+mutation domains. The references cited by the 31 retained studies were not
+snowballed.
+
+**What the closing pass can miss.** A relevant record of the sweep whose title
+names none of the three topics could be missed. For Scopus and Web of Science
+the first part covers that case, except for the terms for web and cloud
+services, which its strings do not include for RQ1 and RQ2. The sweep did search
+web services in the two databases, but only among publications dated 2026 or
+later. A study on web service mutation indexed after the database queries could
+therefore be missing if it does not name a REST, cloud or web API. The studies
+of RQ1 and RQ2 dated 2025 and 2026 reached the corpus through the update pass,
+the citation index and OpenAlex.
 
 A language model proposed a decision for each new record from its title and
 abstract. The author decided the inclusions and the doubtful records, and the
-remaining records were excluded. The 112 records of the closing pass carry
+remaining records were excluded. The 159 records of the closing pass carry
 `closing pass` as `provenance`, an `origin` field naming the search that
-returned them, and the reason of each inclusion or exclusion. They carry no
-fragment of the source record.
+returned them, and the reason of each inclusion or exclusion. The `origin` of
+the 47 records described above ends in `(no earlier decision)`. None of the 159
+carries a fragment of the source record.
 
-**Versions.** Version 1.6.0 counted 114 studies. The audit found that one
-record of the update pass duplicated a study already included, under a
-shortened title and another journal, and that another appeared in a journal
-that the scite index lists as predatory, which the peer-review criterion
-excludes. Version 1.7.0 counted 113 because it still held the second. Versions
-1.8.0 to 1.8.2 counted 112: a later check of every Digital Object Identifier
-against the scite index found a database record in another journal on that
-list, and it left under the same criterion, which brought the count to 111.
-Version 1.10.0 adds the closing pass. The keys `S<n>` follow the order of the
-study list and differ from those of earlier versions.
+**Versions.** Version 1.6.0 counted 114 studies. The audit found that one record
+of the update pass duplicated a study already included, under a shortened title
+and another journal, and that another appeared in a journal that the scite index
+lists as predatory, which the peer-review criterion excludes. Version 1.7.0
+counted 113 because it still held the second. Versions 1.8.0 to 1.8.2 counted
+112: a later check of every Digital Object Identifier against the scite index
+found a database record in another journal on that list, and it left under the
+same criterion, which brought the count to 111. Version 1.10.0 added the closing
+pass and counted 130. Version 1.11.0 adds 12 studies from the 47 records without
+a decision, which 1.10.0 counted as already held, and the strings of the
+database queries. Up to 1.10.0 `queries/` held only the closing-pass strings and
+presented them as those of the whole search. The keys `S<n>` follow the order of
+the study list and differ from those of earlier versions.
 
-Every included study carries a publication venue, and 124 of the 130 carry a
-Digital Object Identifier. Four of the 130 are secondary studies (systematic
+Every included study carries a publication venue, and 136 of the 142 carry a
+Digital Object Identifier. Four of the 142 are secondary studies (systematic
 reviews, mapping studies, or surveys with a stated search), marked as such in
 the `design` column of the corpus.
 
 **Classification.** `data/classification.csv` has one row per study and six
 fields: target, security focus, mutation level, technique, testing strategy and
 validation context. Language models, each working alone, coded every study from
-its title, keywords and abstract against a written codebook. Three coded the 111
-studies held before the closing pass, and four coded the 19 studies of the
-closing pass; the column `coders` records which. The majority value was kept.
-On the closing pass a value was kept with three votes of four, or with two when
-the other two coders differed from each other. The column `<field>_basis` says
-how each value was reached. Across the 780 values, 620 are `unanimous`, 143 are
-`majority`, 13 are `full text`, and 4 are `adjudicated`. The `full text` values
-were checked against the full text of the study because no fragment of the
-abstract supported them. The `adjudicated` values were two-against-two ties that
-the author settled from the abstract. Of the 114 values of the closing pass, 98
-were unanimous, 12 were decided by majority, and 4 were settled from the
-abstract. No person repeated the coding. The row of a study with two research
-questions carries the `id` of its first corpus row.
+its title, keywords and abstract against a written codebook. The column `coders`
+records how many read each study: three for the 111 studies held before the
+closing pass, four for 19 studies of the closing pass, and two for the 12 that
+came from the 47 records without a decision. The majority value was kept. With
+four coders a value was kept with three votes, or with two when the other two
+coders differed from each other. The column `<field>_basis` says how each value
+was reached. Across the 852 values, 688 are `unanimous`, 143 are `majority`, 13
+are `full text`, and 8 are `adjudicated`. The `full text` values were checked
+against the full text of the study because no fragment of the abstract supported
+them. The `adjudicated` values had no majority and were settled from the
+abstract. Of the 114 values read by four coders, 98 were unanimous, 12 were
+decided by majority, and 4 were two-against-two ties that the author settled. On
+the 12 studies read twice, the two readings agree on 68 of the 72 values, and
+the 4 differences were settled by the model of the first reading. Both readings
+come from one family of models, so their agreement is weaker evidence than that
+of the four coders. No person repeated the coding. The row of a study with two
+research questions carries the `id` of its first corpus row.
 
 ## Research questions
 
@@ -139,15 +179,15 @@ questions carries the `id` of its first corpus row.
 
 | Path | Contents |
 |---|---|
-| `data/corpus.csv` | The 130 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
-| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S130` |
-| `data/screening_decisions.json` | All 272 screened records with the decision on each and the reason; a verbatim fragment of the source behind each exclusion of the re-screening |
+| `data/corpus.csv` | The 142 included studies: authors, year, title, venue, DOI, question, provenance, and design (primary or secondary) |
+| `data/primary-studies.bib` | The same studies as BibTeX, keyed `S1` to `S142` |
+| `data/screening_decisions.json` | All 319 screened records with the decision on each and the reason; a verbatim fragment of the source behind each exclusion of the re-screening |
 | `data/record_audit.csv` | The records removed and the fields corrected at the record audit: field, old value, new value, reason, evidence |
 | `data/study_keys.csv` | The key `S<n>` of the bibliography against the `id` of each corpus row |
-| `data/classification.csv` | The six classification fields of each of the 130 studies, with the basis of each value and the number of coders |
+| `data/classification.csv` | The six classification fields of each of the 142 studies, with the basis of each value and the number of coders |
 | `data/corpus_figures.json` | Every number the report quotes about the corpus: counts per question, stream, year, venue and document type, and the citation profile |
 | `data/*.csv` | The aggregates behind each figure: per year, per venue, per document type, per question, per keyword, per author |
-|  `queries/` | The search string for each question and each database |
+| `queries/` | The search strings for each question and each database, in two sets: those of the database queries and those of the closing pass |
 | `figures/` | The bibliometric figures |
 | `scripts/` | The queries as executed, the search runners, the script that recounts the corpus figures from the public files, and the scripts that derive the author tables, the evidence document and the corpus figures |
 |  `docs/screening-evidence.md` | The excluded studies grouped by question, each with its evidence |

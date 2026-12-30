@@ -1,6 +1,6 @@
-# RQ4 -- Web of Science
+# RQ2 -- Web of Science -- closing pass
 #
-# What strategies are used to mitigate vulnerabilities in RESTful APIs?
+# What limitations or challenges are associated with current mutation operators?
 #
 # The filters on publication year (2000 to 2026) and document type (article,
 # conference paper, review, book chapter) are set through the Web of Science interface
@@ -10,7 +10,6 @@
 # Paste the block into the TS field. Line breaks are for reading only;
 # the interface treats the string as one line.
 
-TS=("REST* API*" OR "Cloud* API*" OR "Web API*") AND TS=(vulnerabilit* OR "security
-threat*" OR attack*) AND TS=("mitigation strateg*" OR "security framework*" OR "defense
-mechanis*" OR "vulnerability management" OR "risk reduction" OR "countermeasure*" OR
-"hardening technique*" OR "secure design")
+TS=("mutation testing" OR "mutation operator*" OR "software mutation*" OR "program
+mutation*" OR "mutation analysis") AND TS=("REST* API*" OR "Cloud* API*" OR "Web API*")
+AND TS=(limitation* OR challenge* OR drawback* OR issue*)

@@ -1,4 +1,4 @@
-# RQ5 -- Scopus
+# RQ5 -- Scopus -- database queries
 #
 # What are the most common security misconfigurations encountered during the development of RESTful APIs?
 #

@@ -4528,5 +4528,806 @@
   "decision": "excluded",
   "exclusion_reason": "Does not address REST API security or mutation testing (title and abstract)",
   "exclusion_evidence": ""
+ },
+ {
+  "title": "Why Does Your Data Leak? Uncovering the Data Leakage in Cloud from Mobile Apps",
+  "authors": "C., Zuo, Chaoshun; Z., Lin, Zhiqiang; Y., Zhang, Yinqian",
+  "year": "2019",
+  "venue": "IEEE Symposium on Security and Privacy (SP)",
+  "doi": "10.1109/sp.2019.00009",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ5"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Missing authentication, misused keys and misconfigured permissions in cloud APIs, measured with LeakScope on more than 1.6 million applications; the abstract does not name REST. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "137"
+  ]
+ },
+ {
+  "title": "Black-Box and White-Box Test Case Generation for RESTful APIs: Enemies or Allies?",
+  "authors": "A., Martin-Lopez, Alberto; A., Arcuri, Andrea; S., Segura, Sergio; A., Ruiz-Cortés, Antonio",
+  "year": "2021",
+  "venue": "IEEE International Symposium on Software Reliability Engineering (ISSRE)",
+  "doi": "10.1109/issre52982.2021.00034",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Compares RESTest and EvoMaster on four RESTful APIs with more than 40 million calls; measures coverage and failures, like other REST API testing studies already held under RQ3",
+  "corpus_ids": [
+   "138"
+  ]
+ },
+ {
+  "title": "Learning the semantics of structured data sources",
+  "authors": "Taheriyan M., Knoblock C.A., Szekely P., Ambite J.L.",
+  "year": "2016",
+  "venue": "Journal of Web Semantics",
+  "doi": "10.1016/j.websem.2015.12.003",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Learns semantic models of data sources for knowledge graphs; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "QoS-aware service recommendation based on relational topic model and factorization machines for IoT Mashup applications",
+  "authors": "Cao B., Liu J., Wen Y., Li H., Xiao Q., Chen J.",
+  "year": "2019",
+  "venue": "Journal of Parallel and Distributed Computing",
+  "doi": "10.1016/j.jpdc.2018.04.002",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Recommends web APIs for Internet of Things mashups by quality of service; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Detection and Mitigation of SQL Injection-based Attacks in Web Security",
+  "authors": "Shetty N.P., Kothari V., Shah E.H., Kumar P.J., Shetty J.",
+  "year": "2026",
+  "venue": "Journal of Mobile Multimedia",
+  "doi": "10.13052/jmm1550-4646.2234",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Detects SQL injection with an ensemble of classifiers; the REST API is only the means of deployment",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Am I a Real or Fake Celebrity? Evaluating Face Recognition and Verification APIs under Deepfake Impersonation Attack",
+  "authors": "Tariq S., Jeon S., Woo S.S.",
+  "year": "2022",
+  "venue": "WWW 2022 - Proceedings of the ACM Web Conference 2022",
+  "doi": "10.1145/3485447.3512212",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3",
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Scopus, RQ4 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Measures the robustness of face recognition models against deepfakes; the web API is only the access to the model",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "A novel integration of Web 3.0 with hybrid chaotic-hippo-optimized Blockchain framework for healthcare 4.0",
+  "authors": "Punitha S., K S P.",
+  "year": "2024",
+  "venue": "Results in Engineering",
+  "doi": "10.1016/j.rineng.2024.103528",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Blockchain encryption and authentication for medical records; the API is one component",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "LOD4Culture: Easy exploration of cultural heritage linked open data",
+  "authors": "Vega-Gorgojo G.",
+  "year": "2024",
+  "venue": "Semantic Web",
+  "doi": "10.3233/sw-233358",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Web application for exploring linked data on cultural heritage; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Schemathesis 4: Multi-Phase Property-Based Testing",
+  "authors": "Z., Hatfield-Dodds, Zac; D., Dygalo, Dmitry",
+  "year": "2026",
+  "venue": "ACM/IEEE International Workshop on Search-Based and Fuzz Testing (SBFT)",
+  "doi": "10.1145/3786155.3795697",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Black-box testing of REST APIs with checks of authentication and of the resource lifecycle; the abstract describes the tool and reports no measurement. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "139"
+  ]
+ },
+ {
+  "title": "XAS: Cross-API scripting attacks in social ecosystems",
+  "authors": "Y., Zhang, YuQing; Q., Liu, QiXu; Q., Luo, QiHan; X., Wang, XiaLi",
+  "year": "2015",
+  "venue": "Science China Information Sciences",
+  "doi": "10.1007/s11432-014-5145-1",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Design flaws of web APIs that allow cross-site scripting, searched with a tool in 11 social networks and 143 applications; the abstract does not name REST. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "140"
+  ]
+ },
+ {
+  "title": "Generative AI for Cybersecurity: LLM-Driven Attack Dataset Augmentation in Web API Detection",
+  "authors": "Pawana I.W.A.J., Purnama F., Linawati, Kim Y., You I.",
+  "year": "2025",
+  "venue": "2025 1st International Conference on Consumer Technology, ICCT-Pacific 2025",
+  "doi": "10.1109/icct-pacific63901.2025.11012893",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Proposes generating attack data on web APIs with language models; the abstract reports no results and does not name REST",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "The role of developers' social relationships in improving service selection",
+  "authors": "Bianchini D., De Antonellis V., Melchiori M.",
+  "year": "2016",
+  "venue": "International Journal of Web Information Systems",
+  "doi": "10.1108/ijwis-04-2016-0022",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Service selection based on the social relationships between developers; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "A Sandbox-Oriented Framework for Integrated API Vulnerability Discovery Under Adversarial Concurrency",
+  "authors": "H., Shah, Hetanshi; S., Mazumder, Sambit; V., Mane, Vishal; S., Khatu, Soniya; A., Kathavate, Ashirwad",
+  "year": "2026",
+  "venue": "International Conference on Computing, Communication and Green Engineering (CCGE)",
+  "doi": "10.1109/ccge67142.2026.11581816",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Fuzzing, security analysis and load run together against RESTful APIs; the experiment reports latency and authorization instability that separate runs do not detect",
+  "corpus_ids": [
+   "141"
+  ]
+ },
+ {
+  "title": "An Augmented Reality Framework for Visualization of Internet of Things Data for Process Supervision in Factory Shop-Floor",
+  "authors": "Vasilis S., Nikos N., Kosmas A.",
+  "year": "2022",
+  "venue": "Procedia CIRP",
+  "doi": "10.1016/j.procir.2022.05.125",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Augmented reality for supervising plant processes; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "A Comparative Analysis of Authentication Methods for Web Applications",
+  "authors": "Gupta V., Tyagi N., Singh P.",
+  "year": "2026",
+  "venue": "Lecture Notes in Mechanical Engineering",
+  "doi": "10.1007/978-981-96-8516-5_30",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Examines web authentication methods with no execution, data or stated search",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "SMTrackR: an R/Bioconductor package for mapping protein binding at individual DNA molecules",
+  "authors": "Bansal A., Barmola H., Yadav S., Rao S.",
+  "year": "2026",
+  "venue": "Bioinformatics Advances",
+  "doi": "10.1093/bioadv/vbag091",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "R package for visualizing protein binding to DNA; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Multi-Task Joint Training for Interactive Web API Recommendation via Exploring Mashup-API Interactions and Functional Description Documents",
+  "authors": "Kang G., Li Y., Zhou X., Chen W., Liu J., Xu Y.",
+  "year": "2025",
+  "venue": "IEEE Transactions on Consumer Electronics",
+  "doi": "10.1109/tce.2025.3614572",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Web API recommendation for mashups; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "SQL Injection Attacks, Detection Techniques on Web Application Databases",
+  "authors": "Singh N., Tiwari P.",
+  "year": "2022",
+  "venue": "Lecture Notes in Networks and Systems",
+  "doi": "10.1007/978-981-19-1122-4_41",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Comparison of techniques against SQL injection in web applications, with no stated search and no execution",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "SCAR: Mining and Structuring Smart Contract Security Audit Reports",
+  "authors": "Qasse I., Tseng P.-Y., Hamdaqa M., Hjálmtýsson G.",
+  "year": "2026",
+  "venue": "FSE Companion 2026 - Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering",
+  "doi": "10.1145/3803437.3806435",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Repository of smart contract audits; the web API only serves the data",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Method for Evaluating the Performance of Web-Based APIs",
+  "authors": "Godinho A., Rosado J., Sá F., Cardoso F.",
+  "year": "2024",
+  "venue": "Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST",
+  "doi": "10.1007/978-3-031-52524-7_3",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Performance test battery for web APIs; denial of service appears only as a load scenario",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "MobileSec: A microservices-based intelligent platform for automated Android APK vulnerability analysis and remediation",
+  "authors": "Lachgar M., Kharroubi F., Ayoujil A., Achbarou O., Tourad M.C.",
+  "year": "2026",
+  "venue": "SoftwareX",
+  "doi": "10.1016/j.softx.2026.102897",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Static analysis of Android packages; the REST API only connects the microservices of the tool",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "POSTER: Context-Aware Behavior Modeling of RESTful Services for Identifying State-Dependent Logic Vulnerabilities",
+  "authors": "Abinaya J., Agarwal U., Hemant G.H., Gupta H., Thilagam P.S., Kaliappan S.",
+  "year": "2026",
+  "venue": "ASIA CCS 2026 - Proceedings of the 21st ACM ASIA Conference on Computer and Communications Security",
+  "doi": "10.1145/3779208.3804887",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Security testing of RESTful services with contextual dependencies and reinforcement learning; the poster claims improvements with no figures and no subjects",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "From OpenAPI Fragments to API Pattern Primitives and Design Smells",
+  "authors": "Serbout S., Pautasso C., Zdun U., Zimmermann O.",
+  "year": "2021",
+  "venue": "ACM International Conference Proceeding Series",
+  "doi": "10.1145/3489449.3489998",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Extracts design patterns and smells from 6,619 OpenAPI specifications, with no security aim",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Mining Collaboration Patterns Between APIs for Mashup Creation in Web of Things",
+  "authors": "Tang M., Xia Y., Tang B., Zhou Y., Cao B., Hu R.",
+  "year": "2019",
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2019.2894297",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Mines patterns of API combination for mashups; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "NetGuard: Protecting Commercial Web APIs from Model Inversion Attacks using GAN-generated Fake Samples",
+  "authors": "Gong X., Wang Z., Chen Y., Wang Q., Wang C., Shen C.",
+  "year": "2023",
+  "venue": "ACM Web Conference 2023 - Proceedings of the World Wide Web Conference, WWW 2023",
+  "doi": "10.1145/3543507.3583224",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Defense of deep learning models against inversion attacks; the web API is only the access to the model",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Leveraging Co-Occurrence Bias in Web API Recommendation via Causality-Inspired Context-Adjusted Graph Learning",
+  "authors": "Pang S., Zhang Y., Yang S., Chen Y., Gan Y., Deng S., Zou G.",
+  "year": "2026",
+  "venue": "IEEE Transactions on Services Computing",
+  "doi": "10.1109/tsc.2026.3708601",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Web API recommendation for mashups; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Integrating Tag, Topic, Co-Occurrence, and Popularity to Recommend Web APIs for Mashup Creation",
+  "authors": "Li H., Liu J., Cao B., Tang M., Liu F.X., Li B.",
+  "year": "2017",
+  "venue": "Proceedings - 2017 IEEE 14th International Conference on Services Computing, SCC 2017",
+  "doi": "10.1109/scc.2017.19",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Web API recommendation for mashups; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "OAuth 2.0 : Architectural design augmentation for mitigation of common security vulnerabilities",
+  "authors": "J., Singh, Jaimandeep; N., Chaudhary, Naveen Kumar",
+  "year": "2022",
+  "venue": "Journal of Information Security and Applications",
+  "doi": "10.1016/j.jisa.2021.103091",
+  "doc_type": "Article",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Simulates OAuth 2.0 and proposes changes against token misuse and misconfiguration in cloud web services; the abstract reports no measurement and does not name REST. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "142"
+  ]
+ },
+ {
+  "title": "Utilization of Cryptographically Secure Pseudo-Random Number Generator (CSPRNG) to Enhance the Security of TOTP(Time-based One-Time Password) in API-Based Authentication",
+  "authors": "M., Banyu Arta, Muhamad Sakha Alfatwa; A., Zailani, Achmad Udin; A., Supriyadi, Agus",
+  "year": "2025",
+  "venue": "International Conference on Informatics, Multimedia, Cyber and Information System (ICIMCIS)",
+  "doi": "10.1109/icimcis68501.2025.11327259",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Generates one-time password keys with a cryptographically secure generator inside a RESTful API, with no success in 10,000 brute-force attempts; the measurement is of the generator, not of the API. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "143"
+  ]
+ },
+ {
+  "title": "Web APIs in Android through the Lens of Security",
+  "authors": "P., Gadient, Pascal; M., Ghafari, Mohammad; M., Tarnutzer, Marc-Andrea; O., Nierstrasz, Oscar",
+  "year": "2020",
+  "venue": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "doi": "10.1109/saner48275.2020.9054850",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ5"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Extracts 9,714 web API URLs from 3,376 Android applications and measures insecure HTTP and embedded SQL or JavaScript; the abstract does not name REST. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "144"
+  ]
+ },
+ {
+  "title": "CTI ANT: Hunting for Chinese Threat Intelligence",
+  "authors": "Tsai C.-E., Yang C.-L., Chen C.-K.",
+  "year": "2020",
+  "venue": "Proceedings - 2020 IEEE International Conference on Big Data, Big Data 2020",
+  "doi": "10.1109/bigdata50022.2020.9378125",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Threat intelligence in Chinese; the web API only labels attack techniques",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "UbiSOA dashboard: Integrating the physical and digital domains through mashups",
+  "authors": "Avilés-López E., García-Macías J.A.",
+  "year": "2009",
+  "venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)",
+  "doi": "10.1007/978-3-642-02556-3_53",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Mashup editor for ubiquitous computing; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "A Forensic-Based Prevention Framework for Web Defacement Attacks via WordPress REST API and Social Engineering",
+  "authors": "K., Isnaini, Khairunnisak Nur; D., Suhartono, Didit; A., Barkah, Azhari Shouni; F., Annisa, Fadia Nur; A., Khoirunnita, Anisaa Qothrunnada",
+  "year": "2026",
+  "venue": "International Conference on Current Research in Artificial Intelligence and Data Science (ICCRAIDS)",
+  "doi": "10.1109/iccraids67816.2026.11519688",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Scopus, RQ4 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Forensic analysis of a real defacement published through the WordPress REST API; access was obtained by phishing, and one of the mitigations restricts that API. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "145"
+  ]
+ },
+ {
+  "title": "Rewiring of cortical glucose metabolism fuels human brain cancer growth",
+  "authors": "Scott A.J., Mittal A., Meghdadi B., O’Brien A., Bailleul J., Sravya P., Achreja A., Zhou W., Xu J., Lin A., Wilder-Romans K., Liang N., Kothari A.U., Korimerla N., Edwards D.M., Wu Z., Feng J., Su S., Zhang L., Sajjakulnukit P., Andren A.C., Park J.O., ten Hoeve J., Tarnal V., Redic K.A., Qi N.R., Fischer J.L., Yang E., Regan M.S., Stopka S.A., Baquer G., Suresh K., Sarkaria J.N., Lawrence T.S., Venneti S., Agar N.Y.R., Vlashi E., Lyssiotis C.A., Al-Holou W.N., Nagrath D., Wahl D.R.",
+  "year": "2025",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-025-09460-7",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Glucose metabolism in brain cancer; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "JsonUtil: An Open-Source RESTful JSON-Based Dynamic Form Generation Framework validation with OpenEHR ORBDA Benchmarking Dataset",
+  "authors": "Kumar A., Joshi S., Sachdeva S.",
+  "year": "2026",
+  "venue": "Proceedings - 2026 International Conference on Signal Processing and Electronics Design, ICSPED 2026",
+  "doi": "10.1109/icsped65817.2026.11448418",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Clinical form generation with a RESTful service; security is a secondary test of the product",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "AugSteal: Advancing Model Steal With Data Augmentation in Active Learning Frameworks",
+  "authors": "Gao L., Liu W., Liu K., Wu J.",
+  "year": "2024",
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "doi": "10.1109/tifs.2024.3384841",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Theft of machine learning models; the cloud API is only the target of the test",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Latent diffusion model-based data poisoning attack against QoS-aware cloud API recommender system",
+  "authors": "Chen Z., Yu J., Fan S., Zhao J., You D.",
+  "year": "2025",
+  "venue": "Computer Networks",
+  "doi": "10.1016/j.comnet.2025.111120",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3; Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Poisoning of cloud API recommender systems; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "AI-Driven Misinformation Mitigation: Implementation of RAG System for Hoax Detection and Cybersecurity in Indonesia",
+  "authors": "Wowor R.J., Yakub S.Y.Y., Indarjani S.",
+  "year": "2025",
+  "venue": "Proceedings - 2025 IEEE 2nd International Conference on Cryptography, Informatics, and Cybersecurity, ICoCICs 2025",
+  "doi": "10.1109/icocics68032.2025.11383967",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Detection of false news in Indonesian; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Full Stack E-Commerce System With Role-Based Access, Integrated AI Chatbot, and NLP-Driven Product Search",
+  "authors": "Aishwarya G., Abinaya S., Vasantharaj K.",
+  "year": "2026",
+  "venue": "2026 4th International Conference on Artificial Intelligence and Machine Learning Applications: Healthcare and Internet of Things, AIMLA 2026",
+  "doi": "10.1109/aimla67915.2026.11522401",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Online store with a search engine and a chatbot; token authentication and the penetration test are details of the product",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Enhancing Cloud API Security Using Artificial Intelligence for Adaptive Threat Monitoring",
+  "authors": "Keshava R., Parikh M., Jayabalan K., Pandurangan S.K., Govindaraj S., Maruthi R.",
+  "year": "2025",
+  "venue": "Proceedings of the 9th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2025",
+  "doi": "10.1109/i-smac65734.2025.11597820",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ4 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Intrusion detection for cloud APIs measured on UNSW-NB15, a network data set; the abstract names neither REST nor its vulnerability classes",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Distributed Security Solution for Northbound Interface in Software-Defined Networking",
+  "authors": "K., Almarhabi, Khalid A.",
+  "year": "2026",
+  "venue": "WSEAS Transactions on Information Science and Applications",
+  "doi": "10.37394/23209.2026.23.4",
+  "doc_type": "Article",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ4 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Access control with tokens, policies and trust against abuse of the REST API of the northbound interface of software-defined networks; measures an overhead of 0.174 s on reads and 0.121 s on writes. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "146"
+  ]
+ },
+ {
+  "title": "VOAPI2: a Vulnerability-Oriented Testing Framework for RESTful APIs",
+  "authors": "L., Xu, Lübin; Z., Zeng, Zhuolin; Z., Tang, Zhen; B., Xiao, Biao; D., Chen, Dong",
+  "year": "2026",
+  "venue": "International Conference on Communication Networks and Machine Learning (CNML)",
+  "doi": "10.1109/cnml68938.2026.11453069",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ4 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Vulnerability testing of RESTful APIs with a preliminary evaluation on real APIs; shares the name of a tool published at USENIX Security 2024 and no author with it. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "147"
+  ]
+ },
+ {
+  "title": "Toward Automated Audit of Client-Side Vulnerability Against Cross-Site Scripting",
+  "authors": "Mimura M., Yamasaki T.",
+  "year": "2022",
+  "venue": "Lecture Notes in Networks and Systems",
+  "doi": "10.1007/978-3-030-90072-4_15",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ4"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ4 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Audits browsers against cross-site scripting; the RESTful API only automates the tool",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Bridging the Security Gap: An Empirical Analysis of LLM-API Integration Vulnerabilities and Mitigation Strategies",
+  "authors": "S., Hartenstein, Sandro",
+  "year": "2025",
+  "venue": "International Conference on Software and Computer Applications (ICSCA)",
+  "doi": "10.1145/3731806.3731831",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ5"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ4 (no earlier decision)",
+  "decision": "included",
+  "exclusion_reason": "",
+  "exclusion_evidence": "",
+  "inclusion_reason": "Analyzes 4,289 public OpenAPI specifications, with experts and adversarial tests, and finds authentication and transport-layer gaps; the focus is integration with language models and the abstract does not name REST. Included by decision of the author; the proposal left it doubtful",
+  "corpus_ids": [
+   "148"
+  ]
+ },
+ {
+  "title": "Plan for a renewed PaaS Orchestration solution in the DataCloud Project at INFN",
+  "authors": "Savarese G., Giommi L., Calanducci A., Casale A., Costantini A., Donvito G., Fanzago F., Gasparetto J., Grandi C., Martelli B., Panetta M.P., Patano M., Perniola M., Ranieri D., Serra E., Shtimmerman A., Vianello E., Vino G.",
+  "year": "2025",
+  "venue": "Proceedings of Science",
+  "doi": "10.22323/1.488.0016",
+  "doc_type": "Conference paper",
+  "rq": [
+   "RQ5"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Scopus, RQ5 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Renewal plan of a cloud platform orchestrator; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Poisoning QoS-aware cloud API recommender system with generative adversarial network attack",
+  "authors": "Chen, Z; Bao, TY; Qi, WC; You, DL; Liu, LL; Shen, LM",
+  "year": "2024",
+  "venue": "EXPERT SYSTEMS WITH APPLICATIONS",
+  "doi": "10.1016/j.eswa.2023.121630",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Poisoning of cloud API recommender systems; outside the topic",
+  "exclusion_evidence": ""
+ },
+ {
+  "title": "Service-oriented Web Framework for Real-time Data Flow Tracing and Threat Propagation Analysis in Distributed Energy Systems",
+  "authors": "Rao, Q; Yu, YH; Fu, YZ; Zhang, BD; Chen, SH; Wu, JX; Pan, ZK; Lei, Q",
+  "year": "2026",
+  "venue": "JOURNAL OF WEB ENGINEERING",
+  "doi": "10.13052/jwe1540-9589.2525",
+  "doc_type": "Article",
+  "rq": [
+   "RQ3"
+  ],
+  "provenance": "closing pass",
+  "origin": "rerun search string: Web of Science, RQ3 (no earlier decision)",
+  "decision": "excluded",
+  "exclusion_reason": "Tracing of data flows and threats in distributed energy systems; REST is one of the protocols of the test bed",
+  "exclusion_evidence": ""
  }
 ]

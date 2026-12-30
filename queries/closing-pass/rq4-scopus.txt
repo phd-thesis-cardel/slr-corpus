@@ -1,0 +1,16 @@
+# RQ4 -- Scopus -- closing pass
+#
+# What strategies are used to mitigate vulnerabilities in RESTful APIs?
+#
+# The filters on publication year (2000 to 2026) and document type (article,
+# conference paper, review, book chapter) are set through the Scopus interface
+# and are not part of the string below. No language filter is set: the review
+# applied its language criterion at screening.
+#
+# Paste the block into the TITLE-ABS-KEY field. Line breaks are for reading only;
+# the interface treats the string as one line.
+
+TITLE-ABS-KEY("REST* API*" OR "Cloud* API*" OR "Web API*") AND TITLE-ABS-
+KEY(vulnerabilit* OR "security threat*" OR "attack*") AND TITLE-ABS-KEY("mitigation
+strateg*" OR "security framework*" OR "defense mechanis*" OR "vulnerability management"
+OR "risk reduction" OR "countermeasure*" OR "hardening technique*" OR "secure design")

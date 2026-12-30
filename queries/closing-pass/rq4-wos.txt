@@ -1,6 +1,6 @@
-# RQ5 -- Web of Science
+# RQ4 -- Web of Science -- closing pass
 #
-# What are the most common security misconfigurations encountered during the development of RESTful APIs?
+# What strategies are used to mitigate vulnerabilities in RESTful APIs?
 #
 # The filters on publication year (2000 to 2026) and document type (article,
 # conference paper, review, book chapter) are set through the Web of Science interface
@@ -10,5 +10,7 @@
 # Paste the block into the TS field. Line breaks are for reading only;
 # the interface treats the string as one line.
 
-TS=("RESTful API" OR "REST API") AND TS=("securit* misconfiguration*" OR configuration*)
-AND TS=(development* OR SDLC OR DevOps OR DevSecOps OR standar*)
+TS=("REST* API*" OR "Cloud* API*" OR "Web API*") AND TS=(vulnerabilit* OR "security
+threat*" OR attack*) AND TS=("mitigation strateg*" OR "security framework*" OR "defense
+mechanis*" OR "vulnerability management" OR "risk reduction" OR "countermeasure*" OR
+"hardening technique*" OR "secure design")

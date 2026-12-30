@@ -11,8 +11,10 @@ Usage:
     export SCOPUS_API_KEY=...      # https://dev.elsevier.com/
     export WOS_API_KEY=...         # https://developer.clarivate.com/
 
-    python3 scripts/run_search.py
-    python3 scripts/run_search.py --scopus-only
+    python3 scripts/run_search.py --strings database-queries
+    python3 scripts/run_search.py --strings closing-pass --scopus-only
+
+The two sets of strings are described in queries/README.md.
 """
 
 from __future__ import annotations
@@ -32,7 +34,7 @@ REPO = os.path.dirname(HERE)
 OUT_DIR = os.environ.get("SEARCH_OUT", os.path.join(REPO, "search-results"))
 
 sys.path.insert(0, HERE)
-from queries import QUERIES  # noqa: E402
+from queries import QUERY_SETS  # noqa: E402
 
 SCOPUS_URL = "https://api.elsevier.com/content/search/scopus"
 WOS_URL = "https://api.clarivate.com/apis/wos-starter/v1/documents"
@@ -152,6 +154,7 @@ def wos_search(query: str, key: str, budget: list[int]) -> list[dict]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--strings", choices=sorted(QUERY_SETS), required=True)
     parser.add_argument("--scopus-only", action="store_true")
     parser.add_argument("--wos-only", action="store_true")
     args = parser.parse_args()
@@ -162,11 +165,12 @@ def main() -> int:
         print("ERROR: set SCOPUS_API_KEY, WOS_API_KEY, or both", file=sys.stderr)
         return 2
 
-    os.makedirs(OUT_DIR, exist_ok=True)
+    out_dir = os.path.join(OUT_DIR, args.strings)
+    os.makedirs(out_dir, exist_ok=True)
     wos_budget = [WOS_DAILY_BUDGET]
     summary = []
 
-    for entry in QUERIES:
+    for entry in QUERY_SETS[args.strings]:
         rq = entry["rq"]
         print(f"  {rq}", flush=True)
         records = []
@@ -186,20 +190,20 @@ def main() -> int:
                 seen.add(key)
                 unique.append(record)
 
-        path = os.path.join(OUT_DIR, f"{rq.lower()}.json")
+        path = os.path.join(out_dir, f"{rq.lower()}.json")
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(unique, fh, indent=1, ensure_ascii=False)
         summary.append({"rq": rq, "retrieved": len(records), "unique": len(unique)})
         print(f"      {len(unique)} unique -> {os.path.basename(path)}", flush=True)
 
-    with open(os.path.join(OUT_DIR, "summary.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(out_dir, "summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2)
 
     print()
     print(f"  {'RQ':6s} {'retrieved':>10s} {'unique':>8s}")
     for row in summary:
         print(f"  {row['rq']:6s} {row['retrieved']:>10d} {row['unique']:>8d}")
-    print(f"\n  written to {OUT_DIR}")
+    print(f"\n  written to {out_dir}")
     return 0
 
 

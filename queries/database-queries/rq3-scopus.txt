@@ -1,4 +1,4 @@
-# RQ3 -- Scopus
+# RQ3 -- Scopus -- database queries
 #
 # What factors contribute to finding vulnerabilities in RESTful API services?
 #
@@ -10,6 +10,6 @@
 # Paste the block into the TITLE-ABS-KEY field. Line breaks are for reading only;
 # the interface treats the string as one line.
 
-TITLE-ABS-KEY("REST* API*" OR "Cloud* API*" OR "Web API*") AND TITLE-ABS-
+TITLE-ABS-KEY("RESTful API" OR "REST API" OR "API security") AND TITLE-ABS-
 KEY("vulnerability" OR "security flaw" OR "exploit" OR "attack") AND TITLE-ABS-
 KEY("cause*" OR "factor*" OR "source*")

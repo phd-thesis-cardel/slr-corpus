@@ -1,4 +1,4 @@
-# RQ3 -- Web of Science
+# RQ3 -- Web of Science -- closing pass
 #
 # What factors contribute to finding vulnerabilities in RESTful API services?
 #

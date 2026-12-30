@@ -1,6 +1,6 @@
-# RQ1 -- Web of Science
+# RQ5 -- Web of Science -- closing pass
 #
-# What mutation operators have been developed and used for testing the security of RESTful APIs?
+# What are the most common security misconfigurations encountered during the development of RESTful APIs?
 #
 # The filters on publication year (2000 to 2026) and document type (article,
 # conference paper, review, book chapter) are set through the Web of Science interface
@@ -10,6 +10,5 @@
 # Paste the block into the TS field. Line breaks are for reading only;
 # the interface treats the string as one line.
 
-TS=("mutation testing" OR "mutation operator*" OR "software mutation*" OR "program
-mutation*" OR "mutation analysis") AND TS=("REST* API*" OR "Cloud* API*" OR "Web API*")
-AND TS=("security*" OR vulnerabilit* OR privac*)
+TS=("RESTful API" OR "REST API") AND TS=("securit* misconfiguration*" OR configuration*)
+AND TS=(development* OR SDLC OR DevOps OR DevSecOps OR standar*)

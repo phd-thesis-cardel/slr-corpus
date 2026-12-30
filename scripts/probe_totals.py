@@ -6,11 +6,15 @@ result-set sizes before paginating is the difference between a planned run and
 an exhausted daily quota.
 
 Usage:
-    python3 scripts/probe_totals.py
+    python3 scripts/probe_totals.py --strings database-queries
+    python3 scripts/probe_totals.py --strings closing-pass
+
+The two sets of strings are described in queries/README.md.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import sys
@@ -19,7 +23,7 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from queries import QUERIES  # noqa: E402
+from queries import QUERY_SETS  # noqa: E402
 
 SCOPUS_URL = "https://api.elsevier.com/content/search/scopus"
 WOS_URL = "https://api.clarivate.com/apis/wos-starter/v1/documents"
@@ -84,6 +88,10 @@ def pages(total: int, per_page: int) -> int:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strings", choices=sorted(QUERY_SETS), required=True)
+    args = parser.parse_args()
+
     scopus_key = os.environ.get("SCOPUS_API_KEY", "").strip()
     wos_key = os.environ.get("WOS_API_KEY", "").strip()
     if not scopus_key or not wos_key:
@@ -93,7 +101,7 @@ def main() -> int:
     rows = []
     quota_left = None
 
-    for q in QUERIES:
+    for q in QUERY_SETS[args.strings]:
         rq = q["rq"]
 
         s_total, s_err = scopus_total(q["scopus"], scopus_key)
@@ -136,6 +144,7 @@ def main() -> int:
     with open(out, "w", encoding="utf-8") as fh:
         json.dump(
             {
+                "strings": args.strings,
                 "year_from": YEAR_FROM,
                 "year_to": YEAR_TO,
                 "rows": rows,

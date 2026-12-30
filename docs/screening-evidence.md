@@ -10,9 +10,9 @@ tags: [slr, prisma, screening, corpus]
 
 Studies were judged against the inclusion and exclusion criteria of the review, in particular the two exclusion clauses that read *Publications not directly related to RESTful API security or mutation testing* and *Articles focusing on non-RESTful API security or unrelated mutation testing domains*. The scope of the review admits adjacent work on web services, fault injection and stateful fuzzing, so a study is excluded only when it belongs to a different field altogether.
 
-- Records judged: **272**
-- Included: **130**
-- Excluded: **136**
+- Records judged: **319**
+- Included: **142**
+- Excluded: **171**
 - Removed at the record audit: **3**
 - Already in the corpus when screened: **3**
 
@@ -346,7 +346,7 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 > QoS-driven web service composition problem (QWSCP) ... uses an adaptive mutation operator to complete the mutation process when generating children in the NSGA-II algorithm".
 
-### RQ3 (40 studies)
+### RQ3 (72 studies)
 
 **Fast Blocking of Malicious Traffic by Excluding Benign Flow Monitoring in IDS/SDN Cooperative Firewall Systems**  
 2022 · ACM International Conference Proceeding Series · 10.1145/3570748.3570757
@@ -354,6 +354,21 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 *Reason.* Purely network-level intrusion detection and firewall traffic blocking; no API, web service, or mutation testing content.
 
 > an SDN switch relays traffic between external and internal networks and mirrors the traffic to an IDS host"; keywords "Firewall; Ids; Networks; Sdn
+
+**POSTER: Context-Aware Behavior Modeling of RESTful Services for Identifying State-Dependent Logic Vulnerabilities**  
+2026 · ASIA CCS 2026 - Proceedings of the 21st ACM ASIA Conference on Computer and Communications Security · 10.1145/3779208.3804887
+
+*Reason.* Security testing of RESTful services with contextual dependencies and reinforcement learning; the poster claims improvements with no figures and no subjects
+
+**Full Stack E-Commerce System With Role-Based Access, Integrated AI Chatbot, and NLP-Driven Product Search**  
+2026 · 2026 4th International Conference on Artificial Intelligence and Machine Learning Applications: Healthcare and Internet of Things, AIMLA 2026 · 10.1109/aimla67915.2026.11522401
+
+*Reason.* Online store with a search engine and a chatbot; token authentication and the penetration test are details of the product
+
+**UbiSOA dashboard: Integrating the physical and digital domains through mashups**  
+2009 · Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) · 10.1007/978-3-642-02556-3_53
+
+*Reason.* Mashup editor for ubiquitous computing; outside the topic
 
 **ELLMPEG: An Edge-based Agentic LLM Video Processing Tool**  
 2026 · MMSys 2026 - Proceedings of the 2026 ACM Multimedia System Conference · 10.1145/3793853.3795760
@@ -365,6 +380,11 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Full text without an evaluation: it describes the components of the framework and states that the system is under testing. Retained on title and abstract, excluded on reading the full text
 
+**SMTrackR: an R/Bioconductor package for mapping protein binding at individual DNA molecules**  
+2026 · Bioinformatics Advances · 10.1093/bioadv/vbag091
+
+*Reason.* R package for visualizing protein binding to DNA; outside the topic
+
 **Scalability of kura-extended gateways via MQTT-CoAP integration and hierarchical optimizations**  
 2017 · BodyNets International Conference on Body Area Networks · 10.4108/eai.15-12-2016.2267595
 
@@ -374,6 +394,11 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 2026 · Proceedings - 2nd International Conference on Modern Sustainable Systems, CMSS 2026 · 10.1109/cmss69636.2026.11689444
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
+
+**The role of developers' social relationships in improving service selection**  
+2016 · International Journal of Web Information Systems · 10.1108/ijwis-04-2016-0022
+
+*Reason.* Service selection based on the social relationships between developers; outside the topic
 
 **Model Asset Exchange: Path to ubiquitous deep learning deployment**  
 2019 · International Conference on Information and Knowledge Management, Proceedings · 10.1145/3357384.3357860
@@ -385,6 +410,11 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
+**QoS-aware service recommendation based on relational topic model and factorization machines for IoT Mashup applications**  
+2019 · Journal of Parallel and Distributed Computing · 10.1016/j.jpdc.2018.04.002
+
+*Reason.* Recommends web APIs for Internet of Things mashups by quality of service; outside the topic
+
 **Using relational topic model and factorization machines to recommend web APIs for Mashup creation**  
 2016 · Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) · 10.1007/978-3-319-49178-3_30
 
@@ -395,15 +425,45 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
+**Latent diffusion model-based data poisoning attack against QoS-aware cloud API recommender system**  
+2025 · Computer Networks · 10.1016/j.comnet.2025.111120
+
+*Reason.* Poisoning of cloud API recommender systems; outside the topic
+
+**Poisoning QoS-aware cloud API recommender system with generative adversarial network attack**  
+2024 · EXPERT SYSTEMS WITH APPLICATIONS · 10.1016/j.eswa.2023.121630
+
+*Reason.* Poisoning of cloud API recommender systems; outside the topic
+
 **Physiotherapy and Exercise-Based Rehabilitation for Mental Health: A Two-Decade Bibliometric Analysis of Global Trends, Thematic Evolution, and the Socioeconomic Vulnerability Gap (2006–2025)**  
 2027 · Physiotherapy Research International · 10.1002/pri.70379
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
+**AugSteal: Advancing Model Steal With Data Augmentation in Active Learning Frameworks**  
+2024 · IEEE Transactions on Information Forensics and Security · 10.1109/tifs.2024.3384841
+
+*Reason.* Theft of machine learning models; the cloud API is only the target of the test
+
+**Method for Evaluating the Performance of Web-Based APIs**  
+2024 · Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST · 10.1007/978-3-031-52524-7_3
+
+*Reason.* Performance test battery for web APIs; denial of service appears only as a load scenario
+
+**NetGuard: Protecting Commercial Web APIs from Model Inversion Attacks using GAN-generated Fake Samples**  
+2023 · ACM Web Conference 2023 - Proceedings of the World Wide Web Conference, WWW 2023 · 10.1145/3543507.3583224
+
+*Reason.* Defense of deep learning models against inversion attacks; the web API is only the access to the model
+
 **A Kolmogorov–Arnold network-based deep survival analysis framework for web-enabled waterjet predictive maintenance system**  
 2026 · International Journal of Web Information Systems · 10.1108/ijwis-03-2026-0169
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
+
+**A Comparative Analysis of Authentication Methods for Web Applications**  
+2026 · Lecture Notes in Mechanical Engineering · 10.1007/978-981-96-8516-5_30
+
+*Reason.* Examines web authentication methods with no execution, data or stated search
 
 **HIPAA compliant wireless sensing smartwatch application for the self-management of pediatric asthma**  
 2016 · BSN 2016 - 13th Annual Body Sensor Networks Conference · 10.1109/bsn.2016.7516231
@@ -427,10 +487,30 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 > Vigil is an open-source LLM prompt security scanner, that is accessible as a Python library and REST API"; keywords "Prompt Injection; Adversarial Machine Learning; Natural Language Processing
 
+**Multi-Task Joint Training for Interactive Web API Recommendation via Exploring Mashup-API Interactions and Functional Description Documents**  
+2025 · IEEE Transactions on Consumer Electronics · 10.1109/tce.2025.3614572
+
+*Reason.* Web API recommendation for mashups; outside the topic
+
 **A Low-Code Approach for Data View Extraction from Engineering Models with GraphQL**  
 2023 · Proceedings - 2023 ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion, MODELS-C 2023 · 10.1109/models-c59198.2023.00139
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
+
+**JsonUtil: An Open-Source RESTful JSON-Based Dynamic Form Generation Framework validation with OpenEHR ORBDA Benchmarking Dataset**  
+2026 · Proceedings - 2026 International Conference on Signal Processing and Electronics Design, ICSPED 2026 · 10.1109/icsped65817.2026.11448418
+
+*Reason.* Clinical form generation with a RESTful service; security is a secondary test of the product
+
+**MobileSec: A microservices-based intelligent platform for automated Android APK vulnerability analysis and remediation**  
+2026 · SoftwareX · 10.1016/j.softx.2026.102897
+
+*Reason.* Static analysis of Android packages; the REST API only connects the microservices of the tool
+
+**Integrating Tag, Topic, Co-Occurrence, and Popularity to Recommend Web APIs for Mashup Creation**  
+2017 · Proceedings - 2017 IEEE 14th International Conference on Services Computing, SCC 2017 · 10.1109/scc.2017.19
+
+*Reason.* Web API recommendation for mashups; outside the topic
 
 **Prompt-to-API-Call injection: Systematic attack generation and semantic defense in LLM agents**  
 2027 · Journal of Systems and Software · 10.1016/j.jss.2026.113164
@@ -506,6 +586,26 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
+**Leveraging Co-Occurrence Bias in Web API Recommendation via Causality-Inspired Context-Adjusted Graph Learning**  
+2026 · IEEE Transactions on Services Computing · 10.1109/tsc.2026.3708601
+
+*Reason.* Web API recommendation for mashups; outside the topic
+
+**Generative AI for Cybersecurity: LLM-Driven Attack Dataset Augmentation in Web API Detection**  
+2025 · 2025 1st International Conference on Consumer Technology, ICCT-Pacific 2025 · 10.1109/icct-pacific63901.2025.11012893
+
+*Reason.* Proposes generating attack data on web APIs with language models; the abstract reports no results and does not name REST
+
+**A novel integration of Web 3.0 with hybrid chaotic-hippo-optimized Blockchain framework for healthcare 4.0**  
+2024 · Results in Engineering · 10.1016/j.rineng.2024.103528
+
+*Reason.* Blockchain encryption and authentication for medical records; the API is one component
+
+**SCAR: Mining and Structuring Smart Contract Security Audit Reports**  
+2026 · FSE Companion 2026 - Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering · 10.1145/3803437.3806435
+
+*Reason.* Repository of smart contract audits; the web API only serves the data
+
 **Q-IoT: A Distributed Platform for Schemaless Integration of Heterogeneous Bluetooth Low Energy Sensors**  
 2026 · 2026 11th International Conference on Smart and Sustainable Technologies, SpliTech 2026 · 10.23919/splitech70133.2026.11685615
 
@@ -515,6 +615,11 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 2026 · AI-Driven Cloud Forensics: Advanced Techniques for Next-Generation Digital Investigations · 10.1201/9781003656487-9
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
+
+**Service-oriented Web Framework for Real-time Data Flow Tracing and Threat Propagation Analysis in Distributed Energy Systems**  
+2026 · JOURNAL OF WEB ENGINEERING · 10.13052/jwe1540-9589.2525
+
+*Reason.* Tracing of data flows and threats in distributed energy systems; REST is one of the protocols of the test bed
 
 **IBM PAIRS: Scalable big geospatial-temporal data and analytics as-a-service**  
 2021 · (no venue field) · 10.1007/978-3-030-55462-0_1
@@ -535,6 +640,26 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Regulatory compliance of open-source software; does not address REST API security
 
+**Rewiring of cortical glucose metabolism fuels human brain cancer growth**  
+2025 · Nature · 10.1038/s41586-025-09460-7
+
+*Reason.* Glucose metabolism in brain cancer; outside the topic
+
+**From OpenAPI Fragments to API Pattern Primitives and Design Smells**  
+2021 · ACM International Conference Proceeding Series · 10.1145/3489449.3489998
+
+*Reason.* Extracts design patterns and smells from 6,619 OpenAPI specifications, with no security aim
+
+**Detection and Mitigation of SQL Injection-based Attacks in Web Security**  
+2026 · Journal of Mobile Multimedia · 10.13052/jmm1550-4646.2234
+
+*Reason.* Detects SQL injection with an ensemble of classifiers; the REST API is only the means of deployment
+
+**SQL Injection Attacks, Detection Techniques on Web Application Databases**  
+2022 · Lecture Notes in Networks and Systems · 10.1007/978-981-19-1122-4_41
+
+*Reason.* Comparison of techniques against SQL injection in web applications, with no stated search and no execution
+
 **AI Content Attribution and Detection System: A Multi-Modal Deep Learning Approach for Synthetic Content Verification**  
 2026 · 2026 International Conference on Intelligent Systems in Engineering, Secured Systems and Cybersecurity, ICISESSC 2026 · 10.1109/icisessc68634.2026.11542606
 
@@ -547,20 +672,50 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 > a novel multi-stage modular approach is proposed for detecting and mitigating security anomalies in SDN environment (SADM-SDNC)"; "uses NetFlow protocol for gathering information"; "thanks to utilizing REST API and Static Entry Pusher
 
+**Learning the semantics of structured data sources**  
+2016 · Journal of Web Semantics · 10.1016/j.websem.2015.12.003
+
+*Reason.* Learns semantic models of data sources for knowledge graphs; outside the topic
+
 **One-step Reconstruction Diffusion Model-based Poisoning Attack on QoS-aware Cloud API Recommender Systems**  
 2026 · JOURNAL OF ELECTRONICS & INFORMATION TECHNOLOGY · 10.11999/jeit260115
 
 *Reason.* Poisoning of cloud API recommender systems; in Chinese
+
+**Mining Collaboration Patterns Between APIs for Mashup Creation in Web of Things**  
+2019 · IEEE Access · 10.1109/access.2019.2894297
+
+*Reason.* Mines patterns of API combination for mashups; outside the topic
+
+**Am I a Real or Fake Celebrity? Evaluating Face Recognition and Verification APIs under Deepfake Impersonation Attack**  
+2022 · WWW 2022 - Proceedings of the ACM Web Conference 2022 · 10.1145/3485447.3512212
+
+*Reason.* Measures the robustness of face recognition models against deepfakes; the web API is only the access to the model
 
 **Solving the blockchain oracle problem to enable supply chain mass adoption**  
 2023 · AIP Conference Proceedings · 10.1063/5.0123942
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
+**CTI ANT: Hunting for Chinese Threat Intelligence**  
+2020 · Proceedings - 2020 IEEE International Conference on Big Data, Big Data 2020 · 10.1109/bigdata50022.2020.9378125
+
+*Reason.* Threat intelligence in Chinese; the web API only labels attack techniques
+
 **A Machine Learning Framework for Predicting Cyber Incidents and Assessing Their Severity**  
 2026 · Proceedings of 9th International Conference on Computing Methodologies and Communication, ICCMC 2026 · 10.1109/iccmc69250.2026.11624816
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
+
+**An Augmented Reality Framework for Visualization of Internet of Things Data for Process Supervision in Factory Shop-Floor**  
+2022 · Procedia CIRP · 10.1016/j.procir.2022.05.125
+
+*Reason.* Augmented reality for supervising plant processes; outside the topic
+
+**LOD4Culture: Easy exploration of cultural heritage linked open data**  
+2024 · Semantic Web · 10.3233/sw-233358
+
+*Reason.* Web application for exploring linked data on cultural heritage; outside the topic
 
 **WebSpec: Towards Machine-Checked Analysis of Browser Security Mechanisms**  
 2023 · Proceedings - IEEE Symposium on Security and Privacy · 10.1109/sp46215.2023.10179465
@@ -572,12 +727,27 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Does not address REST API security or mutation testing (title and abstract)
 
-### RQ4 (3 studies)
+**AI-Driven Misinformation Mitigation: Implementation of RAG System for Hoax Detection and Cybersecurity in Indonesia**  
+2025 · Proceedings - 2025 IEEE 2nd International Conference on Cryptography, Informatics, and Cybersecurity, ICoCICs 2025 · 10.1109/icocics68032.2025.11383967
+
+*Reason.* Detection of false news in Indonesian; outside the topic
+
+### RQ4 (5 studies)
 
 **Diffusion-augmented adversarial poisoning in QoS-aware cloud API recommender systems**  
 2027 · Information Processing and Management · 10.1016/j.ipm.2026.105156
 
 *Reason.* Poisoning of cloud API recommender systems; does not address REST API vulnerabilities
+
+**Enhancing Cloud API Security Using Artificial Intelligence for Adaptive Threat Monitoring**  
+2025 · Proceedings of the 9th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2025 · 10.1109/i-smac65734.2025.11597820
+
+*Reason.* Intrusion detection for cloud APIs measured on UNSW-NB15, a network data set; the abstract names neither REST nor its vulnerability classes
+
+**Toward Automated Audit of Client-Side Vulnerability Against Cross-Site Scripting**  
+2022 · Lecture Notes in Networks and Systems · 10.1007/978-3-030-90072-4_15
+
+*Reason.* Audits browsers against cross-site scripting; the RESTful API only automates the tool
 
 **Design and Implementation of a forensic framework for Cloud in OpenStack cloud platform**  
 2014 · Proc. Int. Conf. Adv. Comput., Commun. Informatics, ICACCI · 10.1109/icacci.2014.6968451
@@ -591,7 +761,7 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 
 *Reason.* Verification of QR codes against phishing; the REST API is only the deployment medium
 
-### RQ5 (35 studies)
+### RQ5 (36 studies)
 
 **Prototyping the Monitoring Applications in Public Buildings using Edge Computing Paradigm**  
 2024 · International Conference on Human System Interaction, HSI · 10.1109/hsi61632.2024.10613556
@@ -793,6 +963,11 @@ Each exclusion carries its reason, so a decision can be checked study by study r
 *Reason.* Program-comprehension and NLP tooling packaged as a RESTful micro-service, with no API security or testing contribution.
 
 > Associating messages to conversations is called conversation disentanglement, a useful and necessary pre-processing step to analyze datasets of instant messages"; keywords "conversation disentanglement; instant messaging
+
+**Plan for a renewed PaaS Orchestration solution in the DataCloud Project at INFN**  
+2025 · Proceedings of Science · 10.22323/1.488.0016
+
+*Reason.* Renewal plan of a cloud platform orchestrator; outside the topic
 
 **Evaluating Service Mocking Strategies in Mobile UI Testing: An Empirical Study on Performance and Test Quality**  
 2026 · International Conference on Engineering, Technology and Management, ICETM 2026 · 10.1109/icetm68138.2026.11648086

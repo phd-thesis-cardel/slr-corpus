@@ -1,4 +1,4 @@
-# RQ4 -- Scopus
+# RQ4 -- Scopus -- database queries
 #
 # What strategies are used to mitigate vulnerabilities in RESTful APIs?
 #
