@@ -162,7 +162,8 @@ them. The `adjudicated` values had no majority and were settled from the
 abstract. Of the 114 values read by four coders, 98 were unanimous, 12 were
 decided by majority, and 4 were two-against-two ties that the author settled. On
 the 12 studies read twice, the two readings agree on 68 of the 72 values, and
-the 4 differences were settled by the model of the first reading. Both readings
+the 4 differences were settled by the model of the first reading; the author
+then checked the four values against the abstracts and kept them. Both readings
 come from one family of models, so their agreement is weaker evidence than that
 of the four coders. No person repeated the coding. The row of a study with two
 research questions carries the `id` of its first corpus row.
